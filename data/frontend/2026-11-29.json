@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "5a25565ab71a8d06b3b9b7c297f43e971826147872a9d3b2d4139c7630900b65",
+      "title": "Mistral Large 4 (Le Chonk) 现已开源权重",
+      "summary": "Mistral 发布了 Mistral Large 4 (Le Chonk)，这是一个拥有 1 万亿参数的多模态模型，现已开放权重。",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-11-29T03:31:40Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/mistral-large-4-oss"
+    },
+    {
+      "id": "1972a6107d7cc016e042577c535c6d7718b92a32634391969262b9d5dec605c7",
+      "title": "PARDIG 和 SatWeave：用于地球科学的基础数据集——Google DeepMind",
+      "summary": "我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候模型。",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2026-11-29T03:31:40Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
+    },
+    {
+      "id": "01fcebd386af17fb3721314899a086dcb0c0e543a3e437a46086065767f775fc",
+      "title": "datasette-charts-pie 0.1a0：版本发布：datasette-charts-pie 0.1a0",
+      "summary": "版本发布：datasette-charts-pie 0.1a0。开发者因为不喜欢饼图或环形图所以最初在 datasette-charts 中将其排除了，但后来需要构建一个插件来实现它...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-11-28T06:28:23Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "id": "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
+      "title": "代码驱动的 AI 插图比专用图像模型生成的图像更有用",
+      "summary": "2026年下半年发布的先进 LLM 的一个有趣趋势是，它们在视觉推理和创意“设计”方面往往比...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-11-28T17:45:40Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "id": "82d791fb8b445f867df4b900dafea46b4c644ccda7c50c31b996f86a13ddc4a8",
+      "title": "任务框架会改变 Claude Code 的工作方式吗？一项初步研究",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50676390 原文链接：https://xinyadu.github.io/blog/claude-code-sabotage.html 作者：abedelez 得分：935",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T10:37:40Z",
+      "time_type": "published",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "id": "8b716eecbb9560f2a0f09e98a75d9305dfb0a4c9846764bda680275f74ad4f83",
+      "title": "Hugging Face 上包含隐藏恶意软件的 GGUF LLM 模型已导致 2400 名受害者",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50676752 原文链接：https://malspark.com/blog/malicious-gguf-models-hugging-face/ 作者：homarp 得分：279",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T11:57:04Z",
+      "time_type": "published",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "id": "bb7d17bdebf7d9e2a04799c631fc2d772d3726f035a4d5d8ec71c35a24f7500a",
+      "title": "为什么止步于 Emacs？你或 AI 可以在运行中用 Clojure 重新编程的原生应用",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50677861 原文链接：https://github.com/RiccardoSottini/AffrescoUI 作者：RiccardoSottini 得分：113",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T14:09:39Z",
+      "time_type": "published",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI"
+    },
+    {
+      "id": "7894c64dc70e906c996c87748f0ded78f3a24c69770d5240af9d95424d522400",
+      "title": "Physics Breakthrough Simulator：HN 讨论：https://news.ycombinator.com/item?id=50678273 原文链接：https://pages.ethanmdavidson.com/ai-physics-breakthrough 作者：machinerychorus 得分：16...",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50678273 原文链接：https://pages.ethanmdavidson.com/ai-physics-breakthrough 作者：machinerychorus 得分：16...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T14:52:45Z",
+      "time_type": "published",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough"
+    },
+    {
+      "id": "ccbba792834f2d30dc25db2fb9d29a23afb700effed3893d45b6ca7db4399cd2",
+      "title": "悄悄降低模型能力就是蓄意破坏",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50678901 原文链接：https://twitter.com/TimSweeneyEpic/status/2126682647862862063 作者：tosh 得分：699",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T15:55:54Z",
+      "time_type": "published",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+    },
+    {
+      "id": "e9cdf64c96a038a01cf38cb6915c498171f1d844c80dca7d94b9defddc0ceb71",
+      "title": "Show HN：Pippin – 从任何设备给你的代理发消息",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50680411 原文链接：https://pippin.chat 作者：cwbuilds 得分：29 大家好，我制作了一种快速向代理发送消息的方法...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T18:17:58Z",
+      "time_type": "published",
+      "url": "https://pippin.chat"
+    },
+    {
+      "id": "818466beb1343118ba11bc1633819b6b6307605d8a110c5e2d4864304ef966e0",
+      "title": "连接到直播并让机器人抛球",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50682041 原文链接：https://balltoss.comma.ai/ 作者：nuwandavek 得分：16",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T21:07:14Z",
+      "time_type": "published",
+      "url": "https://balltoss.comma.ai/"
+    },
+    {
+      "id": "c12ca6c08a31619fc6866366a1976f1c32d2704906b2051537f228cd269c35e7",
+      "title": "Show HN：Venndetta，关于现实世界数据的每日文氏图谜题",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50682432 原文链接：https://trost.co/venndetta/ 作者：matthewtoast 得分：37 HN 朋友们 - 我做了一个关于现实数据的每日小谜题...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-28T21:47:13Z",
+      "time_type": "published",
+      "url": "https://trost.co/venndetta/"
+    },
+    {
+      "id": "c815b8fec2933b91c1502a4d4580ea410ca32cecd009db8b9d1b5e3933233fe3",
+      "title": "Product Hunt：OpenCrawl — 你的编码代理的多人协作工具",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/opencrawl",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/NB6DHZKW6WRLRR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "2d11daf87b1876adffdbdf69bdab49a78ee7a72d8ccc5fc7ba25117f4b157cd0",
+      "title": "Product Hunt：Cognition SWE-2.1 — 具有超快模式且速度提升10倍的长视野编码模型",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/cognition-swe-2-1",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/L4IXT5DC3OYSWZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "a06dbf6c8546c5809dac7ee3aa7a6bd0f74f93f815d8b34a248d967a3f82e821",
+      "title": "Product Hunt：Dex Telemetry — 用于分析的开源 Datadog",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/dex-by-exmergo",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/FPBVRLJH6IWLIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7192f407491c043a10b3ef9f723b625ce6aad73075a0eb2f91dd48ac5b183b48",
+      "title": "Product Hunt：GrayPass — 在代理执行敏感操作前验证谁在控制",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/graypass",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/BS7X47QRXB3HLY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "c292e9d6f65d018aedbcf9556c09082c6571b8a11ae7449a7a07966fae991e7c",
+      "title": "Product Hunt：Microsoft-Decision-1.1 — 微软的决策模型：经过校准、速度提升2倍且现已正式发布 (GA)",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/microsoft-decision-1-1",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/YEWZN5YVVC4TP3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "aedb37073b5475cdaf4f1a722c85203a45a31962e92b3200bda729b5223b912a",
+      "title": "Product Hunt：NOVA — 从开发到部署以及之后的一切",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/nova-26",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/N6FCJPUJDB622K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "fc0d7b39a14cd9181bb508ace3669b6dcc2bfb323ec1acfc993bc19b0fa9560d",
+      "title": "Product Hunt：RetainIQ — 了解哪些客户需要关注、原因以及下一步该做什么",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/retainiq-2",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "789de99e49d0ee24a5efc18150be29772c5fd248fb63d09c88c03ec5148edc0c",
+      "title": "Product Hunt：Superrelay — 你发布的每个应用共用一个收件箱，永不按工单收费",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/superrelay",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/WBQVIF6V7W3QYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "66ff6789ff7ee85a552a5cbf35c3048bef92540c57f1895025212c7724373438",
+      "title": "Product Hunt：airoom — 用于 Claude Code 代理的开源控制室",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/airoom",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ASUVJX6QD7F2DL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "9da2bfea8a4307fa0805d4f78603466c810b6c1fda776497257e26eac20ace80",
+      "title": "Product Hunt：overads.io — 在你睡觉时运行的营销与 GTM（进入市场策略）",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/overads-io",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-28T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RYHZG45LWOJYSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
