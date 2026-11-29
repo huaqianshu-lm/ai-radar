@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+  "content_hash": "68bc9cf685f63aa89b57a121fe7194d4149fe8237e90ab09f39056c85522ce2b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8b716eecbb9560f2a0f09e98a75d9305dfb0a4c9846764bda680275f74ad4f83",
+    "title": "Hugging Face 上包含隐藏恶意软件的 GGUF LLM 模型已导致 2400 名受害者",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50676752 原文链接：https://malspark.com/blog/malicious-gguf-models-hugging-face/ 作者：homarp 得分：279"
+  }
+}

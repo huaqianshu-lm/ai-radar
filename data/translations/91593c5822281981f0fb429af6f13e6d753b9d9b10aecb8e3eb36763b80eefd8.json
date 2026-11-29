@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+  "content_hash": "57319251f35c69955859192b1704edb783600d9431640bcd334905d05a15977f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
+    "title": "代码驱动的 AI 插图比专用图像模型生成的图像更有用",
+    "summary": "2026年下半年发布的先进 LLM 的一个有趣趋势是，它们在视觉推理和创意“设计”方面往往比..."
+  }
+}

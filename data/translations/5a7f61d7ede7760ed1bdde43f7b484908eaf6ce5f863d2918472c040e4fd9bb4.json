@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "content_hash": "b84bf927ab06b204fd16e6e0b2ac144da2d4e0445a8632d9f6fd96085aa76c5e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bb7d17bdebf7d9e2a04799c631fc2d772d3726f035a4d5d8ec71c35a24f7500a",
+    "title": "为什么止步于 Emacs？你或 AI 可以在运行中用 Clojure 重新编程的原生应用",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50677861 原文链接：https://github.com/RiccardoSottini/AffrescoUI 作者：RiccardoSottini 得分：113"
+  }
+}

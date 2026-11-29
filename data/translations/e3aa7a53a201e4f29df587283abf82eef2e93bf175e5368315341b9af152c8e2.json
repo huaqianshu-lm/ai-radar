@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://pippin.chat/",
+  "content_hash": "c12405fe520f2952137832bbc461661923014d359d9c8fff3a3a5345d10f9ed2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e9cdf64c96a038a01cf38cb6915c498171f1d844c80dca7d94b9defddc0ceb71",
+    "title": "Show HN：Pippin – 从任何设备给你的代理发消息",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50680411 原文链接：https://pippin.chat 作者：cwbuilds 得分：29 大家好，我制作了一种快速向代理发送消息的方法..."
+  }
+}

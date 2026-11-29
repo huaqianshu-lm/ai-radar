@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/FPBVRLJH6IWLIP",
+  "content_hash": "7dde38c4491152afb222817a9d2ac4c79a0f9d3f3818e2eaf2ecef46ce691535",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a06dbf6c8546c5809dac7ee3aa7a6bd0f74f93f815d8b34a248d967a3f82e821",
+    "title": "Product Hunt：Dex Telemetry — 用于分析的开源 Datadog",
+    "summary": "Product Hunt 页面：https://www.producthunt.com/products/dex-by-exmergo"
+  }
+}

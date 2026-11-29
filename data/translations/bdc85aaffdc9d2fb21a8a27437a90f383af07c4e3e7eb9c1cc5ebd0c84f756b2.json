@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "content_hash": "a7ff7c4f484d2ccda330a518c4b3dc8c4885efd311ae4d7401cab28e465427b3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "82d791fb8b445f867df4b900dafea46b4c644ccda7c50c31b996f86a13ddc4a8",
+    "title": "任务框架会改变 Claude Code 的工作方式吗？一项初步研究",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50676390 原文链接：https://xinyadu.github.io/blog/claude-code-sabotage.html 作者：abedelez 得分：935"
+  }
+}

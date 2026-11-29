@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+  "content_hash": "d1342bc54b4fa9a4c5a9475bb4aa63ca6c2e0f240a6bc8d5d446bce8ff921de3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "01fcebd386af17fb3721314899a086dcb0c0e543a3e437a46086065767f775fc",
+    "title": "datasette-charts-pie 0.1a0：版本发布：datasette-charts-pie 0.1a0",
+    "summary": "版本发布：datasette-charts-pie 0.1a0。开发者因为不喜欢饼图或环形图所以最初在 datasette-charts 中将其排除了，但后来需要构建一个插件来实现它..."
+  }
+}
