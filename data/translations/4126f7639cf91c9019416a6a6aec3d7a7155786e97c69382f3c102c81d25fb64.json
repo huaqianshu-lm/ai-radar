@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "content_hash": "84ef25ad72c41256b0acc6cf4a9eeed8806ae7f2a0e42bae5f1837d64c99fcbd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5e3b6c9f20fc1150cd860081a5ca11fd1f6fdfec502e80fdd20880a591670e13",
+    "title": "Google Antigravity ACP 使用 \"custom-agent\" 每 token 消耗 4 倍配额",
+    "summary": "来自 Hacker News 的讨论，指出 Google Antigravity ACP 在使用 custom-agent 时会产生每 token 4 倍的配额消耗问题。"
+  }
+}

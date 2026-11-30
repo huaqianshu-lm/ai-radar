@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/SKQFIMSPT23AQN",
+  "content_hash": "1342cd32f454ee77d5d141d920528a655b2968d4394f63d8321d9b63169ce27a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9a35e3ec2848400be7d9356b6cd905ea0db262cc6cc987db8995602ffdedf982",
+    "title": "Product Hunt: GLM-5.4 - Z.ai 的首个循环 Transformer 模型，专为编程构建",
+    "summary": "GLM-5.4 登陆 Product Hunt，这是 Z.ai 推出的首个循环 Transformer 架构模型，专为代码编写场景打造。"
+  }
+}

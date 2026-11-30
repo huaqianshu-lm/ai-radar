@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/CBEULBA4DV2IDS",
+  "content_hash": "676bd680b2faf7d23ce6e9d2fc22f9176f3592473354a18c0f805c18db09cd3c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c6b8683e97d2c608d4ddffd9cdd1c7d60d203bcabdcbfb4bb0b5d3dbf98d219a",
+    "title": "Product Hunt: Skillland - 安装前的 Agent 技能评分工具",
+    "summary": "Skillland 登陆 Product Hunt，提供在安装前对 Agent 技能进行评分的平台。"
+  }
+}

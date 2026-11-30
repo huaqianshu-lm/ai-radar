@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "content_hash": "f0c254bce58cbe95c438fb2c9b123bd43fcbeba95b686fc87148734266c734f4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f6c3adbf52c79b3178a8fe68d8bad68c272c64a5562b25346326a9a8e9cf0302",
+    "title": "elementalsouls / Claude-BugHunter：这是一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令以及跨 24 个核心漏洞整理的 681 个披露报告模式",
+    "summary": "这是一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令以及跨 24 个核心漏洞整理的 681 个披露报告模式。"
+  }
+}

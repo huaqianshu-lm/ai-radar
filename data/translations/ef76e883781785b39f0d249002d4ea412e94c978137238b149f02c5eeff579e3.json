@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/7SLFNIVUFD2BUR",
+  "content_hash": "167bb6403aa379c321e89cef39cd2b995702b9f6c3734aea9445f7c7ead4f022",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "655d389455ca11c340fdca4833d7fb39f15dce38f780f5d392bca1786af29735",
+    "title": "Product Hunt: ContentIn for Agents - 通过 Claude 或 ChatGPT 免费定时发布领英动态",
+    "summary": "ContentIn for Agents 登陆 Product Hunt，支持用户直接通过 Claude 或 ChatGPT 免费规划和安排领英（LinkedIn）帖子的发布。"
+  }
+}

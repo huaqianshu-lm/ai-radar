@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/4A5556UPWPRIDZ",
+  "content_hash": "e65f9af45b1f7ab0f26761505b36f4fad193c52e55da36757a531d4041520e43",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "78bef9f49995e81c2c2a1e70e99eb898837c92a28a2a45c1ad9dae43fb9f2cab",
+    "title": "Product Hunt: Munito AI - 针对开源模型的欧盟推理 API，默认注重隐私",
+    "summary": "Munito AI 登陆 Product Hunt，这是一个面向开源模型的欧盟推理 API，主打默认隐私保护。"
+  }
+}

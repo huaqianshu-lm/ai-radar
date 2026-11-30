@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+  "content_hash": "94fbebc1d2dec28fd59e2eebffc4bfeb0a5b2715236e39a8e4b4fb9d246f50af",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e7e8cb3d14ff0aaf1fc5ea387da241e3fd84463d498fd1bd4a3aef1465517874",
+    "title": "Lenny's Podcast: 编程已被解决——接下来我们该做什么？- Simon Willison",
+    "summary": "Simon Willison 第二次做客 Lenny Rachitsky 的播客节目，探讨了编程被 AI 改变后的下一步方向。"
+  }
+}

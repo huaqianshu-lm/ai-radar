@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+  "content_hash": "ce06f4285fa859150037889f59625e2254855f8d0258be5dabeb36c14f938b54",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "17b57b272351bf3be6c5b62e36bb28475c57758189efc125f5a9db0a417426e6",
+    "title": "sqlite-utils 4.2.2 发布",
+    "summary": "sqlite-utils 发布 4.2.2 版本，这是一个相当大的错误修复版本，包含了多位贡献者的代码贡献。"
+  }
+}

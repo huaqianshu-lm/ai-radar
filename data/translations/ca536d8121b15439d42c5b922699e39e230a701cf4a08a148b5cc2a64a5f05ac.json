@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/LSZGQIHIANAIL3",
+  "content_hash": "0fb6ad8e32cf888f64ee2b832ae43360a906b20df903b947b591be9c9d74ef2a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f10e192c9446b29c8bce8d4784e4f9e3a0e785cfb79f693ab9306c2eefe22a8b",
+    "title": "Product Hunt: Voice Cursor - 用语音操控电脑，其余交由它处理",
+    "summary": "Voice Cursor 登陆 Product Hunt，允许用户通过语音与计算机交互，由工具自动处理后续操作。"
+  }
+}

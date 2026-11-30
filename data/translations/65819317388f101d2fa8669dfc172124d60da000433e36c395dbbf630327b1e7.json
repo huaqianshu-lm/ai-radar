@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://arxiv.org/abs/2611.33896",
+  "content_hash": "282734a247978baa01b477dc912ec828613f8c114ef0b53b546e3188dd6a5d32",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "736bcfb92a8cdfb02ddceb6cefb200d4d2cc7dc526e3381afd5e8cf0913ed41a",
+    "title": "研究人员在不改变输出的情况下将 AI 文本生成速度提升高达 7.5 倍",
+    "summary": "一项新研究表明，在保持输出结果不变的前提下，可以将 AI 文本生成速度提升最多 7.5 倍。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/H7IPHGZKYANT2Z",
+  "content_hash": "ad61b68f8490f27284865d9adfa266936bd538dcce903f2be331dbf669841d91",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "75eb7605f0695567ada30c95fdc29212b1e4036940df8a60d975f5ffc16186f1",
+    "title": "Product Hunt: Scholar Search by Context.dev - 根据模糊记忆查找研究论文",
+    "summary": "Context.dev 推出的 Scholar Search 登陆 ProductHunt，可帮助用户通过模糊的记忆片段来查找学术研究论文。"
+  }
+}
