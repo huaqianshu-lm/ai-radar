@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/3SMAAKHQ4MP4D7",
+  "content_hash": "272bd05ff10245f66cb1cd368b842ede4c0837f6c0c88dbe32372b9d1a6f090c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "06de0f11523faf90b7653a70c586eaf5b399d128b057336a60d7ce86e712878c",
+    "title": "Xiaomi-Lens-0 - 像素级对象定位开源模型",
+    "summary": "Product Hunt 产品页面：Xiaomi-Lens-0 是一个 4B 的开源模型，支持在像素级别指向对象。"
+  }
+}

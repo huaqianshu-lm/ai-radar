@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+  "content_hash": "22f4de567b7a18d2e14507ade22f81f21734173b04c3f52160e45aaaa654a747",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "875964707b24b127a6e1e9b3082e3c94114e6d76126760bcb7b56aeaee99be7b",
+    "title": "DoorDash 在不损失准确性的前提下将 LLM 搜索成本降低了 98%",
+    "summary": "DoorDash 分享了他们在保持搜索准确性的同时，如何将大语言模型搜索成本削减 98% 的博客文章。"
+  }
+}

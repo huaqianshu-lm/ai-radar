@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/mistral-multimodal-embed",
+  "content_hash": "a17b9e4e60666a312a61c776c8d309133b0a96a085a6031db0e05ce168d0223f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "47bb3376ffa7931ebf73362251b4a3a2832251fc506837240b16da33cc18409b",
+    "title": "Mistral Multimodal Embed，又名 Clipstral | Mistral",
+    "summary": "Mistral Multimodal Embed（又名 Clipstral）是一个功能强大的 12 亿参数开源多模态模型，它将图像、视频和多语言文本统一..."
+  }
+}

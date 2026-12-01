@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.hetzner.com/ai/inference-api",
+  "content_hash": "269764abceef92d63ee33e0345cbbd4f8fddcb656915eab78a2567697eb64b43",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
+    "title": "Hetzner 推理 API",
+    "summary": "Hetzner Inference API 相关页面。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "content_hash": "c6384f6e4d57c3a43a6a3ccf2c85b33669f306ef90d3df76afa30d534ad97147",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1",
+    "title": "奇境中的 Edge AI",
+    "summary": "如果你了解我，可能已经知道我对 Edge AI（以及 tinyML）充满热情。如果你问我为什么，答案是..."
+  }
+}

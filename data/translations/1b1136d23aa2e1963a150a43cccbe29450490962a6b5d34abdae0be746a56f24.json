@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/nvidia/autofa",
+  "content_hash": "3664d37db603e93154577c92ecd7aa7996127dc5c344a54c9ad076057991c530",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88",
+    "title": "AutoFA：迈向有针对性的 AI 改进",
+    "summary": "评估分数告诉我们模型失败的频率，而不是原因。一个分数告诉你模型失败了，但没有告诉你原因..."
+  }
+}

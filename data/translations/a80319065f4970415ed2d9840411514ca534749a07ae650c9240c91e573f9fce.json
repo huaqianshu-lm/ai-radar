@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-11-30",
+  "content_hash": "d24254fbf16b8ac556c186f29d263c173c8cbf49aeade61ceb2f66f6f550efd1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "065d8468747d709ca7a096487d12cde23009e8c2105c0554cb0f58223807ab06",
+    "title": "Gemini 账号封禁、Nvidia Auto-ontology、Claude 破坏传闻",
+    "summary": "d1.3-ultra 是一个在真实扫描文档、收据、表格、长报告以及本地格式日期上训练的决策模型，它可以对选项进行排序等..."
+  }
+}

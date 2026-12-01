@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "content_hash": "24e3824beb0956f96b30cf0becb610af99176312d5cba0fa0d2e28c3b16eaddf",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "db3c60c3333958818f2342adc5b2fc8ab7de6488ce8441b37385a9413d9b946f",
+    "title": "Agent 封装的可视化指南",
+    "summary": "来源于 Hacker News 的讨论，提供关于 Agent Harnesses（Agent 封装/框架）的可视化指南。"
+  }
+}

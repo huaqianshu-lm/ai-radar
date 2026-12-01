@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/AAMBZBL4EBXW3X",
+  "content_hash": "29441b9387204212b3425fbce224c199aba219ff4c44d1ca00a18b8453cd933f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "11895e4c9a4768a8e38bf1b9297ae1287059c1fb52d7bd99bc12672c4d871430",
+    "title": "Watari - 客服工单转 PR 与更新工具",
+    "summary": "Product Hunt 产品页面：Watari 可以将支持工单转化为代码合并请求（PR）草稿和客户更新内容。"
+  }
+}

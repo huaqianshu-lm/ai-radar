@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+  "content_hash": "4697814d532a0859c09c4173d73b085ef80b214fa2ab6db08d41a52f0b107bb1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6e076465e98516ffa08a7e3d08a8fda9a44036d37930014d21d8248e995b7319",
+    "title": "美国公共部门网络防御者可以在 GovCloud 中使用 Mythos 发现漏洞",
+    "summary": "来源于 Hacker News 的讨论，涉及使用 Claude Mythos 5.2 在 AWS GovCloud 中查找漏洞。"
+  }
+}

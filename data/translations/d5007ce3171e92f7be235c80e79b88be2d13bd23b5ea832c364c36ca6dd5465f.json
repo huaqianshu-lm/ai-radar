@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "content_hash": "b59522ef4a83aca45b47865f2bf4413187a4a75bb0d589fc8200feef8766ec96",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
+    "title": "Smart Biz iT 使用 dots 为小企业构建网络教练",
+    "summary": "创始人 Shawn Thornton 的 dot 可以协调任务、跟进并捕捉问题，在开发 SecuriNav 的同时帮助其小团队服务客户。"
+  }
+}

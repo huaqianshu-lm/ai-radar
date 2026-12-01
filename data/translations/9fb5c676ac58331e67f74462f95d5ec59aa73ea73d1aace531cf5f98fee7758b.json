@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/pq-is-still-safe",
+  "content_hash": "fb65d2f3c5a155752e7f39bd3f7ff80a04f20fa0736d5d98130c771205944cad",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2095bf3e0f1c4325c77833da4ac03e6edf14c446c3d0a920615049fb64e59cdc",
+    "title": "后量子密码学仍然是安全的",
+    "summary": "Anthropic 发布了关于后量子密码学背后的格密码问题的新数学研究。这些攻击需要尚不存在的量子计算机，且运行时间更长..."
+  }
+}

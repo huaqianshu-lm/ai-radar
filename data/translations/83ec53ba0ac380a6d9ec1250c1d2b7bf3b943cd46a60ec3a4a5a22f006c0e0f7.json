@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://cirg.org/statements/1",
+  "content_hash": "4fce6c1cd213ae071b690a6f8549a82bd0f18acafd5285f4a568b1b11e137cd8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e6ef8a218293403a3a38b0996729d9e0fae0157084734035ce4fe84dc7322c20",
+    "title": "对 Anthropic 关于格密码学研究发现的初步评估",
+    "summary": "Hacker News 讨论帖，收录了关于 Anthropic 在格密码学方面研究发现的初步评估。"
+  }
+}

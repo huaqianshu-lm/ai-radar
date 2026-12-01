@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/4D32BXACOGLTBI",
+  "content_hash": "ec85acdc31a44194379962ba3423afc75ef0dd198b476b48879fafd0dbd75cab",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b68bdeb757f5293a68d2adc7d2ba1f029fd5ea408493df5187edd31b892a79ff",
+    "title": "QuickVOC - 带有 AI 代理的 CRM",
+    "summary": "Product Hunt 产品页面：QuickVOC 是一款包含 AI 代理的 CRM 系统，可进行自动回复、跟进和拨打电话。"
+  }
+}

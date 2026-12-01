@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "content_hash": "0c766938bba8c35c2a90271fbe18b5a6b472b7d65f6b30d46114c0d7aeedbafd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+    "title": "Hugging Face 上的开源现状：2026 年秋季",
+    "summary": "这篇文章审视了整体开源 AI 景观，并重点介绍了 2026 年夏季以来的变化。"
+  }
+}

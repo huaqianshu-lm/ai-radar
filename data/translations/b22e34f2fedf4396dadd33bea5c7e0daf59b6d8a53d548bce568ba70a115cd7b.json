@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Nov/30/week-progress",
+  "content_hash": "9dc0a8d458135934bec4c84b685078ea0f5f153f25f80ab4073221ed7ec86d2f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "58cacbea92d686c370a5d37d1e5ae174b6c70868e3b41bd91956477b9b5c61dd",
+    "title": "Week Progress (周进度)",
+    "summary": "一个非常具体的工具：我的 Anthropic 订阅额度在每周三上午 11 点重置，但 Claude Code 以其他方式报告配额..."
+  }
+}

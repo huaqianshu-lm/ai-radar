@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/allenai/olmicro",
+  "content_hash": "94df1286c588fdd60c6d6bfc79cdb29bee0cf6b837ce61118ba5546244d96191",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e",
+    "title": "介绍 Olmicro：公开构建的小型高效混合模型",
+    "summary": "今天我们发布 Olmicro，这是一套包含五个完全公开构建的小型高效混合模型的套件，包含技术报告、模型和代码。"
+  }
+}

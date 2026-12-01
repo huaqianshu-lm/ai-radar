@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/canva",
+  "content_hash": "be1538e5632fa9c3aa7fe35ac85bebd69bdc503beeb146d9ad17b83d3bd1a6cf",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "177292e92b24d1c8904f41210b250fa61d2558672ecabf25e9b8a6a135ffe362",
+    "title": "Canva 如何在 AI 时代竞争：模型、评估与 MCP",
+    "summary": "我们与 Canva 的 AI 研究负责人探讨了其新的 AI 模型：用于规划和生成图像的 Craft，以及用于编辑设计的 Brush。"
+  }
+}

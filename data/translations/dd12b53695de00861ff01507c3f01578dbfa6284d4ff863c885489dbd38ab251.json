@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "content_hash": "30fc5db5708c63e29203a568268ee8c8e0b4f64ffef2f1e8e096917e5baa7b7a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d8ce1ccdf4ac4fcbf88f2cde6333f722dbb5a1ae2d5179e249bad0231e194705",
+    "title": "Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型",
+    "summary": "介绍了 IBM granite 的 granite-docling-v2-compact-vision-language-models 紧凑型视觉语言模型。"
+  }
+}
