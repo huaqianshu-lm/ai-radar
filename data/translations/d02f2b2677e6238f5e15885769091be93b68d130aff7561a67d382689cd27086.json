@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/keyrings-textorca-watermark",
+  "content_hash": "2280e258afbcddad9ed7c45ea6f9a36dc5edda78cace58d33fa3c78d3191afc0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f428fd236726746dfb2fd5093111a5a0944e8209436d310fa5162504316d0d80",
+    "title": "Keyrings 和 TextOrca：通过推测解码提供的无失真水印与更强的检测器 | Mistral",
+    "summary": "Keyrings 引入了一种使用带有秘密 PRF 密钥的 Gumbel-max 采样技术的无失真大模型水印方法，确保了无失真的 Token 分布..."
+  }
+}

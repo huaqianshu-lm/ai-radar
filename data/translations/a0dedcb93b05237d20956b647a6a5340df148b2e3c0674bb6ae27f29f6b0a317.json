@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "content_hash": "60db89f10aef2b724ff76911def7c6d30187274795f0a00749d501c91117c896",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
+    "title": "Google Antigravity：智能体科学文献工作流 — Google DeepMind",
+    "summary": "借助 Google Antigravity 实现准确的科学数据整理与引文验证，帮助研究人员减少查阅文档的时间，将更多时间..."
+  }
+}

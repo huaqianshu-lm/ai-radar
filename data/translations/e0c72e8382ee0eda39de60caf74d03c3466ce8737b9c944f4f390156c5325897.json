@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/1/ty",
+  "content_hash": "ca2475c3c911e447a97e7e3ddf4cce04ea344e84a1b1747a9546363d28e31f5e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3e0f5d5d0d5d64ac227889d9e9e212909074ca8b8474523e2ee883d8cf699ad5",
+    "title": "ty 1.0：Astral 针对 Python 推出的快速类型检查器 ty 现已发布 1.0 版本，他们现在“建议将其用于生产环境”",
+    "summary": "Astral 针对 Python 推出的快速类型检查器 ty 现已发布 1.0 版本，他们现在“建议将其用于生产环境”。ty 现在是默认且部署最广泛的类型检查器..."
+  }
+}

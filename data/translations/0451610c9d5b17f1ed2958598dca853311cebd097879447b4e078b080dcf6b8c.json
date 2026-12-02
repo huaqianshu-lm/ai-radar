@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "content_hash": "f77f008b41737d31255b743adb6df858da2687c3751d62ec382437bde4d027e2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
+    "title": "EVA-Bench 实现多语言化：英文评分没有告诉你的事",
+    "summary": "大多数现有的语音智能体基准测试（包括 EVA-Bench 的最初发布版本）都在评估..."
+  }
+}

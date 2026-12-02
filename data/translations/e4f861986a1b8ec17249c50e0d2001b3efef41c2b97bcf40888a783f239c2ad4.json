@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+  "content_hash": "b75e379d750e761261383ab3053863fbd68619332eeeff9323759228393e391f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c696bb3104ceae1918c06797f76e2fa1164e6718b14933017dad3ede6a129c72",
+    "title": "随着 AI 驱动的攻击激增，不堪重负的网络公司开始拒绝黑客受害者",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50731275，原文链接：https://www.msn.com/en-us/news/other/ar-AA2ixkub，作者：bookofjoe，评分：34"
+  }
+}

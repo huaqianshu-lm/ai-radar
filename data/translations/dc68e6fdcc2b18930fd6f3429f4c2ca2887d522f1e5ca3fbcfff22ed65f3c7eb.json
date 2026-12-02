@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "content_hash": "2e739aa61cea345b1d18880afeafe862d91632cafb60bcd5fe6876aac62261d2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
+    "title": "OpenAI 与 AWS 在 re:Invent 上扩大合作伙伴关系",
+    "summary": "OpenAI 和 AWS 正在扩大合作伙伴关系，以帮助企业加强网络防御并将 AI 投入生产。"
+  }
+}

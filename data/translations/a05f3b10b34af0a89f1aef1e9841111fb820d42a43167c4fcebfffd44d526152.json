@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+  "content_hash": "6d07a1c6e7a7b149c679d097a005981db526373f0d8bf2033b34f2f3fb58aea6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8fdf28f61edc302e531dab4aad5f099dad8aae7e2a038ba588c0218ca320620c",
+    "title": "Datasette 中的大型 CSV 导入（Datasette 降临日第 1 天）",
+    "summary": "我的开源项目 Datasette 今年积累了许多我一直没有好好做介绍的新功能..."
+  }
+}

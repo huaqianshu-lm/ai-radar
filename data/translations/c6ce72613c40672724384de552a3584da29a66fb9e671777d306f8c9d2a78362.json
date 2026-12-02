@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/glm-5-4",
+  "content_hash": "e130a3a1465a89f134b8d0679731fbd04ad0291ede4d88bf732769aa8d353737",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "aebbfcc22f9e39429d85af5908934ffd97580d747bc815489850a100adeca17b",
+    "title": "GLM 5.4 现已登陆 Mistral Cloud | Mistral",
+    "summary": "Mistral Cloud 现在提供 Z.ai 的最新旗舰编程与智能体模型 GLM-5.4，具备高级推理、图像输入支持以及 1M 上下文..."
+  }
+}

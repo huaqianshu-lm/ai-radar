@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+  "content_hash": "0d7468f3a0e6d2d23ced08bf54c5840993db02ae97fd51a2ba3af63969b3c5d8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9a9ec8024826b4f18f493049c8f1cd704e507cb07573554bf95f83bbdba73654",
+    "title": "GameMaker 采纳 Godot 的 AI 政策以建立一致性",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50729675，原文链接：https://gamemaker.io/en/blog/gamemaker-ai-contributions，作者：ivorius，评分：152"
+  }
+}

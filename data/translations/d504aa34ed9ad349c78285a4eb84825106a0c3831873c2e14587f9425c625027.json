@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+  "content_hash": "4f936abccefb46cdefd20dcc263c7822332faac7aa3ce06f2017ee247a297f63",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5d7d569a229a19e52c161ac4388cf729a925b9450b0db04e6a96c6f6fbed26ff",
+    "title": "datasette 1.0a46：版本发布：datasette 1.0a46",
+    "summary": "版本发布：datasette 1.0a46。这个 Alpha 版本中的一大新功能是大规模 CSV 导入，我在新的降临历（Advent Calendar）系列视频的第一集中进行了演示..."
+  }
+}

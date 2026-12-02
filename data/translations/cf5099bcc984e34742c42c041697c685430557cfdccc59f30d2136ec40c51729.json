@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-02",
+  "content_hash": "65b089b6d88802387bb5732fc524981a1f526de1fcf5564288d44b042f058568",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "efd22f243bbc44b89f7bad858ce0c0354d2afa0758ae22e2d325f268d8bd35bb",
+    "title": "Amazon Ergo 🏋️、Nemotron 4 ⚙️、后训练现状 🧠",
+    "summary": "Amazon 发布了其首个开源权重模型 Ergo，专为编程和 AI 智能体构建。这个拥有 1.1 万亿参数的模型在美国开源权重模型中排名第一..."
+  }
+}

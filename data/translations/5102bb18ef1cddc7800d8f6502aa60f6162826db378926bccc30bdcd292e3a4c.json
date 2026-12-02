@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/content-authenticity",
+  "content_hash": "fcca04aa7bc4e110df54829c7f5b1fc3ccf1aaf7efbf9677f6c57d5ce93618db",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6ceb81f63199a4b7e8c3fa86a92cd81835033bbb940322d2845e0a326e26f8a6",
+    "title": "用于生成式 AI 透明度的内容真实性和检测工具 | Mistral",
+    "summary": "Mistral 在其产品中引入了生成式输出标记与检测功能，结合了数字水印和元数据（遵循 C2PA 标准）..."
+  }
+}

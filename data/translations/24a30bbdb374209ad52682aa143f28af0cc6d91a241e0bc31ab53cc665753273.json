@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+  "content_hash": "9f1c0d4fc6e3349bd239e6376b30adccbedced76134590796f0a77f360b1f09e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f4a660aad11ca908181d1a6053e87c0a6f102da7acb0ec9818b47562b1513f81",
+    "title": "Voxtral Transcribe 3：底层原理。| Mistral",
+    "summary": "在这篇博客文章中，我们介绍了 Voxtral Transcribe 3 和 Voxtral Transcribe Realtime 3（一系列语音模型）背后的架构和训练方法..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://deepmind.google/models/gemma/cellgemma",
+  "content_hash": "f05ae343a9847b3b860d2b578ad9aea747609e1e1ee65f43c977f7c06cf7917a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
+    "title": "CellGemma – 旨在加速新癌症疗法发现的模型",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50726701 原文链接：https://deepmind.google/models/gemma/cellgemma/ 作者：estebandalelr 分数：493"
+  }
+}

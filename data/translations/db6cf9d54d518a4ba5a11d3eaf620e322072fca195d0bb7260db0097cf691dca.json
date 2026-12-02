@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.aboutamazon.com/amazon-ergo",
+  "content_hash": "ab7772f925ba71654ef9342ad325a7c230b80bb8ccfa7013b81b914e8ca3278e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0cc8ad6c16bce6743ae8b079c47f04349979f1233b212e2354f1148f9557ef17",
+    "title": "Amazon Ergo：一个快速、具有成本效益的开源权重模型",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50718402 原文链接：https://www.aboutamazon.com/amazon-ergo 作者：mtw14 分数：1728"
+  }
+}

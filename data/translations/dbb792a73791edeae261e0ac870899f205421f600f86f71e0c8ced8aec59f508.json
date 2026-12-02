@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "content_hash": "bfcda7691fc8242da812cbe7f95f9d8a3f93f4ad6cfca9fb70cf8ba0981b5b71",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
+    "title": "推出 MolmoWeb 2：通过强化学习推进开源视觉网络智能体的发展",
+    "summary": "📄 技术报告 | 🤗 模型与数据 | 💻 代码 | 🌐 演示。今天，我们推出..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/jingyaogong/minimind",
+  "content_hash": "8ecb4ace46bb36c63fdf00fc6e96f5ae9aa2176dedba1b8b0ac206b96c8181ff",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b03e856411c0697d16197b2f4a0ae82209cac26de8d5709a9f44bd4978f524ec",
+    "title": "jingyaogong / minimind：🧠 两小时从 0 训出你的 64M 大模型",
+    "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. - Language: Python - 557 stars today"
+  }
+}
