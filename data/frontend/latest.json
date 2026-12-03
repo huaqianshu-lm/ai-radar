@@ -1,385 +1,375 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
-      "title": "OpenAI 与 AWS 在 re:Invent 上扩大合作伙伴关系",
-      "summary": "OpenAI 和 AWS 正在扩大合作伙伴关系，以帮助企业加强网络防御并将 AI 投入生产。",
+      "id": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
+      "title": "Leave a Nest 的 CIO 如何通过 dot 发现过期的幻灯片",
+      "summary": "在研讨会的前一天，George Yoshida 的 dot 发现了一张过期的幻灯片。Leave a Nest 的 CIO 分享了他的 dot 如何帮助他在 Slack 中处理 IT 请求。",
       "source": "OpenAI News",
       "source_type": "official",
-      "display_time": "2026-12-01T16:30:00Z",
+      "display_time": "2026-12-02T20:00:00Z",
       "time_type": "published",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
     },
     {
-      "id": "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
-      "title": "在 ChatGPT 中为更多用户带来 Dots 功能",
-      "summary": "Dots 现已在全球 ChatGPT Plus 用户中推出。这是一个主动式助手，可处理日常任务、跨应用工作，并在家庭和工作场景中提供帮助...",
+      "id": "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
+      "title": "对前沿智能的需求",
+      "summary": "OpenAI 经济研究部门探讨了企业对前沿推理模型的使用如何增长，以及使用情况在不同角色和能力之间有何差异。",
       "source": "OpenAI News",
       "source_type": "official",
-      "display_time": "2026-12-02T00:00:00Z",
+      "display_time": "2026-12-02T20:00:00Z",
       "time_type": "published",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     {
-      "id": "6ceb81f63199a4b7e8c3fa86a92cd81835033bbb940322d2845e0a326e26f8a6",
-      "title": "用于生成式 AI 透明度的内容真实性和检测工具 | Mistral",
-      "summary": "Mistral 在其产品中引入了生成式输出标记与检测功能，结合了数字水印和元数据（遵循 C2PA 标准）...",
-      "source": "Mistral AI News",
+      "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
+      "title": "Pillsbury 正在重新思考如何获取其集体法律知识",
+      "summary": "AI 首席官 Oz Benamram 解释了 AI 如何帮助律师利用该事务所以往的工作成果，同时将法律判断权掌握在自己手中。",
+      "source": "OpenAI News",
       "source_type": "official",
-      "display_time": "2026-12-02T18:01:58Z",
-      "time_type": "fetched",
-      "url": "https://mistral.ai/news/content-authenticity"
+      "display_time": "2026-12-03T08:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/pillsbury"
     },
     {
-      "id": "aebbfcc22f9e39429d85af5908934ffd97580d747bc815489850a100adeca17b",
-      "title": "GLM 5.4 现已登陆 Mistral Cloud | Mistral",
-      "summary": "Mistral Cloud 现在提供 Z.ai 的最新旗舰编程与智能体模型 GLM-5.4，具备高级推理、图像输入支持以及 1M 上下文...",
-      "source": "Mistral AI News",
+      "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "title": "我们如何衡量对齐",
+      "summary": "我们通过静态评估、训练和部署过程中的监控以及对抗性审计来衡量对齐。我们解释了每种方法能够揭示的内容以及...",
+      "source": "OpenAI News",
       "source_type": "official",
-      "display_time": "2026-12-02T18:01:58Z",
-      "time_type": "fetched",
-      "url": "https://mistral.ai/news/glm-5-4"
+      "display_time": "2026-12-03T12:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/how-we-measure-alignment"
     },
     {
-      "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
-      "title": "Google Antigravity：智能体科学文献工作流 — Google DeepMind",
-      "summary": "借助 Google Antigravity 实现准确的科学数据整理与引文验证，帮助研究人员减少查阅文档的时间，将更多时间...",
-      "source": "Google DeepMind Blog",
+      "id": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂工作流的安全",
+      "summary": "NightFalcon 将 Intuit 的业务背景与 OpenAI 的网络安全能力相结合，以自动化调查并指导补救。",
+      "source": "OpenAI News",
       "source_type": "official",
-      "display_time": "2026-12-02T18:01:58Z",
-      "time_type": "fetched",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+      "display_time": "2026-12-03T14:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/intuit"
     },
     {
-      "id": "a0595c813318ccae8c08950da5c942c92349612b84631a22de879ac40ef1f743",
-      "title": "投资公共利益 Anthropic",
-      "summary": "今天，我们承诺将 Anthropic 的一部分股份捐赠给 Anthropic Public Benefit Fund，这是一个新成立的全资实体，其结构增加了利益相关者的参与度。",
+      "id": "e308a84a77ae00d83193b9513b7cd6ebd3e543714c502c5364a85b3cd224a8c8",
+      "title": "Anthropic 公布首次公开募股定价",
+      "summary": "Anthropic, PBC 今天将其 A 类普通股的首次公开募股定价为每股 83.00 美元。此次发售包含 980,000,000 股 A 类股票...",
       "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-02T18:01:58Z",
+      "display_time": "2026-12-03T22:00:10Z",
       "time_type": "fetched",
-      "url": "https://www.anthropic.com/news/public-benefit-fund"
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     },
     {
-      "id": "f428fd236726746dfb2fd5093111a5a0944e8209436d310fa5162504316d0d80",
-      "title": "Keyrings 和 TextOrca：通过推测解码提供的无失真水印与更强的检测器 | Mistral",
-      "summary": "Keyrings 引入了一种使用带有秘密 PRF 密钥的 Gumbel-max 采样技术的无失真大模型水印方法，确保了无失真的 Token 分布...",
-      "source": "Mistral AI News",
+      "id": "f059aa0bec0fcff542c012f46dc4d2b536ada0d97a5dbf638d89b037c1d4f117",
+      "title": "关于过渡到后量子密码学的联合声明 Anthropic",
+      "summary": "来自 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 的联合声明：我们强烈支持美国政府发布的...",
+      "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-02T18:01:58Z",
+      "display_time": "2026-12-03T22:00:10Z",
       "time_type": "fetched",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark"
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
     },
     {
-      "id": "f4a660aad11ca908181d1a6053e87c0a6f102da7acb0ec9818b47562b1513f81",
-      "title": "Voxtral Transcribe 3：底层原理。| Mistral",
-      "summary": "在这篇博客文章中，我们介绍了 Voxtral Transcribe 3 和 Voxtral Transcribe Realtime 3（一系列语音模型）背后的架构和训练方法...",
-      "source": "Mistral AI News",
+      "id": "f5181232575fa5dec618631644eb283c77ea91dc6704e9b5aed72f3083e814b2",
+      "title": "安全 Anthropic",
+      "summary": "安全标题描述日期 - 2026年9月10日 ### 检测和应对 AI 滥用：2026年9月 在过去八个月中，我们的威胁情报团队...",
+      "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-02T18:01:58Z",
+      "display_time": "2026-12-03T22:00:10Z",
       "time_type": "fetched",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
+      "url": "https://www.anthropic.com/news/security"
     },
     {
-      "id": "78487123dae8bd7979323bacc000fdf66e53e361db83f360d5c5880a5d249ccc",
-      "title": "引用 Josh Dunsterville",
-      "summary": "由 SpaceXSI（前身为 SpaceXAI、前身为 xAI）推出的 Grok Build（此前为 Cursor，不可与之前的 Grok Build 混淆，现为 Grok Build 终端）...",
+      "id": "e08fbd48b04ee7ac0404a8373405539ec96095724c97a6a74a9cbf4b81cda099",
+      "title": "datasette 1.0a47：版本发布：datasette 1.0a47 今天的 Datasette alpha 版本包含几个出色的新功能：传入的多对一现在以相同的方式在表格页面上呈现...",
+      "summary": "版本发布：datasette 1.0a47 今天的 Datasette alpha 版本包含几个出色的新功能：传入的多对一现在以相同的方式在表格页面上呈现...",
       "source": "Simon Willison",
       "source_type": "developer",
-      "display_time": "2026-12-01T16:10:18Z",
+      "display_time": "2026-12-02T20:09:05Z",
       "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/"
     },
     {
-      "id": "69fb8dff93e93bb660922d0a113e314cd21c4ac5174135dcc395667a0d39fee4",
-      "title": "Gemini 4 如何让 Google DeepMind 重返前沿 — Melvin Johnson & Omar Sanseviero",
-      "summary": "Google DeepMind 的 Melvin Johnson 和 Omar Sanseviero 做客 AI Engineer CODE，解释 Gemini 4 如何学会从事真正的工程工作...",
-      "source": "Latent Space",
-      "source_type": "developer",
-      "display_time": "2026-12-01T20:18:12Z",
-      "time_type": "published",
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
-    },
-    {
-      "id": "4f23a24025ba47dbee64bde9b3bfcb72c1cebaaa550830729e5cc0ccbddd5957",
-      "title": "AT Protocol：Spaces 公开测试版现已上线",
-      "summary": "AT Protocol 的重大新功能，AT Protocol 是 Bluesky 使用的开放协议标准和网络。在此之前，一切...",
+      "id": "70f15eaf69d2d8ffd93197b0c16dddd8d573c90e84a729ee5f3067f370857dd9",
+      "title": "Datasette Charts：Datasette 倒计时日历第 2 天",
+      "summary": "Datasette Charts：Datasette 倒计时日历第 2 天 Datasette Charts 是 Datasette 的一个全新插件，它根据数据的形态自动建议图表...",
       "source": "Simon Willison",
       "source_type": "developer",
-      "display_time": "2026-12-01T20:48:54Z",
+      "display_time": "2026-12-02T23:59:03Z",
       "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
     },
     {
-      "id": "3e0f5d5d0d5d64ac227889d9e9e212909074ca8b8474523e2ee883d8cf699ad5",
-      "title": "ty 1.0：Astral 针对 Python 推出的快速类型检查器 ty 现已发布 1.0 版本，他们现在“建议将其用于生产环境”",
-      "summary": "Astral 针对 Python 推出的快速类型检查器 ty 现已发布 1.0 版本，他们现在“建议将其用于生产环境”。ty 现在是默认且部署最广泛的类型检查器...",
-      "source": "Simon Willison",
-      "source_type": "developer",
-      "display_time": "2026-12-01T21:53:09Z",
-      "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/1/ty/"
-    },
-    {
-      "id": "5d7d569a229a19e52c161ac4388cf729a925b9450b0db04e6a96c6f6fbed26ff",
-      "title": "datasette 1.0a46：版本发布：datasette 1.0a46",
-      "summary": "版本发布：datasette 1.0a46。这个 Alpha 版本中的一大新功能是大规模 CSV 导入，我在新的降临历（Advent Calendar）系列视频的第一集中进行了演示...",
-      "source": "Simon Willison",
-      "source_type": "developer",
-      "display_time": "2026-12-01T23:08:10Z",
-      "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/"
-    },
-    {
-      "id": "8fdf28f61edc302e531dab4aad5f099dad8aae7e2a038ba588c0218ca320620c",
-      "title": "Datasette 中的大型 CSV 导入（Datasette 降临日第 1 天）",
-      "summary": "我的开源项目 Datasette 今年积累了许多我一直没有好好做介绍的新功能...",
-      "source": "Simon Willison",
-      "source_type": "developer",
-      "display_time": "2026-12-01T23:59:01Z",
-      "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
-    },
-    {
-      "id": "efd22f243bbc44b89f7bad858ce0c0354d2afa0758ae22e2d325f268d8bd35bb",
-      "title": "Amazon Ergo 🏋️、Nemotron 4 ⚙️、后训练现状 🧠",
-      "summary": "Amazon 发布了其首个开源权重模型 Ergo，专为编程和 AI 智能体构建。这个拥有 1.1 万亿参数的模型在美国开源权重模型中排名第一...",
+      "id": "1f55f14b8c4804526923f2d5beb649de27cca4c7a87840a5ad4f523c5b41f29c",
+      "title": "Gemini 4 Live 🎙️、Jeff Dean 融资 1.2 亿美元 💰、MCP 文件系统 🌐",
+      "summary": "Google 发布了实时语音模型 Gemini 4 Live，以及用于实时语音翻译的 Gemini 4 Live Translate。Gemini 4 Live 在 0.39 秒内开始响应...",
       "source": "TLDR AI",
       "source_type": "curated",
-      "display_time": "2026-12-02T00:00:00Z",
+      "display_time": "2026-12-03T00:00:00Z",
       "time_type": "published",
-      "url": "https://tldr.tech/ai/2026-12-02"
+      "url": "https://tldr.tech/ai/2026-12-03"
     },
     {
-      "id": "d5f9bacdb37fd7d5c96a49c58b1056293e0655cd265402b9c79effb77435ddd0",
-      "title": "[AINews] Amazon Ergo 1.1T-A55B：新的美国开源权重领头羊……击败了 Thinky？",
-      "summary": "2026 年 12 月 1 日 — Amazon，开源前沿实验室？",
+      "id": "93f1db290cb2584a5a2fedfb1da903078bb726108ffa85a4e32c926b6dd75e24",
+      "title": "🔬 为什么 LLM 可能会在理解生物学之前先掌握科学方法 — Sri Kosuri, Octant",
+      "summary": "在理解细胞内部发生的事情之前，AI 能否擅长选择下一个实验？Octant 联合创始人兼 CEO Sri Kosuri 加入 Brandon Anderson...",
       "source": "Latent Space",
       "source_type": "developer",
-      "display_time": "2026-12-02T00:02:51Z",
+      "display_time": "2026-12-03T02:15:24Z",
       "time_type": "published",
-      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
     },
     {
-      "id": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
-      "title": "EVA-Bench 实现多语言化：英文评分没有告诉你的事",
-      "summary": "大多数现有的语音智能体基准测试（包括 EVA-Bench 的最初发布版本）都在评估...",
+      "id": "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9",
+      "title": "VisionPsy2：推动端侧 VLM 迈向 1B 以下前沿",
+      "summary": "今天，Tether AI Research 很高兴宣布推出 VisionPsy2，这是我们轻量化模型的下一代产品...",
       "source": "Hugging Face Blog",
       "source_type": "developer",
-      "display_time": "2026-12-02T15:06:47Z",
+      "display_time": "2026-12-03T05:01:31Z",
       "time_type": "published",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     },
     {
-      "id": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
-      "title": "推出 MolmoWeb 2：通过强化学习推进开源视觉网络智能体的发展",
-      "summary": "📄 技术报告 | 🤗 模型与数据 | 💻 代码 | 🌐 演示。今天，我们推出...",
+      "id": "992686e9c7cda3b9c9471ad56d05d5e309bb511af2b74ea5cc0f2ec99a4ba52c",
+      "title": "引用 Matthew Prince",
+      "summary": "不要忽视这一点。不要低估它。是的，我们听取了某件事的简报。是的，这是一件大事。不，我们现在还不能向您提供所有细节。但它很紧急...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-03T05:06:41Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+    },
+    {
+      "id": "4b7a3d5c885b7ca6fe10ac262555308d1e8d9e609b70d95b7502fde1ca9a63b9",
+      "title": "[AINews] NSA、Frontier Labs 和超大规模厂商拉响最高警报，要求立即转向后量子密码学",
+      "summary": "2026年12月2日 — Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 基于 Private AI 披露就过渡到后量子密码学发表声明...",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-03T06:03:43Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+    },
+    {
+      "id": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
+      "title": "Molmo 3：为开源视觉语言模型带来 3D 理解和定位能力",
+      "summary": "技术报告 | 模型与数据 | 代码 | 演示 | 解释器 我们正在推出...",
       "source": "Hugging Face Blog",
       "source_type": "developer",
-      "display_time": "2026-12-02T15:59:23Z",
+      "display_time": "2026-12-03T15:55:32Z",
       "time_type": "published",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+      "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
-      "id": "b03e856411c0697d16197b2f4a0ae82209cac26de8d5709a9f44bd4978f524ec",
-      "title": "jingyaogong / minimind：🧠 两小时从 0 训出你的 64M 大模型",
-      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. - Language: Python - 557 stars today",
+      "id": "5dd922e14c0ccf9b5c66ad63951d5dcf462757fcde6001d6834f45d0be1446d2",
+      "title": "HKUDS / CLI-Anything：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - 语言：Python - 今日获得 588 个 Star",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - 语言：Python - 今日获得 588 个 Star",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-02T18:01:58Z",
+      "display_time": "2026-12-03T22:00:10Z",
       "time_type": "fetched",
-      "url": "https://github.com/jingyaogong/minimind"
+      "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
-      "id": "0cc8ad6c16bce6743ae8b079c47f04349979f1233b212e2354f1148f9557ef17",
-      "title": "Amazon Ergo：一个快速、具有成本效益的开源权重模型",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50718402 原文链接：https://www.aboutamazon.com/amazon-ergo 作者：mtw14 分数：1728",
+      "id": "0d2660735665c475fd678b1eedafa08625f21f070026ec928c4037d663ae6ba0",
+      "title": "我们将 1.7 TB 的数据从 pgvector 迁移到我们自己的 Rust 搜索引擎",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=50731995 原始网址：https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector 作者：arguiot...",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-01T17:52:30Z",
+      "display_time": "2026-12-02T17:05:49Z",
       "time_type": "published",
-      "url": "https://www.aboutamazon.com/amazon-ergo"
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector"
     },
     {
-      "id": "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
-      "title": "CellGemma – 旨在加速新癌症疗法发现的模型",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50726701 原文链接：https://deepmind.google/models/gemma/cellgemma/ 作者：estebandalelr 分数：493",
+      "id": "bc499e212893359d1ee591da4b91a6b7b45f27414aa31a5306755bc769a240ac",
+      "title": "Agent 运行框架需要它们的 eBPF",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=50740535 原始网址：https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ 作者：ronyw7...",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T08:41:23Z",
+      "display_time": "2026-12-03T03:55:54Z",
       "time_type": "published",
-      "url": "https://deepmind.google/models/gemma/cellgemma/"
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
     },
     {
-      "id": "ab8aa3015f9c7a10eb0cdcc27f4167ad8856e62bcb9006d62808ee735180d57a",
-      "title": "苦涩的教训吞噬了你的 AI 工厂",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50727922，原文链接：https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/，作者：adtovkat，评分：2...",
+      "id": "5594ecef1d45da41fe2365efc00624315b654b61a6b0463f3e34d1918b63b199",
+      "title": "Mistral 崩溃动力学，又名 Crashtral",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=50745806 原始网址：https://mistral.ai/news/mistral-crash-dynamics/ 作者：acossta 得分：115",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T11:52:13Z",
+      "display_time": "2026-12-03T14:02:25Z",
       "time_type": "published",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
     },
     {
-      "id": "9a9ec8024826b4f18f493049c8f1cd704e507cb07573554bf95f83bbdba73654",
-      "title": "GameMaker 采纳 Godot 的 AI 政策以建立一致性",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50729675，原文链接：https://gamemaker.io/en/blog/gamemaker-ai-contributions，作者：ivorius，评分：152",
+      "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
+      "title": "MiniMax-M4，一个开源权重、原生多模态的专家混合（MoE）模型",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=50747624 原始网址：https://github.com/MiniMax-AI/MiniMax-M4 作者：cmrdporcupine 得分：349",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T14:48:05Z",
+      "display_time": "2026-12-03T15:52:34Z",
       "time_type": "published",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
-      "id": "1859185c3184bd10101e6a2cdc149b7a5bfd0ccaa47c8ceac151b245561520d4",
-      "title": "Show HN: Warpspec – 在 GPU 上进行 TLA+ 模型检查，速度比 TLC 快 4,600 倍",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50730725，原文链接：https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/，作者：praveenpe...",
+      "id": "db631c2a3324db9b658ee863a06be47954581d39f99406d13b7009558de83aa7",
+      "title": "Show HN: Even More Gestures – 包含 60 个应用预设的 Mac 触控板手势工具",
+      "summary": "Even More Gestures 是一个提供 60 个应用预设的 Mac 触控板手势工具。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T15:51:19Z",
+      "display_time": "2026-12-03T16:07:38Z",
       "time_type": "published",
-      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
+      "url": "https://github.com/parterburn/even-more-gestures"
     },
     {
-      "id": "62473773bf6914bccd6f003c891a05295835770b31590c9526ef524f79bc7a45",
-      "title": "AI 为中期发展做“准备”",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50730923，原文链接：https://anil.recoil.org/notes/ai-prepping，作者：nerdypepper，评分：89",
+      "id": "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
+      "title": "开源权重模型落后闭源模型多远？",
+      "summary": "讨论并分析了当前开源权重模型与领先模型的差距及发展现状。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T16:04:33Z",
+      "display_time": "2026-12-03T16:22:57Z",
       "time_type": "published",
-      "url": "https://anil.recoil.org/notes/ai-prepping"
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
     },
     {
-      "id": "c696bb3104ceae1918c06797f76e2fa1164e6718b14933017dad3ede6a129c72",
-      "title": "随着 AI 驱动的攻击激增，不堪重负的网络公司开始拒绝黑客受害者",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50731275，原文链接：https://www.msn.com/en-us/news/other/ar-AA2ixkub，作者：bookofjoe，评分：34",
+      "id": "ea140642dfa55dccacb5f5506088963cf471c7ec34ecb96e8e6fbffa612964db",
+      "title": "Show HN: ArkType 3.0 – 基于集合论的预编译 TS 验证工具",
+      "summary": "ArkType 3.0 发布，这是一个基于集合论的预编译 TypeScript 验证器库。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T16:23:29Z",
+      "display_time": "2026-12-03T17:15:40Z",
       "time_type": "published",
-      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub"
+      "url": "https://arktype.io/docs/blog/3.0"
     },
     {
-      "id": "7f006054e4be77694029060499b3efca6365f460b0364707aab8da56a7b459cb",
-      "title": "Gemini 4 Live 与 Gemini 4 Live Translate",
-      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50732125，原文链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemi...",
+      "id": "30db554b6557e91b52bf9a29b49c5572680f390ef77da6d4aa4fc39787c334b4",
+      "title": "Prelude 9B：开源欧洲大语言模型",
+      "summary": "Prelude 9B 是一款全新的开源欧洲大语言模型。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-02T17:13:01Z",
+      "display_time": "2026-12-03T17:32:51Z",
       "time_type": "published",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
     },
     {
-      "id": "f35a3aebcf09cc7249b1120ca34b1f8fee9d7242c0ae06214d64e8f2abc0b806",
-      "title": "Product Hunt: Next Gen Zaps by Zapier — 你的智能体构建工作流，Zapier 保持其运行",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/zapier?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "id": "797f46c0549979bcee108675f05e59082a48b88eae38a13b8e3807a4c0da2040",
+      "title": "Flux 3.1 Image：Flux 3.1 图像生成模型相关发布与介绍",
+      "summary": "Flux 3.1 图像生成模型相关发布与介绍。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-03T18:30:20Z",
+      "time_type": "published",
+      "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "id": "eb23731e6ea8cc71bf0abf674425d4c7f4daecf6c9823b33004485bda68cdd9c",
+      "title": "雷德蒙德（Redmond WA）警察局秘密部署 AI 大规模监控系统",
+      "summary": "报道称华盛顿州雷德蒙德警察局秘密实施了基于 AI 的大规模监控。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-03T20:58:47Z",
+      "time_type": "published",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
+    },
+    {
+      "id": "fa9e8694e4a7e56930cba290cd406b379e6276c41cc106e72a193e6e2ac62211",
+      "title": "Product Hunt: Grok Build – 从头重写后的 Cursor 现已更名为 Grok Build",
+      "summary": "Cursor 经过从头重写后，已更名为 Grok Build。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:00:00Z",
+      "display_time": "2026-12-03T08:00:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/Y3D57RKH4GEW44?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/W6L6QI3RHQRGJT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "bc709d4d77d121f7dc71c6f1c3fa63a16bed373a7e75a78024b73640887f36a4",
-      "title": "Product Hunt: Willow for Android — 在任何应用中将你的语音转化为可直接发送的文本",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+...",
+      "id": "1e96a8e6fe79b0c1e1b68e063a155aa56562f681e916c5a0df0b6e659ad27091",
+      "title": "Product Hunt: pagent – 零繁琐的 A/B 测试 AI 实验工程师",
+      "summary": "pagent 是一款无需繁琐手动操作、由 AI 驱动的 A/B 测试实验工程师工具。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:00:00Z",
+      "display_time": "2026-12-03T08:00:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/3XTL6UKSYE6DFB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/MFM2HKU2KYY4TB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "71366306ff9485427e72b1ce150159b1a7a63e6f8fa3f4f3c579e460b134caf8",
-      "title": "Product Hunt: Amazon Ergo — 亚马逊的开源权重编程 AI，速度超过 400 tokens/sec",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
+      "id": "5ef09357fe75ea207871c74536f62b42e90f227486bc01536507e333fd66de29",
+      "title": "Product Hunt: Dark Studio – 将 AI 代理转化为熟练视频编辑的工具",
+      "summary": "Dark Studio 可以将 AI 代理转变为具备专业技能的视频剪辑师。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/LKEAIVFAWQDDVF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/HMFGWYBENYNLMQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "c87fb489c8603fd9a68b19812de0f8170f9a5c6662cd5420139a13d098ba85bc",
-      "title": "Product Hunt: Atelier Social MCP — 让你的 AI 智能体运行你的社交媒体",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/atelier-social-mcp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28...",
+      "id": "1f3da4719a1d2605284ae02b4baa417ba7c4733e97c5ff3277a6f723e18f2af2",
+      "title": "Product Hunt: Eevi – 支持语音对话并现已接入 Apple CarPlay 的 AI 语言导师",
+      "summary": "Eevi 是一款支持实时语音对话的 AI 语言学习导师，现已集成 Apple CarPlay。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/KPVDXQPL47BPDU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/BVD2ANJU2GCXCV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "868d015aa35e5536a160231bb87ca26361d72392e7a21ef7d698d39a1979bad3",
-      "title": "Product Hunt: GWork — 在员工日常工作的地方为其提供安全的 AI 引入方式",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/gptbots-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "id": "e4ed062ef9daf7216b5c4f4e9f34043e023af17c83f0df59fccebbbef5e5417b",
+      "title": "Product Hunt: Faraday for iPhone – 适用于多平台的快捷、井然有序的收件箱",
+      "summary": "Faraday 推出 iPhone 版本，旨在为网页、Mac 和 iOS 提供快速且条理清晰的收件箱体验。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/ZEQD75MQ2F4RGE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/THMAG3MO7XYIQS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "372a53611183a6b8f4e83a89aa2eace87bcd41514a694745300c200cafc74a47",
-      "title": "Product Hunt: Landbase — 超越网络搜索，提供专为 AI 智能体打造的商业数据",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/landbase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "id": "4021d6d5a6b2301055182e3c99c208a10a61fc4efe2d847d32c85d048f9120ad",
+      "title": "Product Hunt: Muse Charm – 灵感工具 Muse 的全新归宿",
+      "summary": "Muse Charm 为 Muse 提供了一个全新的平台与归宿。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/6U5QVNNTUBYSUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/TOKBOW4NPZKDLH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "a29edf9b35d5e332785f7c0ebe0072a768c5ca8106bb57fb3b20dd15b8f6653d",
-      "title": "Product Hunt: Phanera — 对你的网站进行可用性测试的开源 AI 角色",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/phanera?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "id": "857e5b04417cf1360fbe27feb69faa98fe21bff9b8ea04d74f07e8ab2a6d40f3",
+      "title": "Product Hunt: Rook for Agent Assurance – 跨工作流、工具和动作测试 AI 代理的平台",
+      "summary": "Rook 专注于 AI 代理的保障测试，帮助用户在复杂的网页、工具和动作中测试 AI 代理。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/JFHHGS3DFVDB55?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "8ccb9c3dc310bcfbf2ab3c2e921275e0a00a64e9457aaa4662df3ad57a4c71bb",
-      "title": "Product Hunt: Software Factory Security — 为 AI 编程智能体集群提供访问控制",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/permit-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294...",
+      "id": "c67e2b80748fb03e899eed232658f75a64b73fbc7455ec635c66717acc602ffa",
+      "title": "Product Hunt: Wiro AI – 拥有专属电脑并代为完成外包工作的 AI 代理",
+      "summary": "Wiro AI 提供带有自己专属计算机环境的 AI 代理，帮助用户处理外包工作。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/XOCZGXYVQRGCCH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/TU6LQOPQPKV526?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "54e429bdb944646408dba6c6e7fbc8503546e648fd62b77a68bc9d33e08007c2",
-      "title": "Product Hunt: Thrivea — 为初创公司提供免费招聘，以及后续每一天的 HR 服务",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "id": "f2dfddf894b5a0c324e36ccd2504e2057f257f8790a977135d1203bd157c7fe9",
+      "title": "Product Hunt: athletedata MCP – 将 Garmin、WHOOP 等 40 多款应用整合进 Claude 和 ChatGPT",
+      "summary": "athletedata MCP 能够将 Garmin、WHOOP 等超过 40 款健康运动应用的数据无缝接入 Claude 和 ChatGPT 中。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/HAVQDTL6ZU6NII?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/3YPGNVODGM34L7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "17e54b6d7b4a6af7864c8d3d3734a70461dba75ac6442b8bda28ea4c7d29e312",
-      "title": "Product Hunt: Wellows 2.0 — 在 ChatGPT 和谷歌 AI 中被引用，并保持被引用状态",
-      "summary": "Product Hunt 页面：https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294...",
+      "id": "731d37b9fd32c07d6de7cb25c860e530626c5c0f6afea13c9c9975165e684bbd",
+      "title": "Product Hunt: hiCreator – 将产品链接转化为已签约网红营销活动的工具",
+      "summary": "hiCreator 能够帮助用户直接将产品链接转化为成熟的红人营销合作活动。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-02T08:01:00Z",
+      "display_time": "2026-12-03T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/243GL5ZFTVGP75?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
-    },
-    {
-      "id": "3250d598f1dbf13ab7b6f9b672a36c9bafcff318631bebbe2c360f2a50c3ac1b",
-      "title": "The Rundown AI 新闻通讯",
-      "summary": "获取最新的 AI 新闻，了解其重要性，并学习如何在工作中应用它们——每天只需 5 分钟。",
-      "source": "The Rundown AI",
-      "source_type": "curated",
-      "display_time": "2026-12-02T18:01:58Z",
-      "time_type": "fetched",
-      "url": "https://www.therundown.ai/archive"
+      "url": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     }
   ]
 }
