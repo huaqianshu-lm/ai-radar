@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/how-we-measure-alignment",
+  "content_hash": "ae8a47502dd58cda4686cb80c4171f6c677614d586b64091307292f06a5311a8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+    "title": "我们如何衡量对齐",
+    "summary": "我们通过静态评估、训练和部署过程中的监控以及对抗性审计来衡量对齐。我们解释了每种方法能够揭示的内容以及..."
+  }
+}

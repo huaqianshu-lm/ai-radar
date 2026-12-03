@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "content_hash": "52d644f606908b2e68c1361716c43bcd20fefe9bfa1317f6f5ea35216d587d5e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9",
+    "title": "VisionPsy2：推动端侧 VLM 迈向 1B 以下前沿",
+    "summary": "今天，Tether AI Research 很高兴宣布推出 VisionPsy2，这是我们轻量化模型的下一代产品..."
+  }
+}

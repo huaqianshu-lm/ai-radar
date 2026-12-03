@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/W6L6QI3RHQRGJT",
+  "content_hash": "6f02e2b06e85c56dc9d292e6d0a9e1c1f2b235452f32843301811dbe945b1df5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "fa9e8694e4a7e56930cba290cd406b379e6276c41cc106e72a193e6e2ac62211",
+    "title": "Product Hunt: Grok Build – 从头重写后的 Cursor 现已更名为 Grok Build",
+    "summary": "Cursor 经过从头重写后，已更名为 Grok Build。"
+  }
+}

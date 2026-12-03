@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://arktype.io/docs/blog/3.0",
+  "content_hash": "1d5fa9d7d56a14a52b50cace32c42a2c4fddc394af1fa134ef233542f87e46ce",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ea140642dfa55dccacb5f5506088963cf471c7ec34ecb96e8e6fbffa612964db",
+    "title": "Show HN: ArkType 3.0 – 基于集合论的预编译 TS 验证工具",
+    "summary": "ArkType 3.0 发布，这是一个基于集合论的预编译 TypeScript 验证器库。"
+  }
+}

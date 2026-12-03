@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+  "content_hash": "646e8a2899accfbfe12001d57e84c3fca9ad61809882cb76aea78e02868fac97",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4b7a3d5c885b7ca6fe10ac262555308d1e8d9e609b70d95b7502fde1ca9a63b9",
+    "title": "[AINews] NSA、Frontier Labs 和超大规模厂商拉响最高警报，要求立即转向后量子密码学",
+    "summary": "2026年12月2日 — Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 基于 Private AI 披露就过渡到后量子密码学发表声明..."
+  }
+}

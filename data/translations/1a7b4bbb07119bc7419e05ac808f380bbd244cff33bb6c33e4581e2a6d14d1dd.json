@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/3YPGNVODGM34L7",
+  "content_hash": "2a5e5a9ae64a67ee79ff661e9f255fd61f4896d0cd8c1f85378c350db2d564a6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f2dfddf894b5a0c324e36ccd2504e2057f257f8790a977135d1203bd157c7fe9",
+    "title": "Product Hunt: athletedata MCP – 将 Garmin、WHOOP 等 40 多款应用整合进 Claude 和 ChatGPT",
+    "summary": "athletedata MCP 能够将 Garmin、WHOOP 等超过 40 款健康运动应用的数据无缝接入 Claude 和 ChatGPT 中。"
+  }
+}

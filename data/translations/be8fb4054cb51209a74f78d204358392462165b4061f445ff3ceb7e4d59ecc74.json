@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/pillsbury",
+  "content_hash": "181890b4b7e0f06cc5fb8f46ec2d64741939e557301503cc5ed9a27331a96d68",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
+    "title": "Pillsbury 正在重新思考如何获取其集体法律知识",
+    "summary": "AI 首席官 Oz Benamram 解释了 AI 如何帮助律师利用该事务所以往的工作成果，同时将法律判断权掌握在自己手中。"
+  }
+}

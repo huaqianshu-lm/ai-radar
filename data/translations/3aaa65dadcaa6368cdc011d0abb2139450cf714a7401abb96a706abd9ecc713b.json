@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/2/datasette",
+  "content_hash": "99a6dc4c572962e96df8bc474df2423085dc600fdc783131e786311be24b830c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e08fbd48b04ee7ac0404a8373405539ec96095724c97a6a74a9cbf4b81cda099",
+    "title": "datasette 1.0a47：版本发布：datasette 1.0a47 今天的 Datasette alpha 版本包含几个出色的新功能：传入的多对一现在以相同的方式在表格页面上呈现...",
+    "summary": "版本发布：datasette 1.0a47 今天的 Datasette alpha 版本包含几个出色的新功能：传入的多对一现在以相同的方式在表格页面上呈现..."
+  }
+}

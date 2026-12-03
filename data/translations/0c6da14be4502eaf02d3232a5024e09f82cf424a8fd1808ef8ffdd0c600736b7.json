@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "content_hash": "59b26b3d8991ea6010f703ae2fe4d077e4a75e339289234dc9ce951d6ef9f5e9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
+    "title": "Leave a Nest 的 CIO 如何通过 dot 发现过期的幻灯片",
+    "summary": "在研讨会的前一天，George Yoshida 的 dot 发现了一张过期的幻灯片。Leave a Nest 的 CIO 分享了他的 dot 如何帮助他在 Slack 中处理 IT 请求。"
+  }
+}

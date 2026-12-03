@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/allenai/molmo3",
+  "content_hash": "bbba56089c54d9e3ecba1066f2c76398e6afed54ecdddc26bbb368abb625976a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
+    "title": "Molmo 3：为开源视觉语言模型带来 3D 理解和定位能力",
+    "summary": "技术报告 | 模型与数据 | 代码 | 演示 | 解释器 我们正在推出..."
+  }
+}

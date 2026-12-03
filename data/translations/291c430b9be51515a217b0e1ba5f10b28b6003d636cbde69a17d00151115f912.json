@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "content_hash": "b003cac2cfc8073f2f26d6bc54a80b22daee8f326a7859e2b844b840064a50df",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
+    "title": "开源权重模型落后闭源模型多远？",
+    "summary": "讨论并分析了当前开源权重模型与领先模型的差距及发展现状。"
+  }
+}

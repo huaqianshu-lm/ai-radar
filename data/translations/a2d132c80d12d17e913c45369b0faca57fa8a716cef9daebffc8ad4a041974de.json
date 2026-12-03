@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://bfl.ai/blog/flux-3-1",
+  "content_hash": "47757ac29e73709b1ae525580dda51b1c62936b888e6cb3110f1b9dddb11ed47",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "797f46c0549979bcee108675f05e59082a48b88eae38a13b8e3807a4c0da2040",
+    "title": "Flux 3.1 Image：Flux 3.1 图像生成模型相关发布与介绍",
+    "summary": "Flux 3.1 图像生成模型相关发布与介绍。"
+  }
+}

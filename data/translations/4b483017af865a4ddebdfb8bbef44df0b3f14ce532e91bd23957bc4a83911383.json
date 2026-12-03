@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/intuit",
+  "content_hash": "e629dbf43f8aed43ec80d3c76db5dc23c8e926c431f723137912ea1040189678",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
+    "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂工作流的安全",
+    "summary": "NightFalcon 将 Intuit 的业务背景与 OpenAI 的网络安全能力相结合，以自动化调查并指导补救。"
+  }
+}

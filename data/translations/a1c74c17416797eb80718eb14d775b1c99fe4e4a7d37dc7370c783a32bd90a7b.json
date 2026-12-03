@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/TU6LQOPQPKV526",
+  "content_hash": "11a9fb2f7b1080a15fe22a8d431ccc3be8c9b2b600a22354becb308ff4a0d2b0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c67e2b80748fb03e899eed232658f75a64b73fbc7455ec635c66717acc602ffa",
+    "title": "Product Hunt: Wiro AI – 拥有专属电脑并代为完成外包工作的 AI 代理",
+    "summary": "Wiro AI 提供带有自己专属计算机环境的 AI 代理，帮助用户处理外包工作。"
+  }
+}

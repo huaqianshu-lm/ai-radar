@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-03",
+  "content_hash": "ab04ccf9f110d5fd459de6b2fd33f69e4239bb3f3890b3a285228dfdf189cf4e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1f55f14b8c4804526923f2d5beb649de27cca4c7a87840a5ad4f523c5b41f29c",
+    "title": "Gemini 4 Live 🎙️、Jeff Dean 融资 1.2 亿美元 💰、MCP 文件系统 🌐",
+    "summary": "Google 发布了实时语音模型 Gemini 4 Live，以及用于实时语音翻译的 Gemini 4 Live Translate。Gemini 4 Live 在 0.39 秒内开始响应..."
+  }
+}

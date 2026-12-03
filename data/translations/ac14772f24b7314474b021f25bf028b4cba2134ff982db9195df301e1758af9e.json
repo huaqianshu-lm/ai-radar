@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "content_hash": "0ebc4cb60b4fbd59af5b9253d3771caed49cec0d45cdf392f2f963aa369d6e56",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
+    "title": "MiniMax-M4，一个开源权重、原生多模态的专家混合（MoE）模型",
+    "summary": "HN 故事：https://news.ycombinator.com/item?id=50747624 原始网址：https://github.com/MiniMax-AI/MiniMax-M4 作者：cmrdporcupine 得分：349"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openeurollm.eu/blog/prelude-announcement",
+  "content_hash": "849244918ff29500b445081d311ae011b61f04fbb44fc2f952d28f1a5a7448c7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "30db554b6557e91b52bf9a29b49c5572680f390ef77da6d4aa4fc39787c334b4",
+    "title": "Prelude 9B：开源欧洲大语言模型",
+    "summary": "Prelude 9B 是一款全新的开源欧洲大语言模型。"
+  }
+}

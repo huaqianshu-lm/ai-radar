@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+  "content_hash": "2f7a085bf5dc90b3284c30717cd08e5c3d684aa4a43825597ca3c884ec155a17",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "70f15eaf69d2d8ffd93197b0c16dddd8d573c90e84a729ee5f3067f370857dd9",
+    "title": "Datasette Charts：Datasette 倒计时日历第 2 天",
+    "summary": "Datasette Charts：Datasette 倒计时日历第 2 天 Datasette Charts 是 Datasette 的一个全新插件，它根据数据的形态自动建议图表..."
+  }
+}
