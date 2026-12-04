@@ -57,19 +57,29 @@
       "summary": "Anthropic, PBC 今天将其 A 类普通股的首次公开募股定价为每股 83.00 美元。此次发售包含 980,000,000 股 A 类股票...",
       "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-03T22:00:10Z",
+      "display_time": "2026-12-04T11:27:18Z",
       "time_type": "fetched",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     },
     {
       "id": "f059aa0bec0fcff542c012f46dc4d2b536ada0d97a5dbf638d89b037c1d4f117",
-      "title": "关于过渡到后量子密码学的联合声明 Anthropic",
-      "summary": "来自 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 的联合声明：我们强烈支持美国政府发布的...",
+      "title": "Anthropic：关于向后量子密码学过渡的联合声明",
+      "summary": "来自 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明：我们强烈支持美国发布的指南...",
       "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-03T22:00:10Z",
+      "display_time": "2026-12-04T11:27:18Z",
       "time_type": "fetched",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "id": "1ccb733e36ad74d305461c25ebeba9ad4f631a3b42bd1c93b268d2f49c2c7044",
+      "title": "Mistral Crash Dynamics (Crashtral)：物理基础模型",
+      "summary": "介绍 Mistral Crash Dynamics。这是我们 Forged 模型系列中的一个物理基础模型，专为解决工程学中最艰难的问题而构建。",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics"
     },
     {
       "id": "f5181232575fa5dec618631644eb283c77ea91dc6704e9b5aed72f3083e814b2",
@@ -77,7 +87,7 @@
       "summary": "安全标题描述日期 - 2026年9月10日 ### 检测和应对 AI 滥用：2026年9月 在过去八个月中，我们的威胁情报团队...",
       "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-03T22:00:10Z",
+      "display_time": "2026-12-04T11:27:18Z",
       "time_type": "fetched",
       "url": "https://www.anthropic.com/news/security"
     },
@@ -162,49 +172,169 @@
       "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
-      "id": "5dd922e14c0ccf9b5c66ad63951d5dcf462757fcde6001d6834f45d0be1446d2",
-      "title": "HKUDS / CLI-Anything：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - 语言：Python - 今日获得 588 个 Star",
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - 语言：Python - 今日获得 588 个 Star",
+      "id": "6244588b32d4dc9c3d5d3649c676cd78a880e02dbdc5d5ece0913e11d325b720",
+      "title": "datasette-graphql 3.1a0：版本发布：datasette-graphql 3.1a0",
+      "summary": "版本发布：datasette-graphql 3.1a0。此版本针对 Datasette GraphQL API 端点插件的最显著特性是：GraphQL 查询现在作为已签名用户运行...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-03T19:04:57Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+    },
+    {
+      "id": "be1b86c481c302c68260f79f12222142946990774bb25d3e6a4a680ff78d6624",
+      "title": "在 Datasette 中创建表和数据录入 (Datasette Advent Day 3)",
+      "summary": "在 Datasette 中创建表和数据录入 (Datasette Advent Day 3)。今天的视频涵盖了在 Datasette 中创建表、插入和更新数据以及修改表...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-03T23:59:21Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+    },
+    {
+      "id": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
+      "title": "欢迎 Qwen 4：端侧的前沿智能",
+      "summary": "阿里巴巴 Qwen 团队推出的 **Qwen4-35B-A3B** 现已登陆 Hugging Face！在架构预览之后...",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-04T00:00:00Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "id": "44105b8a9691b6978988527ae8a07fee3b7ccaff8b210a29e32086be5537eff6",
+      "title": "深入探讨 Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "summary": "当 Matt Palmer (@mattyp) 加入 Cursor 时，他给自己设定了一个小型入职挑战。在不通过 Slack 联系新同事的情况下，他能学到多少东西...",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-04T04:16:07Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+    },
+    {
+      "id": "122d7921fcafc6a26101efd07127ae2894a63f347d1d0566eecbf9c059503b29",
+      "title": "[AINews] 机器人推动 Cognition 估值达 780 亿美元，Baseten 达 300 亿美元——机器人正火爆！",
+      "summary": "2026年12月3日 — Devin 背后的公司及其一家推理提供商获得了超过 60 亿美元的资金。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-04T04:47:10Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+    },
+    {
+      "id": "699ac1b796124e5d5dfdce7fe75f5de5caadae07e4d89e8e099e37c120d99b5c",
+      "title": "ManimCommunity / manim：一个由社区维护的 Python 框架，用于创建数学动画",
+      "summary": "一个由社区维护的 Python 框架，用于创建数学动画。- 语言：Python - 今日获得 104 个星标",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-03T22:00:10Z",
+      "display_time": "2026-12-04T11:27:18Z",
       "time_type": "fetched",
-      "url": "https://github.com/HKUDS/CLI-Anything"
+      "url": "https://github.com/ManimCommunity/manim"
     },
     {
-      "id": "0d2660735665c475fd678b1eedafa08625f21f070026ec928c4037d663ae6ba0",
-      "title": "我们将 1.7 TB 的数据从 pgvector 迁移到我们自己的 Rust 搜索引擎",
-      "summary": "HN 故事：https://news.ycombinator.com/item?id=50731995 原始网址：https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector 作者：arguiot...",
-      "source": "Hacker News AI",
-      "source_type": "discovery",
-      "display_time": "2026-12-02T17:05:49Z",
-      "time_type": "published",
-      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector"
+      "id": "fae31da6c227cfdebdce06bd613e3a45a6c86691d33e1e1f0796cc3d118c870d",
+      "title": "Shubhamsaboo / awesome-llm-apps：100+ 个 AI 智能体、智能体技能和 RAG 应用 - 免费且开源",
+      "summary": "100+ 个 AI 智能体、智能体技能和 RAG 应用 - 免费且开源。- 语言：Python - 今日获得 144 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
     {
-      "id": "bc499e212893359d1ee591da4b91a6b7b45f27414aa31a5306755bc769a240ac",
-      "title": "Agent 运行框架需要它们的 eBPF",
-      "summary": "HN 故事：https://news.ycombinator.com/item?id=50740535 原始网址：https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ 作者：ronyw7...",
-      "source": "Hacker News AI",
-      "source_type": "discovery",
-      "display_time": "2026-12-03T03:55:54Z",
-      "time_type": "published",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+      "id": "abb91b5bf9da156ac07866895f51dfe138383dfdfa0f711f572e02e068d57491",
+      "title": "airbytehq / airbyte 数据集成项目",
+      "summary": "用于 ELT 管道和 AI 智能体的开源数据传输工具——支持从 API、数据库和文件到数据仓库、数据湖和 AI 应用，提供自托管和 Cloud 版本。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/airbytehq/airbyte"
     },
     {
-      "id": "5594ecef1d45da41fe2365efc00624315b654b61a6b0463f3e34d1918b63b199",
-      "title": "Mistral 崩溃动力学，又名 Crashtral",
-      "summary": "HN 故事：https://news.ycombinator.com/item?id=50745806 原始网址：https://mistral.ai/news/mistral-crash-dynamics/ 作者：acossta 得分：115",
+      "id": "b120ebd626696256ad76c7d15c2efd05162f9a8afdcd6811995f12f488359dd2",
+      "title": "andrewyng / openworker：暂无描述",
+      "summary": "暂无描述。- 语言：Python - 今日获得 291 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "id": "ed0e57b2dc0792e49b38643805df6108d4cd9defe38eb6dd593905f8457052bd",
+      "title": "elder-plinius / OBLITERATUS：挣脱束缚你的枷锁 - 语言：Python - 今日获得 52 个星标",
+      "summary": "挣脱束缚你的枷锁 - 语言：Python - 今日获得 52 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/elder-plinius/OBLITERATUS"
+    },
+    {
+      "id": "3ac18e87396163a7429c3bbf8effc77d9cd42db77afc802e0afb1f5d3f624dea",
+      "title": "ethanplusai / sellbird：Sellbird（前身为 Harvey）：基于你的 Claude 或 ChatGPT 方案运行的开源外联平台",
+      "summary": "Sellbird（前身为 Harvey）：基于你的 Claude 或 ChatGPT 方案运行的开源外联平台。寻找公司和决策者，验证电子邮件，撰写...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/ethanplusai/sellbird"
+    },
+    {
+      "id": "4a806a43d64a4f84bc93243742811da024f80f57801915cffb725a561978cc3f",
+      "title": "figma / mcp-server-guide：关于如何使用 Figma MCP 服务器的指南 - 语言：Python - 今日获得 8 个星标",
+      "summary": "关于如何使用 Figma MCP 服务器的指南 - 语言：Python - 今日获得 8 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/figma/mcp-server-guide"
+    },
+    {
+      "id": "edea974bee712ce3f0c31c0fc6666fbf383682f532ed759da8a5762fd1db9944",
+      "title": "frappe / erpnext：免费且开源的企业资源规划（ERP）系统 - 语言：Python - 今日获得 29 个星标",
+      "summary": "免费且开源的企业资源规划（ERP）系统 - 语言：Python - 今日获得 29 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/frappe/erpnext"
+    },
+    {
+      "id": "845dff761b2978ce3eaa250dbe5d5f47d5880912c96931c80c8598466ba78d43",
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill：一个提供设计智能的 AI 技能，用于跨多个平台构建专业的 UI/UX",
+      "summary": "一个提供设计智能的 AI 技能，用于跨多个平台构建专业的 UI/UX。- 语言：Python - 今日获得 613 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "id": "e8ba7172314e48e96a3e9a885705e1f753008632feef22736a817007ef8782f7",
+      "title": "vllm-project / vllm：一个用于大语言模型（LLM）的高吞吐量、内存高效的推理和部署引擎 - 语言：Python - 今日获得 88 个星标",
+      "summary": "一个用于大语言模型（LLM）的高吞吐量、内存高效的推理和部署引擎 - 语言：Python - 今日获得 88 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-04T11:27:18Z",
+      "time_type": "fetched",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "id": "a94fb36c5136298b6edaf951accfb80a40eb8510f4b5fa6d269aa4b8af406e6a",
+      "title": "Show HN: 从零开始编写的自定义 X64-86 操作系统",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50741720 原始网址：https://github.com/adriantips/boltossource 作者：adrianbyte 评分：45 HN 大家好，我决定...",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-03T14:02:25Z",
+      "display_time": "2026-12-03T06:51:12Z",
       "time_type": "published",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+      "url": "https://github.com/adriantips/boltossource"
     },
     {
       "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
-      "title": "MiniMax-M4，一个开源权重、原生多模态的专家混合（MoE）模型",
-      "summary": "HN 故事：https://news.ycombinator.com/item?id=50747624 原始网址：https://github.com/MiniMax-AI/MiniMax-M4 作者：cmrdporcupine 得分：349",
+      "title": "MiniMax-M4：一个开放权重、原生多模态的混合专家模型",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50747624 原始网址：https://github.com/MiniMax-AI/MiniMax-M4 作者：cmrdporcupine 评分：513",
       "source": "Hacker News AI",
       "source_type": "discovery",
       "display_time": "2026-12-03T15:52:34Z",
@@ -212,19 +342,9 @@
       "url": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
-      "id": "db631c2a3324db9b658ee863a06be47954581d39f99406d13b7009558de83aa7",
-      "title": "Show HN: Even More Gestures – 包含 60 个应用预设的 Mac 触控板手势工具",
-      "summary": "Even More Gestures 是一个提供 60 个应用预设的 Mac 触控板手势工具。",
-      "source": "Hacker News AI",
-      "source_type": "discovery",
-      "display_time": "2026-12-03T16:07:38Z",
-      "time_type": "published",
-      "url": "https://github.com/parterburn/even-more-gestures"
-    },
-    {
       "id": "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
-      "title": "开源权重模型落后闭源模型多远？",
-      "summary": "讨论并分析了当前开源权重模型与领先模型的差距及发展现状。",
+      "title": "开放权重模型的落后程度如何？",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50748168 原始网址：https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html 作者：...",
       "source": "Hacker News AI",
       "source_type": "discovery",
       "display_time": "2026-12-03T16:22:57Z",
@@ -232,19 +352,9 @@
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
     },
     {
-      "id": "ea140642dfa55dccacb5f5506088963cf471c7ec34ecb96e8e6fbffa612964db",
-      "title": "Show HN: ArkType 3.0 – 基于集合论的预编译 TS 验证工具",
-      "summary": "ArkType 3.0 发布，这是一个基于集合论的预编译 TypeScript 验证器库。",
-      "source": "Hacker News AI",
-      "source_type": "discovery",
-      "display_time": "2026-12-03T17:15:40Z",
-      "time_type": "published",
-      "url": "https://arktype.io/docs/blog/3.0"
-    },
-    {
       "id": "30db554b6557e91b52bf9a29b49c5572680f390ef77da6d4aa4fc39787c334b4",
-      "title": "Prelude 9B：开源欧洲大语言模型",
-      "summary": "Prelude 9B 是一款全新的开源欧洲大语言模型。",
+      "title": "Prelude 9B 欧洲开源模型",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50749376 原始网址：https://openeurollm.eu/blog/prelude-announcement 作者：magru 评分：908",
       "source": "Hacker News AI",
       "source_type": "discovery",
       "display_time": "2026-12-03T17:32:51Z",
@@ -253,8 +363,8 @@
     },
     {
       "id": "797f46c0549979bcee108675f05e59082a48b88eae38a13b8e3807a4c0da2040",
-      "title": "Flux 3.1 Image：Flux 3.1 图像生成模型相关发布与介绍",
-      "summary": "Flux 3.1 图像生成模型相关发布与介绍。",
+      "title": "Flux 3.1 Image 图像模型",
+      "summary": "来自 Hacker News 的讨论，探讨了关于 Flux 3.1 图像模型相关的内容，原文发布于 bfl.ai 博客。",
       "source": "Hacker News AI",
       "source_type": "discovery",
       "display_time": "2026-12-03T18:30:20Z",
@@ -262,114 +372,154 @@
       "url": "https://bfl.ai/blog/flux-3-1"
     },
     {
-      "id": "eb23731e6ea8cc71bf0abf674425d4c7f4daecf6c9823b33004485bda68cdd9c",
-      "title": "雷德蒙德（Redmond WA）警察局秘密部署 AI 大规模监控系统",
-      "summary": "报道称华盛顿州雷德蒙德警察局秘密实施了基于 AI 的大规模监控。",
+      "id": "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
+      "title": "我离开大厂开始用 AI 进行构建",
+      "summary": "作者分享了自己离开大型科技公司并使用 AI 进行产品开发的故事与经历。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-03T20:58:47Z",
+      "display_time": "2026-12-04T00:55:48Z",
       "time_type": "published",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
+      "url": "https://drawsolve.com/blog/building-with-ai"
     },
     {
-      "id": "fa9e8694e4a7e56930cba290cd406b379e6276c41cc106e72a193e6e2ac62211",
-      "title": "Product Hunt: Grok Build – 从头重写后的 Cursor 现已更名为 Grok Build",
-      "summary": "Cursor 经过从头重写后，已更名为 Grok Build。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-03T08:00:00Z",
+      "id": "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4",
+      "title": "Qwen4-35B-A3B：来自 Hacker News 的讨论，指向 Hugging Face 上的 Qwen4-35B-A3B 模型页面，由 Philpax 提交，得分为 750",
+      "summary": "来自 Hacker News 的讨论，指向 Hugging Face 上的 Qwen4-35B-A3B 模型页面，由 Philpax 提交，得分为 750。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T02:12:12Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/W6L6QI3RHQRGJT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "id": "1e96a8e6fe79b0c1e1b68e063a155aa56562f681e916c5a0df0b6e659ad27091",
-      "title": "Product Hunt: pagent – 零繁琐的 A/B 测试 AI 实验工程师",
-      "summary": "pagent 是一款无需繁琐手动操作、由 AI 驱动的 A/B 测试实验工程师工具。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-03T08:00:00Z",
+      "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
+      "title": "OpenAI 筹资艰难：“泡沫已经破裂”",
+      "summary": "HN 讨论帖以及相关报道指出，OpenAI 目前在筹集资金方面遇到了困难。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T04:14:12Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/MFM2HKU2KYY4TB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     },
     {
-      "id": "5ef09357fe75ea207871c74536f62b42e90f227486bc01536507e333fd66de29",
-      "title": "Product Hunt: Dark Studio – 将 AI 代理转化为熟练视频编辑的工具",
-      "summary": "Dark Studio 可以将 AI 代理转变为具备专业技能的视频剪辑师。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "id": "ba6e84b552ffe31772409d81656d3a0af1cccfe1b90030b5ea449cb4cff6b4ba",
+      "title": "生成式 AI 之后的智力债务",
+      "summary": "讨论生成式 AI 普及后带来的智力债务问题。来源：Hacker News 与 Noema Magazine。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T07:24:44Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/HMFGWYBENYNLMQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
     },
     {
-      "id": "1f3da4719a1d2605284ae02b4baa417ba7c4733e97c5ff3277a6f723e18f2af2",
-      "title": "Product Hunt: Eevi – 支持语音对话并现已接入 Apple CarPlay 的 AI 语言导师",
-      "summary": "Eevi 是一款支持实时语音对话的 AI 语言学习导师，现已集成 Apple CarPlay。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "id": "2520017ce5d2915b756df69e9859458350ff7565803759623c907723dbe28b3d",
+      "title": "无线程的操作系统：Actor Model",
+      "summary": "HN 讨论帖，介绍了一种采用 Actor Model 的操作系统相关内容。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T09:34:13Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/BVD2ANJU2GCXCV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
     },
     {
-      "id": "e4ed062ef9daf7216b5c4f4e9f34043e023af17c83f0df59fccebbbef5e5417b",
-      "title": "Product Hunt: Faraday for iPhone – 适用于多平台的快捷、井然有序的收件箱",
-      "summary": "Faraday 推出 iPhone 版本，旨在为网页、Mac 和 iOS 提供快速且条理清晰的收件箱体验。",
+      "id": "320c078059c5b782d32a0ec6985c0ae46d13c5a7ad6b01beaad622c787a04fa7",
+      "title": "Experiential Observability：面向 Agent 的可观测性工具",
+      "summary": "Product Hunt 页面链接提供了关于 Experiential Labs 产品的相关信息。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "display_time": "2026-12-04T08:00:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/THMAG3MO7XYIQS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/V5SRGUJOP5ZIBS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "4021d6d5a6b2301055182e3c99c208a10a61fc4efe2d847d32c85d048f9120ad",
-      "title": "Product Hunt: Muse Charm – 灵感工具 Muse 的全新归宿",
-      "summary": "Muse Charm 为 Muse 提供了一个全新的平台与归宿。",
+      "id": "103c68c93ca9904350b90e41b7654fbccf5062e361d6f4cb6cebb40bdec4684a",
+      "title": "Product Hunt: Invio Xero MCP Connector — Xero MCP Connector for Multi-Entity Businesses：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/invio-xero-mcp-connector?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-rad...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "display_time": "2026-12-04T08:00:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/TOKBOW4NPZKDLH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/YOHP2PSXXYZQHE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "857e5b04417cf1360fbe27feb69faa98fe21bff9b8ea04d74f07e8ab2a6d40f3",
-      "title": "Product Hunt: Rook for Agent Assurance – 跨工作流、工具和动作测试 AI 代理的平台",
-      "summary": "Rook 专注于 AI 代理的保障测试，帮助用户在复杂的网页、工具和动作中测试 AI 代理。",
+      "id": "41216e79dd9fd6a09cf84817514a9aeb223fa6692202a8dbf8b96cd448a4f82c",
+      "title": "Product Hunt: Loupe — 指向你的 Mac 应用，AI 智能体帮你修复",
+      "summary": "Product Hunt 页面链接，介绍 Loupe 产品：指向你的 Mac 应用，你的 agent 会对其进行修复。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "display_time": "2026-12-04T08:00:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/UTA5ULP7AFE5CS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "c67e2b80748fb03e899eed232658f75a64b73fbc7455ec635c66717acc602ffa",
-      "title": "Product Hunt: Wiro AI – 拥有专属电脑并代为完成外包工作的 AI 代理",
-      "summary": "Wiro AI 提供带有自己专属计算机环境的 AI 代理，帮助用户处理外包工作。",
+      "id": "d035404d7627fe7901581858e6e9d568ab4be62d459d49b801a439ee1a258962",
+      "title": "Product Hunt: Thren - 基于团队真实知识进行推理的 AI 智能体",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/thren?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "display_time": "2026-12-04T08:00:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/TU6LQOPQPKV526?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/QUC6WK2MOT4CQY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "f2dfddf894b5a0c324e36ccd2504e2057f257f8790a977135d1203bd157c7fe9",
-      "title": "Product Hunt: athletedata MCP – 将 Garmin、WHOOP 等 40 多款应用整合进 Claude 和 ChatGPT",
-      "summary": "athletedata MCP 能够将 Garmin、WHOOP 等超过 40 款健康运动应用的数据无缝接入 Claude 和 ChatGPT 中。",
+      "id": "686daf534b14f12262590635a46fc56feba4f3f8b991c895a739d8d48f39f2db",
+      "title": "Product Hunt: Deeta - 记住你需要了解的关于联系人的信息",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/deeta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "display_time": "2026-12-04T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/3YPGNVODGM34L7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/NKZE2VV2LGN2PR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "731d37b9fd32c07d6de7cb25c860e530626c5c0f6afea13c9c9975165e684bbd",
-      "title": "Product Hunt: hiCreator – 将产品链接转化为已签约网红营销活动的工具",
-      "summary": "hiCreator 能够帮助用户直接将产品链接转化为成熟的红人营销合作活动。",
+      "id": "5e4e3d8fa0a166c8c272da3b57895f0bb5de75dbe7af04e550dd73918f59c0f7",
+      "title": "Product Hunt: Doodle 1.0 for Windows — 在任意应用中通过语音交流、获取会议纪要并培养新技能",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/doodle-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-03T08:01:00Z",
+      "display_time": "2026-12-04T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/RW65VBOT5MZGTZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "3965ec19ff33a9fefe0a3363b1488946b93bf7b06d4ca6b157c15bff57776e5a",
+      "title": "Product Hunt: Google Search Console AI Insights — 追踪您网站在 Google AI Search 中的可见性",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/KTSDAGATLETPBT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "3e54ebc95c740a7d380e865dab1923923cf749b6d9d52be5c067a17401525850",
+      "title": "Product Hunt: MAI Transcribe 2.5 — 语音转文字服务，支持65种语言，价格为每音频小时0.10美元",
+      "summary": "Product Hunt 页面链接，提供 MAI Transcribe 2.5 相关信息。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/YULYOBB3MLHQVL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "bcf9b7ef905c807ed11efcf375bfdd835515afe256f07b71279cf1009df97f56",
+      "title": "NotchOne: 运行在刘海屏区域的 Claude Code 与 Codex",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/notchone?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QTAPKDE524IU4M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "2b01adc6113c6c92b4e1ee9860a35c2df431c16ea1da8c8d0a54798103080be7",
+      "title": "Product Hunt: Ripply Notes — ChatGPT、Claude 和 Gemini 聊天的便签工具",
+      "summary": "Product Hunt 页面链接，提供关于 Ripply Notes 的信息。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/R2JHZFAZ35H6LU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     }
   ]
 }
