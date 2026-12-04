@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "content_hash": "f19216ba3c82d1a52118e39491b6f1ddbc9ef3e9079f09a88a3f471672782198",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
+    "title": "MiniMax-M4：一个开放权重、原生多模态的混合专家模型",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50747624 原始网址：https://github.com/MiniMax-AI/MiniMax-M4 作者：cmrdporcupine 评分：513"
+  }
+}

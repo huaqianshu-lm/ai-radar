@@ -6,7 +6,7 @@ canonical_url: "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 source: "Hugging Face Blog"
 source_type: "developer"
 published_at: "2026-11-30T22:15:02+00:00"
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

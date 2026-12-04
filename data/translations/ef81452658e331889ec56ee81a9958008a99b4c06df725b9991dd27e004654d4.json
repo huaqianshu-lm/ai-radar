@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/mistral-crash-dynamics",
+  "content_hash": "b52cae9f7422878eea42548ecc92513e5be642615aebc2710921bb19df4f0c94",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1ccb733e36ad74d305461c25ebeba9ad4f631a3b42bd1c93b268d2f49c2c7044",
+    "title": "Mistral Crash Dynamics (Crashtral)：物理基础模型",
+    "summary": "介绍 Mistral Crash Dynamics。这是我们 Forged 模型系列中的一个物理基础模型，专为解决工程学中最艰难的问题而构建。"
+  }
+}

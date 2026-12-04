@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/ethanplusai/sellbird",
+  "content_hash": "13dbdfbbf7f502e347ae941720625ebb956cfb9242b62045dd95fa66f6ee9a08",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3ac18e87396163a7429c3bbf8effc77d9cd42db77afc802e0afb1f5d3f624dea",
+    "title": "ethanplusai / sellbird：Sellbird（前身为 Harvey）：基于你的 Claude 或 ChatGPT 方案运行的开源外联平台",
+    "summary": "Sellbird（前身为 Harvey）：基于你的 Claude 或 ChatGPT 方案运行的开源外联平台。寻找公司和决策者，验证电子邮件，撰写..."
+  }
+}

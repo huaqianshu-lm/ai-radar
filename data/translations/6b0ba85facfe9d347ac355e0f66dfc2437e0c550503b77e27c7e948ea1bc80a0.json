@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://drawsolve.com/blog/building-with-ai",
+  "content_hash": "955ec485c258988b45a6fb0532907756de99be9d00be6094f9254f7943cc885b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
+    "title": "我离开大厂开始用 AI 进行构建",
+    "summary": "作者分享了自己离开大型科技公司并使用 AI 进行产品开发的故事与经历。"
+  }
+}

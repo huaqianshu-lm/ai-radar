@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+  "content_hash": "d1864aac9eee1bfa5095813a1ba07c5e612c14b0ace9a11b64e1a627146ea787",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "be1b86c481c302c68260f79f12222142946990774bb25d3e6a4a680ff78d6624",
+    "title": "在 Datasette 中创建表和数据录入 (Datasette Advent Day 3)",
+    "summary": "在 Datasette 中创建表和数据录入 (Datasette Advent Day 3)。今天的视频涵盖了在 Datasette 中创建表、插入和更新数据以及修改表..."
+  }
+}

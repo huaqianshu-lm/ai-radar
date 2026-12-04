@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.timdbg.com/posts/dbgos-actor-model",
+  "content_hash": "be25e8a1ea3d5612a7ac7c963b4e1eeacd2a5ff5531163768154bd63dfdf4d2f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2520017ce5d2915b756df69e9859458350ff7565803759623c907723dbe28b3d",
+    "title": "无线程的操作系统：Actor Model",
+    "summary": "HN 讨论帖，介绍了一种采用 Actor Model 的操作系统相关内容。"
+  }
+}

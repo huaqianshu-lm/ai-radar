@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "content_hash": "2ac2aec7fded17d32c89e93e17784017d4623d939c6710ead6b2e0eaed386203",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
+    "title": "开放权重模型的落后程度如何？",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50748168 原始网址：https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html 作者：..."
+  }
+}

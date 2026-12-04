@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+  "content_hash": "523fba5318be7e64e0da33de1f94c2acaa34f5b0042e0a8f3b211b92bc7c1d6f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6244588b32d4dc9c3d5d3649c676cd78a880e02dbdc5d5ece0913e11d325b720",
+    "title": "datasette-graphql 3.1a0：版本发布：datasette-graphql 3.1a0",
+    "summary": "版本发布：datasette-graphql 3.1a0。此版本针对 Datasette GraphQL API 端点插件的最显著特性是：GraphQL 查询现在作为已签名用户运行..."
+  }
+}

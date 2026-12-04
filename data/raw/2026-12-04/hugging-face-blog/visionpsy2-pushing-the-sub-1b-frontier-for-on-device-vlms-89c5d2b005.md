@@ -6,7 +6,7 @@ canonical_url: "https://huggingface.co/blog/qvac/visionpsy2-blog"
 source: "Hugging Face Blog"
 source_type: "developer"
 published_at: "2026-12-03T05:01:31+00:00"
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

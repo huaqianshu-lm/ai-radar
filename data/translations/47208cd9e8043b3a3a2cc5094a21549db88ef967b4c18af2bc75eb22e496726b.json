@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/ManimCommunity/manim",
+  "content_hash": "d1a963f698b8e5b7d2bbbbdbf2939989770658b9667e48f59a4f3b77151676f1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "699ac1b796124e5d5dfdce7fe75f5de5caadae07e4d89e8e099e37c120d99b5c",
+    "title": "ManimCommunity / manim：一个由社区维护的 Python 框架，用于创建数学动画",
+    "summary": "一个由社区维护的 Python 框架，用于创建数学动画。- 语言：Python - 今日获得 104 个星标"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "content_hash": "b018ee279aee9dba1623b020cf08be55f0938b1fd6bed12d088526634a5aa0d0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f059aa0bec0fcff542c012f46dc4d2b536ada0d97a5dbf638d89b037c1d4f117",
+    "title": "Anthropic：关于向后量子密码学过渡的联合声明",
+    "summary": "来自 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明：我们强烈支持美国发布的指南..."
+  }
+}

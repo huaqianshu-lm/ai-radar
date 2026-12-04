@@ -6,7 +6,7 @@ canonical_url: "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_
 source: "Latent Space"
 source_type: "developer"
 published_at: "2026-12-01T20:18:12+00:00"
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

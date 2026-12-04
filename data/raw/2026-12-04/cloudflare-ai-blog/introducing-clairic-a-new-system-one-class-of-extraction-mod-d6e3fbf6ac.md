@@ -6,7 +6,7 @@ canonical_url: "https://blog.cloudflare.com/clairic-extraction-model/"
 source: "Cloudflare AI Blog"
 source_type: "developer"
 published_at: "2026-10-19T17:48:26+00:00"
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

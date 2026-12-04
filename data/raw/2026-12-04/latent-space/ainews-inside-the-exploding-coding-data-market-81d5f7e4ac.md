@@ -6,7 +6,7 @@ canonical_url: "https://latent.space/p/ainews-inside-the-exploding-coding-data-m
 source: "Latent Space"
 source_type: "developer"
 published_at: "2026-11-28T03:45:59+00:00"
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

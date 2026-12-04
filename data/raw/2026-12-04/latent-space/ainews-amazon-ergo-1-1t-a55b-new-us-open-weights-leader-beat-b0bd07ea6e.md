@@ -6,7 +6,7 @@ canonical_url: "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-
 source: "Latent Space"
 source_type: "developer"
 published_at: "2026-12-02T00:02:51+00:00"
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

@@ -6,7 +6,7 @@ canonical_url: "https://mistral.ai/news/build-with-studio"
 source: "Mistral AI News"
 source_type: "official"
 published_at: ""
-fetched_at: "2026-12-03T22:00:10+00:00"
+fetched_at: "2026-12-04T11:27:18+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/qwen4",
+  "content_hash": "640e9cb5fc2754a468de1c750428cfdf6c10528ea96f96ff764dc0efec55ab87",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
+    "title": "欢迎 Qwen 4：端侧的前沿智能",
+    "summary": "阿里巴巴 Qwen 团队推出的 **Qwen4-35B-A3B** 现已登陆 Hugging Face！在架构预览之后..."
+  }
+}
