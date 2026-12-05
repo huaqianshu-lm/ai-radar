@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+  "content_hash": "78567970334321edb4e8a9182b64dc08ad5cc4a17c33b797f958ed10f76ed2bc",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bd25c335c971292adb18338805e39f49d1c608f6fc3d056bed5ae00fc0978068",
+    "title": "使用 Datasette Lite 在 WebAssembly 中运行 Datasette",
+    "summary": "在 lite.datasette.io 上的 Datasette Lite 运行服务器端的 Datasette Python Web 应用程序..."
+  }
+}

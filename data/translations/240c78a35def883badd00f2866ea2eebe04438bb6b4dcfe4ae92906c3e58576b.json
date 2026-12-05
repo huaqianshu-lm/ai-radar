@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "content_hash": "934760d466166b97638ee5370d5c16bf196d73316bf52bbfc8b4968bb4409ed2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+    "title": "Sierra 借助 Codex 在 2 天内完成原本需 3 个月的工作",
+    "summary": "Sierra 使用 Codex 构建并扩展了一个内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。"
+  }
+}

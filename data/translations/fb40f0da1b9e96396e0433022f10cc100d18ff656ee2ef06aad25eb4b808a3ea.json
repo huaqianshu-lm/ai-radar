@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/4/talk-python",
+  "content_hash": "aa9b4baf99bb39a425e6e585e78eb1884b4f64f9d5c64b694902ed0831d14dfc",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c973dd454d97bfb1bc20316eba0bd07f9bfa8fd8c012619ef8de3d90cdebd8d1",
+    "title": "Talk Python：你好 Python 3.15，现在我们可以使用 3.11 了",
+    "summary": "我是 Michael Kennedy 主持的最新一期 Talk Python 播客的嘉宾。我们讨论了一系列话题..."
+  }
+}

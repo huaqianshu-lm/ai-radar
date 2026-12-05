@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/needlestack/lest-c64",
+  "content_hash": "d629589868b7bdc684fc76763256a0657e876d890ef8b070272ddaee638a783e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c95369e8183e38d77dfe52674da91ec50a74acb0e0522fd327bd4c06a1629f6b",
+    "title": "由大模型用汇编语言编写的 C64 3D 第一人称游戏",
+    "summary": "HN 故事，包含一个开源的 C64 汇编游戏项目。"
+  }
+}

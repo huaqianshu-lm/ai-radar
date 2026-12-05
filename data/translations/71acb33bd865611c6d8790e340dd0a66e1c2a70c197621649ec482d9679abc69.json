@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+  "content_hash": "ed95d0aa1eb16b96dc3fba8f3a2e8d75896588a90a9bbfc8e4d246269880b902",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "46089d677367d9b39e1f195da653390a7cbb164ae609ccc5fb32287be55a1586",
+    "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个巨大难题",
+    "summary": "HN 故事，关于 OpenAI 解决计算机科学难题的报道。"
+  }
+}

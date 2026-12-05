@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/announcements",
+  "content_hash": "1943ab02564899576db60df28d6d408243492edf790d23d12fb6e98bc85b51f3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5232879038119e5daf1cea5da747152ebf5fd117959d59aecaae6299dca923ae",
+    "title": "Anthropic 公告",
+    "summary": "Anthropic 宣布完成首次公开募股（IPO），其中包括承销商行使全额购买额外股份的选择权..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "content_hash": "641ad8842a0328ea4434485cc4916438bce950a0ff4bea7c41e3f557c728e2df",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3b443485d171c2b9bdc30bd2a9e3b16ee17d69cba3a8195dc02c3a369c126489",
+    "title": "OpenAI：平滑的四维庞加莱猜想被推翻 [pdf]",
+    "summary": "HN 故事，附带 OpenAI 关于数学预印本的 GitHub 链接。"
+  }
+}

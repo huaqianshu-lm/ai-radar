@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "content_hash": "ff8c9913c225935af8d46f34a7ee5d495f1355685f2f680b4fe05f666d7613dc",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
+    "title": "Claude 仍然容易受到旧的越狱漏洞攻击",
+    "summary": "HN 故事，讨论 Anthropic 的 IPO 与安全问题。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "content_hash": "438b3bed5569969bb0a787c796ff42057a02caa0adca3d9af367e1dff4aa0d06",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765",
+    "title": "Ash：面向边缘端打造的领先物理 AI 模型",
+    "summary": "虽然机器人的底层控制在本地运行，但驱动它们的 AI 模型通常无法做到这一点。视觉-语言-动作模型..."
+  }
+}
