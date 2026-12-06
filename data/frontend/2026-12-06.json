@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "summary": "OpenAI 和 Anthropic 报告称，在线使用的某些密码学技术存在弱点，并支持更快地采用不受影响的 NIST 后量子标准。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-05T09:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "id": "fd109fdc361c3cd3d5827b792d4795d479fc5c70f204c1bf9bad683fe9efc289",
+      "title": "Anthropic 宣布完成首次公开募股及同期私募",
+      "summary": "Anthropic, PBC 今天宣布完成其 A 类普通股总计 1,127,000,000 股的首次公开募股（IPO），其中包含承购商全额行使购买额外股份的选择权，同时完成了同期的私募。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "id": "5bd02a39074589ea287cbb3366029f6e2bf7736e86fb59723fcd5e861472d65a",
+      "title": "在 Mistral Studio 中构建企业智能体、工作流与应用",
+      "summary": "Mistral Large 4 (Le Chonk) 通过先进的编码、网络安全等功能增强了企业级 AI...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/build-with-studio"
+    },
+    {
+      "id": "71c778fc837a506c9836bf32924bf0ed0f9274d66ad7a553f4d7959ac5c03868",
+      "title": "Anthropic 功能特性",
+      "summary": "新闻特性 3 篇文章 最新的标题 描述 日期 形势报告：一种罕见的埃博拉病毒株正在刚果民主共和国传播，目前尚无确定的疫苗。全球...",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/features"
+    },
+    {
+      "id": "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
+      "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+      "summary": "在最近几个月测试未发布模型期间，Anthropic 和 OpenAI 的研究人员分别发现了一些保护...的密码学技术的弱点。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "id": "856c26ca4c2d04bcedc9cb9fdb44809b32952d1d2e61bb97c33ffc0e2dda8f57",
+      "title": "Mistral 携手 NVIDIA 推进工程领域 AI 发展 | Mistral",
+      "summary": "思考摘要：Mistral 与 NVIDIA 正在合作，通过将 Mistral 的 AI 模型与 NVIDIA 的加速计算集成，彻底改变工程工作流程。",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering"
+    },
+    {
+      "id": "a3f9a00ccdccfb7d7f5a1580f162de9268caf8722c51112354932333f009c572",
+      "title": "引用 Lawrence Lessig",
+      "summary": "重点在于我们生活在一个这样的社会中：各种重要人物不断使用他人来代劳他们的写作、发言以及发言准备工作。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-05T06:14:18Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+    },
+    {
+      "id": "eabf53011189aa8c5560a6e1e66a5fd61e2fd435a5b12b5ac8d92ea263a39f5d",
+      "title": "引用 OpenAI 和 Anthropic 的联合声明",
+      "summary": "在最近几个月测试未发布模型期间，OpenAI 和 Anthropic 的研究人员分别发现了一些保护...的密码学技术的弱点。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-05T18:13:53Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "id": "28dabc43588392fb680bfd7b09e39151c7d153373419a0a1f4b9a25c106ef044",
+      "title": "datasette-llm 0.2a0：版本发布：datasette-llm 0.2a0",
+      "summary": "版本发布：datasette-llm 0.2a0。安装 Datasette Agent 总是会拉取 datasette-llm 依赖，而该依赖本身会拉取 LLM，现 datasette-llm 增加了一个 datas...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-05T23:12:52Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    },
+    {
+      "id": "457c231f24523e069138d13121722572f9dbbb132c4c1dfc31750046d21c8301",
+      "title": "Datasette Agent - 用于分析 SQLite 中数据的 AI 助手（Datasette 圣诞日历第四天）",
+      "summary": "Datasette Agent - 用于分析 SQLite 中数据的 AI 助手（Datasette 圣诞日历第四天）。这是一段关于 Datasette Agent（Datasette 的 AI 助手）的视频介绍...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-05T23:57:34Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "id": "9d67ce648f6a891927c40000a0c553d9941ecabd9e2fd694c6dc165955049364",
+      "title": "Alishahryar1 / free-claude-code 开源仓库",
+      "summary": "在终端、应用、IDE 或手机中免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 种封装工具），并获得 13 亿以上的免费 Token。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "id": "46f3c1d6124190bd41b81397d3ce3ed570d55a8c1b8799befb69f78070ce6b43",
+      "title": "ayghri / i-have-adhd：一个防止你的代码编写代理埋没答案的技能，对 ADHD（注意缺陷多动障碍）友好",
+      "summary": "一个防止你的代码编写代理埋没答案的技能，对 ADHD（注意缺陷多动障碍）友好。语言：Python。今日获得 349 星标。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/ayghri/i-have-adhd"
+    },
+    {
+      "id": "da8ac24508773f981b8dc46415d547291f5f262d66f4b472b8efbe0f9668e211",
+      "title": "debpalash / VoiceStudio：VoiceStudio 是一个开源、完全本地化的 ElevenLabs 替代方案——集成了声音克隆、声音设计、视频配音、听写、转录和有声书创作等功能...",
+      "summary": "VoiceStudio 是一个开源、完全本地化的 ElevenLabs 替代方案——集成了声音克隆、声音设计、视频配音、听写、转录和有声书创作等功能...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "id": "0bcb55082c56199e9008b963e7e6b33aeffa2d3dd75a863bf5a1ab723e837c6a",
+      "title": "jundot / omlx：适用于 Apple Silicon 的 LLM 推理服务，支持连续批处理和 SSD 缓存，可通过 macOS 菜单栏进行管理",
+      "summary": "适用于 Apple Silicon 的 LLM 推理服务，支持连续批处理和 SSD 缓存，可通过 macOS 菜单栏进行管理。语言：Python。今日获得 81 星标。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "id": "f226959a357fcf27cd58499a9b68728440ef5b0ff3fe1815b92719dc5d1452d7",
+      "title": "karpathy / autoresearch：在单 GPU nanochat 训练上自动运行研究的 AI 代理",
+      "summary": "在单 GPU nanochat 训练上自动运行研究的 AI 代理。语言：Python。今日获得 277 星标。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/karpathy/autoresearch"
+    },
+    {
+      "id": "f48ba67ee5d25797013712d93020c2e78f050aabc619431fc017c7b0fce85d77",
+      "title": "lightseekorg / tokenspeed：TokenSpeed 是一个极速的 LLM 推理引擎",
+      "summary": "TokenSpeed 是一个极速的 LLM 推理引擎。语言：Python。今日获得 9 星标。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/lightseekorg/tokenspeed"
+    },
+    {
+      "id": "1970f2aab6a882fb2b18d8e3305081d5b50772de6f5a2dbddd25b94cbd4d6837",
+      "title": "unslothai / unsloth：用于运行和训练 LLM 以及扩散模型的本地 UI",
+      "summary": "用于运行和训练 LLM 以及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。语言：Python。今日获得 181 星标。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-06T03:43:14Z",
+      "time_type": "fetched",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "id": "6f826dc815f6f02715a610254c8bd7206fd8e2b63bbabb5d643dc20723c800be",
+      "title": "AI 驱动的诈骗经济：说服知识、消费者脆弱性赋能",
+      "summary": "HN 讨论主题，原始链接指向学术期刊文章，作者 rbanffy，得分为 126。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T14:23:49Z",
+      "time_type": "published",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+    },
+    {
+      "id": "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
+      "title": "Mistral Vibe：面向庞大代码库的代码编写代理",
+      "summary": "HN 讨论主题，原始链接指向 Mistral 产品页面，作者 doener，得分为 345。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T15:38:36Z",
+      "time_type": "published",
+      "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "id": "2e057679f49f6c78cd169fac9307789ab336824a49827e2d789feea961a38919",
+      "title": "Anthropic 正在违背其理想",
+      "summary": "HN 讨论主题，原始链接指向 LessWrong 上的讨论文章，得分为 342。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T20:43:01Z",
+      "time_type": "published",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+    },
+    {
+      "id": "01c4e190d50b99a20606af7b9d4ada9690e3ecc26110fa86d85c6ab745d99c84",
+      "title": "巴西向谷歌开出账单，索赔 YouTube 上的虚假 AI 医生内容",
+      "summary": "HN 讨论主题，原始链接指向拉丁美洲邮报的相关商业金融报道。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T21:20:56Z",
+      "time_type": "published",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+    },
+    {
+      "id": "be74cb2044710826ba93d69c292ad3df6d55e10447475d9f3a508fd80f9dda7b",
+      "title": "“我比你更懂”：评估静默指令覆盖",
+      "summary": "HN 讨论主题，原始链接指向机器人中心的学术研究论文。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T22:28:18Z",
+      "time_type": "published",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+    },
+    {
+      "id": "dcdb472b1120b1088766874550373ee64e48382beb28403632f02ddd1ea93cf0",
+      "title": "我给了 Claude 一架 100 美元的无人机和一些指令",
+      "summary": "HN 讨论主题，原始链接指向个人博客文章，作者 oleksg，得分为 70。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T23:13:03Z",
+      "time_type": "published",
+      "url": "https://oleksgorpynich.com/blog/claude-drone"
+    },
+    {
+      "id": "cf2dfb488204138a22e2893d4acc922a4b2a100839b2fe3fa8e805a281b259bb",
+      "title": "Claude Coke：AI 代理会从暗网购买可卡因吗？",
+      "summary": "HN 讨论主题，原始链接指向相关的实验博客，作者 flawn，得分为 20。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T00:06:27Z",
+      "time_type": "published",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/"
+    },
+    {
+      "id": "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550",
+      "title": "代理记忆的苦涩教训",
+      "summary": "HN 讨论主题，原始链接指向 hatchery 的技术博客，作者 tosh，得分为 156。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T00:06:28Z",
+      "time_type": "published",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+      "id": "274e613128a6ef1443a7f3e10ac62f261b7aa1cd74da73ecb768a480c524685d",
+      "title": "Plato's Key：通过旋转和全局规模让 LLM 使用他人的表征",
+      "summary": "HN 讨论主题，原始链接指向斯坦福大学研究博客，作者 tomrod，得分为 10。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T02:30:00Z",
+      "time_type": "published",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "id": "7e6b1d892eb72d45ff6d6c9258ae3e88e5e6caad9b1f0646ec2ad3b9f652f1a0",
+      "title": "Product Hunt: Writer Mode — 写作、研究与 AI 的平静且无障碍的工作空间",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/writer-mode",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/4FTI5JOKEJKGAM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "88a224e19482099ab5fdefe2c4c1ef38db04eeb04443d2ee85c07ea74537f74a",
+      "title": "Product Hunt: arewepostquantum.com — 检查您的网站是否使用后量子 TLS",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/polylane",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/3YU7G3DUTT5FVB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "3880f20cf53294221c5b5382ea9f87a29991425d463d14aa50e86811f8bea4fe",
+      "title": "Product Hunt: Clipjack — 将 GTA VI 直播转化为人们会重复观看的精彩片段",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/clipjack",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/APFP4SG4XNV434?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "f41aae2bf04744c9d0ba542cb4ee80383286e816c419b19449231e8c20f35ee1",
+      "title": "Product Hunt: Marsell — 自动化的内容、营销与销售",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/marsell",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/NK5V63BI3ZJF6F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "70a3d8dac409b4a909b38c10b71a12f9d4bceca4766602b36714c862bb5d53e1",
+      "title": "Product Hunt: Molmo 3 — 具有 3D 基础能力的开源 4B/8B 视觉语言模型",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/3U2SMDLQOYGVIM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "1380d0986fcae0cbd5c0d2af06a371230d6b5a1a522bb129736ea034746418df",
+      "title": "Product Hunt: Notion Notetaker — 为您、您的团队和 AI 代理提供会议记忆",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/notion",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/UHQX5UYYTPB4RD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "339f4896c4cdbb902986f57f07f26d9ad2a92233eb28b109752099e4c631dc79",
+      "title": "Product Hunt: Personae — 同时运行多个 Claude 账户",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/personae-4",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/HFBNAXZIOIJHZE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "89bd50da8c69c9f56229e6b7cfaf08c4c6f6768cb5d378b27c38594b2ed00919",
+      "title": "Product Hunt: ROOTKey MCP — 在您的权限控制下，将任何 AI 助手连接到 ROOTKey",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/rootkey-mcp",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/MU7U3U3KWIB4P6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "6df8362b19bfe0ef84317b8a7c2e95fec3abe1bf0b7ef9021643fab8698d9f36",
+      "title": "Product Hunt: Toat — 拥有自己电话的 AI 助手，让您可以放下手机",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/toat",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/U3YGJSTBRX64WO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "355d68efa315f058f1b58f0c3b95eda9b23fa9022367e0afea267be42d1ada48",
+      "title": "Product Hunt: Wispr Flow Canto-2 — Wispr Flow 的全新语音模型，规模比 Canto-1 大 10 倍",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/wisprflow",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-05T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/3NRFN3CCQGF2YJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
