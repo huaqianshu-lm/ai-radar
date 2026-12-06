@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+  "content_hash": "dcc3bc872cf22c35a2b936514eeefd82d4dd3ab8b483a575a91423dfdea32cce",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "be74cb2044710826ba93d69c292ad3df6d55e10447475d9f3a508fd80f9dda7b",
+    "title": "“我比你更懂”：评估静默指令覆盖",
+    "summary": "HN 讨论主题，原始链接指向机器人中心的学术研究论文。"
+  }
+}

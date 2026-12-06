@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/unslothai/unsloth",
+  "content_hash": "3a9b02c1853a1a1e0c89628a9355eea297a285f8d3b7aa4cf36d02901044d234",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1970f2aab6a882fb2b18d8e3305081d5b50772de6f5a2dbddd25b94cbd4d6837",
+    "title": "unslothai / unsloth：用于运行和训练 LLM 以及扩散模型的本地 UI",
+    "summary": "用于运行和训练 LLM 以及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。语言：Python。今日获得 181 星标。"
+  }
+}

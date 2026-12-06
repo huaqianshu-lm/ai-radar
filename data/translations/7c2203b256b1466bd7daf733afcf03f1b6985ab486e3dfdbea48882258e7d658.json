@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+  "content_hash": "0d218e66a25ddf371815e2916446b712fbbf9c863fc1af6c902542c7643ae521",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6f826dc815f6f02715a610254c8bd7206fd8e2b63bbabb5d643dc20723c800be",
+    "title": "AI 驱动的诈骗经济：说服知识、消费者脆弱性赋能",
+    "summary": "HN 讨论主题，原始链接指向学术期刊文章，作者 rbanffy，得分为 126。"
+  }
+}

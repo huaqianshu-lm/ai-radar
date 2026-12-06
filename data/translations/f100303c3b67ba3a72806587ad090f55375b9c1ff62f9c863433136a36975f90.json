@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/jundot/omlx",
+  "content_hash": "cc1217e8dc562b8420acbf64076f137b72714f517dcaf45096b83026c7f38fd4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0bcb55082c56199e9008b963e7e6b33aeffa2d3dd75a863bf5a1ab723e837c6a",
+    "title": "jundot / omlx：适用于 Apple Silicon 的 LLM 推理服务，支持连续批处理和 SSD 缓存，可通过 macOS 菜单栏进行管理",
+    "summary": "适用于 Apple Silicon 的 LLM 推理服务，支持连续批处理和 SSD 缓存，可通过 macOS 菜单栏进行管理。语言：Python。今日获得 81 星标。"
+  }
+}

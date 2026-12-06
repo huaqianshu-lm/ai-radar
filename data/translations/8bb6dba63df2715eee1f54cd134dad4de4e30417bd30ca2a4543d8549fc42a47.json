@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+  "content_hash": "df51acfc205ffc7a0cd0f7f3aff7057d76695dfe880457c0ad40a34fc21e4160",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "eabf53011189aa8c5560a6e1e66a5fd61e2fd435a5b12b5ac8d92ea263a39f5d",
+    "title": "引用 OpenAI 和 Anthropic 的联合声明",
+    "summary": "在最近几个月测试未发布模型期间，OpenAI 和 Anthropic 的研究人员分别发现了一些保护...的密码学技术的弱点。"
+  }
+}

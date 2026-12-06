@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/karpathy/autoresearch",
+  "content_hash": "0ebc3f4663dcbf4fa3913530c34a08ef71bbd43f73d009817ce98d39c7359d5c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f226959a357fcf27cd58499a9b68728440ef5b0ff3fe1815b92719dc5d1452d7",
+    "title": "karpathy / autoresearch：在单 GPU nanochat 训练上自动运行研究的 AI 代理",
+    "summary": "在单 GPU nanochat 训练上自动运行研究的 AI 代理。语言：Python。今日获得 277 星标。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+  "content_hash": "c9b75847080371db811df3a063690c552d64e5dc8c496f99deb520024d7b5dff",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "457c231f24523e069138d13121722572f9dbbb132c4c1dfc31750046d21c8301",
+    "title": "Datasette Agent - 用于分析 SQLite 中数据的 AI 助手（Datasette 圣诞日历第四天）",
+    "summary": "Datasette Agent - 用于分析 SQLite 中数据的 AI 助手（Datasette 圣诞日历第四天）。这是一段关于 Datasette Agent（Datasette 的 AI 助手）的视频介绍..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "content_hash": "36b6bfc0b4bbca0c6c21c90dadabfbe22a811e481e4601728d9da3e49b1512b5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
+    "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+    "summary": "在最近几个月测试未发布模型期间，Anthropic 和 OpenAI 的研究人员分别发现了一些保护...的密码学技术的弱点。"
+  }
+}

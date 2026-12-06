@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "content_hash": "ea82a37797bb7cabf2cdf015e72ce5777aac3ae1ca87cedd2ff3782555622acd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+    "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+    "summary": "OpenAI 和 Anthropic 报告称，在线使用的某些密码学技术存在弱点，并支持更快地采用不受影响的 NIST 后量子标准。"
+  }
+}

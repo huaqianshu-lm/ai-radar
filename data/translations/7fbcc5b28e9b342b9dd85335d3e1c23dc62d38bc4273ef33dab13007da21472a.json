@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/ayghri/i-have-adhd",
+  "content_hash": "d937ce54fdb5e1ff89a308b7ed9b13ae20fdcb7211e3817e907a9c55684ce6f0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "46f3c1d6124190bd41b81397d3ce3ed570d55a8c1b8799befb69f78070ce6b43",
+    "title": "ayghri / i-have-adhd：一个防止你的代码编写代理埋没答案的技能，对 ADHD（注意缺陷多动障碍）友好",
+    "summary": "一个防止你的代码编写代理埋没答案的技能，对 ADHD（注意缺陷多动障碍）友好。语言：Python。今日获得 349 星标。"
+  }
+}

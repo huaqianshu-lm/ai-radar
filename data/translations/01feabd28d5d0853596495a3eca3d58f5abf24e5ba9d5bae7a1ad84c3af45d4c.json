@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+  "content_hash": "ca256228354a9a8a47cc0174adf68ad39befa7b5f664c3e6de7ac791a4a4a011",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "28dabc43588392fb680bfd7b09e39151c7d153373419a0a1f4b9a25c106ef044",
+    "title": "datasette-llm 0.2a0：版本发布：datasette-llm 0.2a0",
+    "summary": "版本发布：datasette-llm 0.2a0。安装 Datasette Agent 总是会拉取 datasette-llm 依赖，而该依赖本身会拉取 LLM，现 datasette-llm 增加了一个 datas..."
+  }
+}

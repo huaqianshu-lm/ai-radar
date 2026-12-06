@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "content_hash": "d50cd2b31fcaadfcd585433f1dff8e07b9e382926bf66eb10fe888a811b45547",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "274e613128a6ef1443a7f3e10ac62f261b7aa1cd74da73ecb768a480c524685d",
+    "title": "Plato's Key：通过旋转和全局规模让 LLM 使用他人的表征",
+    "summary": "HN 讨论主题，原始链接指向斯坦福大学研究博客，作者 tomrod，得分为 10。"
+  }
+}

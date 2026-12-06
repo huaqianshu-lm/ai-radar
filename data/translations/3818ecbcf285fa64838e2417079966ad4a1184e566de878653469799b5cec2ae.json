@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "content_hash": "940c29730b7824581d0c6c6bab8cc8d1ed69548dc3dff14d5686d1cc025f15cf",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550",
+    "title": "代理记忆的苦涩教训",
+    "summary": "HN 讨论主题，原始链接指向 hatchery 的技术博客，作者 tosh，得分为 156。"
+  }
+}
