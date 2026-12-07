@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+  "content_hash": "21e39a9517c057f7697a1d2bb0aae01aa12252344cb96f31ea59eec36254982f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9e8011fe699f187bd4e9c0963fe408bb54aafa53bea5f0e2d9e0f886ee122018",
+    "title": "NeurIPS 2026 预览：alphaXiv 2026 年度百篇顶会论文",
+    "summary": "回顾并分享了过去一年中我们在递归智能体、自我蒸馏以及更快的推理速度等方面重点阅读的内容。"
+  }
+}

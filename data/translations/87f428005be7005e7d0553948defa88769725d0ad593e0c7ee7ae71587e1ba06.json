@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.cnas.org/publications/reports/sovereign-agents",
+  "content_hash": "bffbeacce7c9eb62caf7a6901741d1bbdc2d1e18b7d8c0dc82f8468bb41035b3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d7c5ac1a72501c30dc6a8ca31339a4b541c0e9a12382ef985a7b2d14e8b083aa",
+    "title": "主权 Agent：通往不可逆失控的途径",
+    "summary": "HN 讨论帖及 CNAS 发布的关于 Sovereign Agents（主权 Agent）及失控风险的报告。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://vectoral.com/blog/llm-honeypot-network",
+  "content_hash": "e91cacfb8e71852b66a2e6d9f33f3b7e4a129896fb84ab2d73b2248020edafe9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a589910bee441a57e4c70985dd08b0c9db6a726cdafbf48d127fb4a6ea4e4cdf",
+    "title": "Learnings from running an LLM honeypot network：原文摘要",
+    "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=50787125 Original URL: https://vectoral.com/blog/llm-honeypot-network Author: konnora Score: 84"
+  }
+}

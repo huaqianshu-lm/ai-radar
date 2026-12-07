@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+  "content_hash": "bceff7eb9fd6199a1033f9d45883008384d1eafb88ab51ba3e5731f21fe81ce0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3159b97282b2cc36732f66d8854bfe6356ac5f21a5d40885feb74ded5f52db60",
+    "title": "Datasette Apps - 在 Datasette 中针对数据构建自定义 HTML+JS 应用",
+    "summary": "Datasette Apps 是运行在 Datasette 内部的 HTML+JavaScript 应用程序。"
+  }
+}

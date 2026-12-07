@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "content_hash": "28d3e6c3b51cd9e6f45b0c99b649de54167536e91be76b286aa5b28a08ce235d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "619778b05e1ce62fa7585a8cfbf90fa04810df83967d2aad010c8c47d9a7c807",
+    "title": "Local models are good enough now - 本地模型现在已经足够好用了",
+    "summary": "一则关于本地模型的讨论与博客文章，探讨了当前本地运行的模型在性能上已经达到足够好用的水平。"
+  }
+}

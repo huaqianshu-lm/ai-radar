@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+  "content_hash": "41981000d8eb550e77491abbe8c343e0ae4954cd0f8a3dbbb742b43cc0ceafd1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6",
+    "title": "NSA 正在权衡对 AI 驱动的密码学工作进行限制",
+    "summary": "相关 Hacker News 讨论及路透社报道：NSA 正在考虑对人工智能驱动的密码学相关研究和应用实施限制。"
+  }
+}

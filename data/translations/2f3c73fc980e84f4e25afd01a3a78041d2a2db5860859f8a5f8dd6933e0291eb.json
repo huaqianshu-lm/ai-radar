@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/RinDig/icm-architect",
+  "content_hash": "1c19c9610379b3fc92118fa9e1d91aa20482ff9a5c70865c1dc021aa6102c302",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "16afb8cfe07ef24beb26fc9af90af21e054edeadcaea8f4b326a9fa79ce9434c",
+    "title": "RinDig / icm-architect - 智能体架构设计工具",
+    "summary": "Agent skill：将任何流程、想法或问题设计到 ICM 工作区中（作为智能体架构的文件夹结构），或将现有文件夹重构为一个 ICM 工作区。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://twitter.com/game00dev/status/2129709935953076495",
+  "content_hash": "8bb1291a513a93816cbfcd379cf79e6ded37b655afd5ede3ac8088d8b831f445",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0bd986effd759336240e9fd27cabddd3ec658e1b716840b864a2ebcaee632c88",
+    "title": "Claude 现在会消耗用户自己的 token 来为 Anthropic 准备错误报告",
+    "summary": "HN 讨论帖，原帖链接指向 Twitter/X 上的相关内容。"
+  }
+}

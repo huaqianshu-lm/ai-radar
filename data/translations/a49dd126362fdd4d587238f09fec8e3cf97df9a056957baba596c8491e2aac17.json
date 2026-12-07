@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "content_hash": "6076e79c1194d3840920705719e95ea4f46186b30e77e0ac3744c20970554f30",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+    "title": "LLM UI 的设计缺陷及如何避免",
+    "summary": "讨论了大语言模型界面设计中常见的问题以及避免这些问题的方法。"
+  }
+}

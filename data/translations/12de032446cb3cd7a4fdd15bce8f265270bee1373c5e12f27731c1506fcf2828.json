@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "content_hash": "13aaf265cda4cefed857c1426fdc7878ba822bcd117c147b649e2bed6ce8d563",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+    "title": "使开源模型成为数学家可靠的研究助手",
+    "summary": "讨论如何利用开源模型为数学研究人员提供可靠的助手支持。"
+  }
+}
