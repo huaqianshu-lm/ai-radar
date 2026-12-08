@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/jaredpalmer/kev",
+  "content_hash": "a03fe806ef4b482f63abbcdc03649791311716afc5e1649d1039d2306d41bfce",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3ade20149dbfb11f39b28d5514342aa72fcb04dd3c0d987387b8828b851d5830",
+    "title": "jaredpalmer / kev：基于 Qwen 构建的决策模型系列",
+    "summary": "基于 Qwen3.5/3.8 构建的类 Jev 决策模型系列，支持在本地训练和运行 - 使用 Python 编写 - 今日获得 184 个 Star。"
+  }
+}

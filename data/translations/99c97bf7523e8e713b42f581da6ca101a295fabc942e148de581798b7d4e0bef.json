@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/7/llm",
+  "content_hash": "484d3ae774495208a08202332793bfb5a3bea0e8a63ba4eee092a08df88534f5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3c8e42a7c31f40c7728da37702db14538ac2922d47e1c0f3b8ff92bba6578fdd",
+    "title": "具备推理、OpenAI 端点及 Datasette 集成的 LLM CLI 工具（Datasette 降临历第 7 天）",
+    "summary": "作者扩展了降临历系列文章的范围，推出了具备推理能力、OpenAI 端点以及与 Datasette 集成的 LLM 命令行工具。"
+  }
+}

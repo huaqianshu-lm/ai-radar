@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/microsoft/graphrag",
+  "content_hash": "240412e0cc6a3c362f082e04f3207ff7fb5fa14eacd0fd1924bb58226e8814e7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "118480639e4f896fc7383a9ee84397c3f5fdccd2a893e40fb38c495c77d1380b",
+    "title": "microsoft / graphrag：模块化图检索增强生成系统",
+    "summary": "一个基于图的模块化检索增强生成（RAG）系统 - 使用 Python 编写 - 今日获得 84 个 Star。"
+  }
+}

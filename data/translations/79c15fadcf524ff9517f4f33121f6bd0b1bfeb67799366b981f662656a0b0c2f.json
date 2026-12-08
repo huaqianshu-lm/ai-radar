@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://getfrostbyte.dev/?via=hn",
+  "content_hash": "c596e2478d6b5e76b20a8ab2f7087316720bc53db76d5ba0ee19325f4f87ca8d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c7f4e97f9ef11b7b27ade134dbc39b931f433c16c7533ea43dfd622717e59e94",
+    "title": "Show HN: Frostbyte – 适用于你与 Claude Code 的轻量级 Linear 替代品",
+    "summary": "Hacker News 展示帖，作者 Thomas 推出了为开发者和 Claude Code 设计的轻量级项目管理工具。"
+  }
+}

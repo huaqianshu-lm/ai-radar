@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+  "content_hash": "7525806ef0e7d3dd44023877f6165278e7bfa5b60fd77dff1955fc2e5252b144",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c1172191f043c57f3af3cf4c6c93430ee598201219ae6b67a0ae2e763d907221",
+    "title": "datasette-llm 0.3a0 发布",
+    "summary": "发布 datasette-llm 0.3a0 版本。拥有全新 manage-llm-models 权限的用户可以为每个用途选择默认模型，并设置允许或阻止哪些模型。"
+  }
+}

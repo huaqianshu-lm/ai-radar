@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/NRKSUXZIDPVX2F",
+  "content_hash": "66fbca1351481d67bfdc5bd090800b3fb4a9448e591c2f12ea36022b941a546f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "55e2da53f832b3f41510cad2833c0fdaa42dfdb547389b8b05907014b0449b6d",
+    "title": "Product Hunt：Intent — 从手机端在云端共同运行编程智能体",
+    "summary": "Product Hunt 产品页面，介绍允许用户通过手机在云端协同运行 coding agent 的 Intent 平台。"
+  }
+}

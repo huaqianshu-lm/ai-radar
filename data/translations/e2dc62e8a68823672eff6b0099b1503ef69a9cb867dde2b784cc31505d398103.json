@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "content_hash": "f688b9f7830d06b4b593ed5798e74cebc36e8ab03d40819b5edc01bc4521002f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
+    "title": "立即为所有人提供适配器！",
+    "summary": "社区正在训练适配器，以使开源权重模型在人们现有的工具中发挥更好的作用。"
+  }
+}

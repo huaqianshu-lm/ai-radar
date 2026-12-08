@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+  "content_hash": "619caf289befc6afc9625b1f4837844ffd386e71cf27582e319caed04b13cf71",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8968235e411dff2d9ee3075d13642e9e309fb9d3ccc551c5b31df79cb5e6e7d7",
+    "title": "通过 Cohere Transcribe 2 运行实时转录的网络应用",
+    "summary": "Cohere 在今天早些时候发布了全新的 Transcribe 2 系列语音转录模型，包含一个完整版和一个 nano 变体，均采用 Apache 2 许可证。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+  "content_hash": "4cbff7b608585ecead1956c8c431f2c3b7b96edec901670906a6a0667bfddcec",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9c2a900d50a2f11e0510afb30504dc181b6ec939d80b27ccf0cd7264f83d5440",
+    "title": "大模型用户界面的“异味”及如何避免",
+    "summary": "每个人都熟悉大模型生成文本的特征，例如“值得一提”、“没有X就没有Y”、“这就是X重要原因”等。探讨了大模型用户界面中的问题及应对方法。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/ssh-post-quantum",
+  "content_hash": "d4f6d7da20570466c68f788a0f26b57127d3ab9d78bc0b3cda26e49f7f7f3509",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b",
+    "title": "Hub 上的后量子 SSH",
+    "summary": "在 2026 年 12 月 9 日星期三 09:00 UTC，官方将轮换 hf.co (Git over SSH) 和 ssh.hf.space 的 SSH 主机密钥。"
+  }
+}
