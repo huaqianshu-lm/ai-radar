@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/9/datasette",
+  "content_hash": "4e261a2b2ad74ca5389d14613910d4c0d4a89c9245f98d57c77b0e7f4230cb75",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8a7d1a62092ecfa47e7be2fbbf9340d65ae25f7c9fead39cfc1b7cb7df8e298f",
+    "title": "datasette 1.0a48：发布：datasette 1.0a48 Datasette alpha 系列的另一个重大功能发布：一个新的表格过滤表单，现在包含自动补全搜索等...",
+    "summary": "发布：datasette 1.0a48 Datasette alpha 系列的另一个重大功能发布：一个新的表格过滤表单，现在包含自动补全搜索等..."
+  }
+}

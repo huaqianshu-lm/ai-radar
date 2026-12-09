@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/8/datasette",
+  "content_hash": "7ab544e2fbfc01bf50c6c4f3dc943af641f996eeeaa16c42fd660beb2cb80e26",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cfe0f2ee6e233cf6e77216db605ffaff28c4f0af995f07615197945b09a3b9d5",
+    "title": "datasette 0.65.7：发布：datasette 0.65.7 修复了向非写入预制查询发送 POST 请求所引起的异常",
+    "summary": "发布：datasette 0.65.7 修复了向非写入预制查询发送 POST 请求所引起的异常。( #3172 ) 标签：datasette"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "content_hash": "a6959d019f6dde492fd338f4da268bef43911e95a085d3dc2fcdcdff11a2ab7d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
+    "title": "加密的心声：限制将 LLM 用于密码学研究并非好事",
+    "summary": "探讨限制大语言模型在密码学研究中应用的相关文章。"
+  }
+}

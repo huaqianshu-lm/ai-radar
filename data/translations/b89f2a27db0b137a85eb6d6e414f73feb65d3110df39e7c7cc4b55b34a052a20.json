@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/apify",
+  "content_hash": "b854fd72ef15bfab74d854c6591a490ef8781bb47d4ee6d181ab0474403874c2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "003348b4252f07e93c1b72d4bb4ac0fd1438fba718f2613ba42717b1ed1c3329",
+    "title": "⚡️ 智能体商业的现状 — Apify 首席执行官 Jan Čurn",
+    "summary": "如果你的智能体购买的第一样东西是一个 API 调用会怎样？假设你想要 Luma 上的活动列表，你的智能体会找到一个按结果收费的网络爬虫。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/zulip/zulip",
+  "content_hash": "d5f7455838d70772e21840bb14d09398d7f92018373e16a830160c0ef98ca535",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d01c81dd2434866806486126f2534a57b1019ace088556850a59b45151818aae",
+    "title": "zulip / zulip：开源团队聊天与协作应用",
+    "summary": "Zulip 服务器和网页应用程序。开源团队聊天工具，帮助团队保持高效和专注。- 语言：Python - 今日获得 12 个 star"
+  }
+}

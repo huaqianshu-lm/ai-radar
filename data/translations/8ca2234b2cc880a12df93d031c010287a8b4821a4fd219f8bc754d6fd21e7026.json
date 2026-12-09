@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/legal/aup",
+  "content_hash": "c7b55eb8e165f1bac17a22525723e7c0351bb31a7d099eadb19ca97340b4cb49",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "34cfa2c0e79e636712354096cc3f6dc5a1d58ad340cf5ca455f90ce6fe4e13da",
+    "title": "我们的政策现已禁止使用 Claude 研究破解密码学的方法",
+    "summary": "Anthropic 更新法律与使用政策，禁止使用 Claude 研究破解密码学的方法。"
+  }
+}

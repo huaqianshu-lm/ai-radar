@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/allenai/specter3",
+  "content_hash": "ff8c687d84e59cf09652362fa126d834b860e2f5a1b138c09f3246ac6c90ad49",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3",
+    "title": "SPECTER3：用于科学搜索和专利检索的嵌入模型",
+    "summary": "# SPECTER3：用于科学搜索和专利检索的嵌入模型 📄 技术报告 | 🤗 模型 | 🤗 数据 | 💻 代码 | 📊 实验结果 今天，我们推出了..."
+  }
+}

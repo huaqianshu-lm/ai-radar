@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+  "content_hash": "546eed19f8fb1f1587b9da23d54fa3b5bdef82d69ac07e783a43ce1fd6f3af77",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a0bc238f53fc8d13a658c08fadf902a2fc4e6eb97c9d0be79fee6e8ae7bf65a8",
+    "title": "Copilot Fusion：GitHub 官方博客介绍 Copilot Fusion 在编程 Agent 中排名第一，且成本仅为三分之一",
+    "summary": "GitHub 官方博客介绍 Copilot Fusion 在编程 Agent 中排名第一，且成本仅为三分之一。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+  "content_hash": "8dd6ec18de7d6fc7ff256c417ba16ce6b571f39e8ea46c432b0e4fd0f53f7b5d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0fc82d38e312d9f8f93960c93da153ed0c8df04c0caac4a6f314c8b1394e283a",
+    "title": "dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库",
+    "summary": "由 Alex Garcia 开发的 dbshare.town 是一个整洁的新平台，用于在 Bluesky 的 AT Protocol 分布式社交网络之上共享 SQLite 数据库。AT Protocol 主要是..."
+  }
+}

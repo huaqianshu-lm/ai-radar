@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/8/earshot",
+  "content_hash": "6034c88620e6ab4b28c8bf3d0c57be4a7aec7fdd0ceafc6c0af25a41bb574cf7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "de77ce4ef05a038f5d1ac29be40019ae7e8e6a05674efbfc579bb3af32e15a78",
+    "title": "Earshot：留在本地设备上的语音转文本工具",
+    "summary": "Earshot：留在本地设备上的语音转文本工具。我昨天写了关于 Cohere Transcript 2 Nano 的文章，以及我是如何让它用于实时转录的..."
+  }
+}

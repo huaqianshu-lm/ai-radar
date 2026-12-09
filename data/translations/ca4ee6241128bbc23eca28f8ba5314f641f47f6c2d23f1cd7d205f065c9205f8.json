@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "content_hash": "69ce17f0931791389c5d9308478cc0ad82324e6c3b2eb978f10e9dcf32b97f6e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
+    "title": "Perplexity 借助 Codex 和 Daybreak 构建并保障 AI 搜索安全",
+    "summary": "了解 Perplexity 用户如何使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时其工程师使用 Codex 和 Daybreak 构建软件。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/langbot-app/LangBot",
+  "content_hash": "26b200a5db59defe422b78d46ec2711235cc092cd7c6fadfc489f9d30d03a016",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a44c7aa65560264887f0616e2b46baa6d330ce2401922dc2319324645a8f0e31",
+    "title": "langbot-app / LangBot：生产级多平台智能机器人开发平台",
+    "summary": "生产级多平台智能机器人开发平台 / Agent、知识库编排、插件系统 / 适用于 Discord / Slack / LINE / Telegram / 企业微信及企微智能机器人等..."
+  }
+}

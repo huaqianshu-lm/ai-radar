@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "content_hash": "4849a3f05a760b56a1dd8819330724fc4bd7c63772400bf760fb9e661b52f980",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ec6fc739f664a3d2823d131153e32a8adfed32ab7dd28795ae5ffd0b91d6ef58",
+    "title": "关于 Donald Knuth 的演讲“Claude 与计算机程序设计艺术”",
+    "summary": "HN 讨论帖及 LessWrong 上的相关文章分享。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-08",
+  "content_hash": "b192c3ce36ecf9c8f1e9916c087541d86ab1350d68bc7a8d1fdc2ddad41a7911",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1035648d2bb2af2ca2eaa31a62566aee791fcf6fef4bf98166d4927063422102",
+    "title": "Stealth GPT 6.3、Grok Bot 多人模式、Cohere Transcribe 2",
+    "summary": "# TLDR AI 2026-12-08 ## Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️ ### OpenAI 将部分 Codex 用户路由至 GPT 6.3 Astra（3 分钟阅读）Op..."
+  }
+}

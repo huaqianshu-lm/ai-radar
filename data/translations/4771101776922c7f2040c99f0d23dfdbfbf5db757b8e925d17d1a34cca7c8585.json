@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/cactus-compute/cactus",
+  "content_hash": "715560b2b71931c0eaf8a9c031b6fc12c894db7205de3fbf77d675ac91393664",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f0e0b79aa7f596a01c39c40bbea8458336c20bb351bd845d96d4c2bce5f1ec22",
+    "title": "cactus-compute / cactus：消费级设备的智能体、语音和视觉智能工具",
+    "summary": "适用于消费级设备的 50mb 以下智能体、语音和视觉智能工具。- 语言：Python - 今日获得 66 个 star"
+  }
+}

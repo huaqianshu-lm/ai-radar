@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/LNM37ONTBHBWWY",
+  "content_hash": "5d2de1af8410e5185dc9a3a69dbdf39fa04d5358e3bcd3880580d2b7654cd9ac",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f9e5a1f662ff2e20f72bd9683fba7825d389968caee0ba3507dced7e9063c918",
+    "title": "Product Hunt：Trigger.dev 代理可观测性 — 查看 AI 代理运行失败的原因并进行修复和重放",
+    "summary": "Product Hunt 上关于 Trigger.dev 代理可观测性的产品介绍页面。"
+  }
+}

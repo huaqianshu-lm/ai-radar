@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/KEJ3M6ZW77YNGA",
+  "content_hash": "5d8991d3c7b4013983148896c14fbafd1e9230c5fe2758c0c951f6d4953f1083",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d3df635d45eb3b2f508e3f366633ca950367aee2db9f5fef5deeb1415539aa12",
+    "title": "Product Hunt：用于 Pull Requests 的 Mo — 通过自动化 PR 测试在合并前捕获错误",
+    "summary": "Product Hunt 上关于 Mo for Pull Requests 的产品介绍页面。"
+  }
+}

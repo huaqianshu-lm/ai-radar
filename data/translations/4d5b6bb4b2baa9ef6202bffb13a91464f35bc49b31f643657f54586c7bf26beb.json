@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/8/anthropic",
+  "content_hash": "86b9d9ccda87ba8e6f8f5fee303dd7c12a0141250d0956ffe940e715d9759c79",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "64ff7288212de32d1cd4ef3544157ba63657a0ef82bbf2b09f15052a398bf626",
+    "title": "引用 Anthropic",
+    "summary": "从今天起，我们的使用政策将禁止使用 Claude 开发用于破解广为人知的密码学的新方法或改进方法，或是解决数学难题..."
+  }
+}

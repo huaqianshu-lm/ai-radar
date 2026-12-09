@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/ai-discovery",
+  "content_hash": "dfa513ac985ce3ae8f064a1d3577c4fe36b455decc26e00291a121c723f9e900",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "70b5f85577803d02bb3d54d8870385a669a813d17afc5570e1896b79399ea137",
+    "title": "让使用 Cloudflare 的网站更容易被发现",
+    "summary": "我们的试点项目仅用网络 1% 的资源就发现了数亿个新页面。现在，我们正将同样的效益带给每一个使用 Cloudflare 的网站。"
+  }
+}

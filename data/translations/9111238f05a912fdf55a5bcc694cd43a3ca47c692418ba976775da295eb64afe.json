@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+  "content_hash": "c04218176dc9e3b935a56e68fe26d67f727dfd0d69690a5ff1438fa5111d8e05",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "dfd262922e5828820ffa07daa2814e8fbda08d1d98769a22cbe381fc8f1a196a",
+    "title": "Datasette JSON API（Datasette 圣诞日历第 8 天）",
+    "summary": "Datasette JSON API（Datasette 圣诞日历第 8 天）Datasette 1.0 alpha JSON API 的视频介绍，涵盖数据的读取与修改。数据修改..."
+  }
+}

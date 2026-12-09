@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "content_hash": "7eff7e60941420aca9cf81758dbeb2a6657557844b27dcc283a1e225ddf43eab",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+    "title": "扩大对关键漏洞的协同响应",
+    "summary": "了解 OpenAI 如何使用 Codex 协调漏洞响应、评估软件产品的风险，并在补丁发布之前测试防御措施。"
+  }
+}
