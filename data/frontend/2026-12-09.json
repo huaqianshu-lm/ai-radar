@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+      "title": "Millennium 扩大对 OpenAI 模型和专业技术的访问",
+      "summary": "根据一项多年期协议，Millennium 正在扩大对 ChatGPT 和 Codex 的访问权限。OpenAI 的工程师将继续与这家投资公司的团队合作。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-08T05:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
+      "title": "Perplexity 借助 Codex 和 Daybreak 构建并保障 AI 搜索安全",
+      "summary": "了解 Perplexity 用户如何使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时其工程师使用 Codex 和 Daybreak 构建软件。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-08T08:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+      "title": "扩大对关键漏洞的协同响应",
+      "summary": "了解 OpenAI 如何使用 Codex 协调漏洞响应、评估软件产品的风险，并在补丁发布之前测试防御措施。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-08T18:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "id": "895b540db6a8889e694ca9f9b509808f44f14c578e93735626eea109f5cda62f",
+      "title": "使用智能体与形式化验证寻找更快的量子算法 — Google DeepMind",
+      "summary": "探讨了如何使用智能体团队和形式化验证来改进用于建模的量子算法。",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2026-12-09T07:30:33Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
+    },
+    {
+      "id": "1035648d2bb2af2ca2eaa31a62566aee791fcf6fef4bf98166d4927063422102",
+      "title": "Stealth GPT 6.3、Grok Bot 多人模式、Cohere Transcribe 2",
+      "summary": "# TLDR AI 2026-12-08 ## Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️ ### OpenAI 将部分 Codex 用户路由至 GPT 6.3 Astra（3 分钟阅读）Op...",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2026-12-08T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2026-12-08"
+    },
+    {
+      "id": "cfe0f2ee6e233cf6e77216db605ffaff28c4f0af995f07615197945b09a3b9d5",
+      "title": "datasette 0.65.7：发布：datasette 0.65.7 修复了向非写入预制查询发送 POST 请求所引起的异常",
+      "summary": "发布：datasette 0.65.7 修复了向非写入预制查询发送 POST 请求所引起的异常。( #3172 ) 标签：datasette",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-08T03:34:43Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/"
+    },
+    {
+      "id": "a35bac6685abbc363475853965f0b8430d88cb7b5d0261b9b96049c4a0010fb7",
+      "title": "网络时间旅行如何帮助后训练模型进行预测",
+      "summary": "新一轮的 AI 搜索工具使实验室能够回到互联网的过去时间，并训练智能体进行预测。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-08T15:00:00Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/time-travel/"
+    },
+    {
+      "id": "003348b4252f07e93c1b72d4bb4ac0fd1438fba718f2613ba42717b1ed1c3329",
+      "title": "⚡️ 智能体商业的现状 — Apify 首席执行官 Jan Čurn",
+      "summary": "如果你的智能体购买的第一样东西是一个 API 调用会怎样？假设你想要 Luma 上的活动列表，你的智能体会找到一个按结果收费的网络爬虫。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-08T16:00:00Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/apify/"
+    },
+    {
+      "id": "70b5f85577803d02bb3d54d8870385a669a813d17afc5570e1896b79399ea137",
+      "title": "让使用 Cloudflare 的网站更容易被发现",
+      "summary": "我们的试点项目仅用网络 1% 的资源就发现了数亿个新页面。现在，我们正将同样的效益带给每一个使用 Cloudflare 的网站。",
+      "source": "Cloudflare AI Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-08T19:06:08Z",
+      "time_type": "published",
+      "url": "https://blog.cloudflare.com/ai-discovery/"
+    },
+    {
+      "id": "64ff7288212de32d1cd4ef3544157ba63657a0ef82bbf2b09f15052a398bf626",
+      "title": "引用 Anthropic",
+      "summary": "从今天起，我们的使用政策将禁止使用 Claude 开发用于破解广为人知的密码学的新方法或改进方法，或是解决数学难题...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-08T19:17:25Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "id": "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3",
+      "title": "SPECTER3：用于科学搜索和专利检索的嵌入模型",
+      "summary": "# SPECTER3：用于科学搜索和专利检索的嵌入模型 📄 技术报告 | 🤗 模型 | 🤗 数据 | 💻 代码 | 📊 实验结果 今天，我们推出了...",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-08T20:06:21Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/allenai/specter3"
+    },
+    {
+      "id": "de77ce4ef05a038f5d1ac29be40019ae7e8e6a05674efbfc579bb3af32e15a78",
+      "title": "Earshot：留在本地设备上的语音转文本工具",
+      "summary": "Earshot：留在本地设备上的语音转文本工具。我昨天写了关于 Cohere Transcript 2 Nano 的文章，以及我是如何让它用于实时转录的...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-08T22:38:00Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "id": "dfd262922e5828820ffa07daa2814e8fbda08d1d98769a22cbe381fc8f1a196a",
+      "title": "Datasette JSON API（Datasette 圣诞日历第 8 天）",
+      "summary": "Datasette JSON API（Datasette 圣诞日历第 8 天）Datasette 1.0 alpha JSON API 的视频介绍，涵盖数据的读取与修改。数据修改...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-08T23:58:28Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+    },
+    {
+      "id": "0fc82d38e312d9f8f93960c93da153ed0c8df04c0caac4a6f314c8b1394e283a",
+      "title": "dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库",
+      "summary": "由 Alex Garcia 开发的 dbshare.town 是一个整洁的新平台，用于在 Bluesky 的 AT Protocol 分布式社交网络之上共享 SQLite 数据库。AT Protocol 主要是...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-09T04:01:29Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    },
+    {
+      "id": "8a7d1a62092ecfa47e7be2fbbf9340d65ae25f7c9fead39cfc1b7cb7df8e298f",
+      "title": "datasette 1.0a48：发布：datasette 1.0a48 Datasette alpha 系列的另一个重大功能发布：一个新的表格过滤表单，现在包含自动补全搜索等...",
+      "summary": "发布：datasette 1.0a48 Datasette alpha 系列的另一个重大功能发布：一个新的表格过滤表单，现在包含自动补全搜索等...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-09T05:52:48Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+    },
+    {
+      "id": "f0e0b79aa7f596a01c39c40bbea8458336c20bb351bd845d96d4c2bce5f1ec22",
+      "title": "cactus-compute / cactus：消费级设备的智能体、语音和视觉智能工具",
+      "summary": "适用于消费级设备的 50mb 以下智能体、语音和视觉智能工具。- 语言：Python - 今日获得 66 个 star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-09T07:30:33Z",
+      "time_type": "fetched",
+      "url": "https://github.com/cactus-compute/cactus"
+    },
+    {
+      "id": "a44c7aa65560264887f0616e2b46baa6d330ce2401922dc2319324645a8f0e31",
+      "title": "langbot-app / LangBot：生产级多平台智能机器人开发平台",
+      "summary": "生产级多平台智能机器人开发平台 / Agent、知识库编排、插件系统 / 适用于 Discord / Slack / LINE / Telegram / 企业微信及企微智能机器人等...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-09T07:30:33Z",
+      "time_type": "fetched",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "id": "7b553354eb5444076503f1cdff49c5d4f7537c158870c3ec6ae7548c4953140c",
+      "title": "rohitg00 / ai-engineering-from-scratch：从零开始学习 AI 工程的仓库",
+      "summary": "学习 AI 工程！去学习它。去构建它。将其交付给他人使用。- 语言：Python - 今日获得 219 个 star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-09T07:30:33Z",
+      "time_type": "fetched",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    {
+      "id": "d01c81dd2434866806486126f2534a57b1019ace088556850a59b45151818aae",
+      "title": "zulip / zulip：开源团队聊天与协作应用",
+      "summary": "Zulip 服务器和网页应用程序。开源团队聊天工具，帮助团队保持高效和专注。- 语言：Python - 今日获得 12 个 star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-09T07:30:33Z",
+      "time_type": "fetched",
+      "url": "https://github.com/zulip/zulip"
+    },
+    {
+      "id": "46a1a1054e10277dfa205186d139e6bf69596cca2cd24d6fbfeb81bb71f763cf",
+      "title": "本地大语言模型开发时代来临了吗？",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50806994 原文网址：https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ 作者：mpweiher 得分...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T11:43:29Z",
+      "time_type": "published",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+      "id": "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
+      "title": "Hacker News 问答：我精疲力竭了",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50808749 作者：allanmacgregor 得分：818 我觉得我不是一个人，或者至少我不想认为我是一个人...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T14:25:02Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=50808749"
+    },
+    {
+      "id": "ec6fc739f664a3d2823d131153e32a8adfed32ab7dd28795ae5ffd0b91d6ef58",
+      "title": "关于 Donald Knuth 的演讲“Claude 与计算机程序设计艺术”",
+      "summary": "HN 讨论帖及 LessWrong 上的相关文章分享。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T14:48:53Z",
+      "time_type": "published",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "id": "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
+      "title": "2026 年 AI 发展现状",
+      "summary": "OpenRouter 发布的关于 2026 年 AI 现状的报告，在 Hacker News 上获得了 425 分。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T17:00:16Z",
+      "time_type": "published",
+      "url": "https://openrouter.ai/state-of-ai/2026"
+    },
+    {
+      "id": "27ce1697ffd873f2adb6cc7c3bd086f3171f688cf69ae50dcfc931667e2fe736",
+      "title": "Nano Banana 3：Google 创新与 AI 博客关于 Gemini 模型中 Nano Banana 3 的文章",
+      "summary": "Google 创新与 AI 博客关于 Gemini 模型中 Nano Banana 3 的文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T17:03:55Z",
+      "time_type": "published",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "id": "bca5bf63b0e2abb5a0fdc4b83f572047b4127302576a709f33b6c5171d78106f",
+      "title": "使用政策与密码分析网络安全保障的更新",
+      "summary": "Claude 官方更新了其使用政策以及针对密码分析的网络安全保障措施。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T17:19:39Z",
+      "time_type": "published",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "id": "a0bc238f53fc8d13a658c08fadf902a2fc4e6eb97c9d0be79fee6e8ae7bf65a8",
+      "title": "Copilot Fusion：GitHub 官方博客介绍 Copilot Fusion 在编程 Agent 中排名第一，且成本仅为三分之一",
+      "summary": "GitHub 官方博客介绍 Copilot Fusion 在编程 Agent 中排名第一，且成本仅为三分之一。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T17:50:55Z",
+      "time_type": "published",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+      "id": "939a906a9d0526a9531cc552446e80917c90c8c91f1662a3b13f7933de934f73",
+      "title": "我对反 AI 动机的好奇",
+      "summary": "来自 Twitter 的一则关于探讨反 AI 动机的讨论帖。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T18:25:27Z",
+      "time_type": "published",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
+    },
+    {
+      "id": "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
+      "title": "加密的心声：限制将 LLM 用于密码学研究并非好事",
+      "summary": "探讨限制大语言模型在密码学研究中应用的相关文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-08T19:57:30Z",
+      "time_type": "published",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "id": "34cfa2c0e79e636712354096cc3f6dc5a1d58ad340cf5ca455f90ce6fe4e13da",
+      "title": "我们的政策现已禁止使用 Claude 研究破解密码学的方法",
+      "summary": "Anthropic 更新法律与使用政策，禁止使用 Claude 研究破解密码学的方法。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-09T06:18:25Z",
+      "time_type": "published",
+      "url": "https://www.anthropic.com/legal/aup"
+    },
+    {
+      "id": "dce7012387a5281280acb7864fecab42b658db5851fdb2c0faddd1e441a2d14f",
+      "title": "Product Hunt：由 Freebuff 开发的 Buffy — 100% 免费且无限使用的个人 AI 助手",
+      "summary": "Product Hunt 上关于 Buffy by Freebuff 的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "d4b1bc95e6e22596d39a476155f73d74bdbcc0520af66fcaa95ff81a904a4f96",
+      "title": "Product Hunt：Concourse — 基于你的数据构建主动式财务 AI 代理",
+      "summary": "Product Hunt 上关于 Concourse 的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/SJKP25JOXI4LYU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "2932a2b45e6eca0a455b3f7b79122224358a187f7c9a59263648257428910931",
+      "title": "Product Hunt：由 Agnost AI 推出的 Evals — 为你的 AI 代理提供自我维护的评估工具",
+      "summary": "Product Hunt 上关于 Evals by Agnost AI 的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/NIMBDT3YEHCQK3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "b3ed241f25090a63e1a83827f20c7eba69a69b7664f5724f614d9a6d703ee0fc",
+      "title": "Product Hunt：由 Magic Patterns 开发的 MagicOS — Claude Design 的替代品",
+      "summary": "Product Hunt 上关于 MagicOS by Magic Patterns 的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/UJTLEPUQGPZQMD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "21f7dce5a000d9d1177c1591056f34c1ba434c58f1a364d4163c5fcab58357f0",
+      "title": "Product Hunt：Makelead — 为你预约会议的 AI 销售代表",
+      "summary": "Product Hunt 上关于 Makelead 的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/2LSI57HETWALMT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "d3df635d45eb3b2f508e3f366633ca950367aee2db9f5fef5deeb1415539aa12",
+      "title": "Product Hunt：用于 Pull Requests 的 Mo — 通过自动化 PR 测试在合并前捕获错误",
+      "summary": "Product Hunt 上关于 Mo for Pull Requests 的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/KEJ3M6ZW77YNGA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "f9e5a1f662ff2e20f72bd9683fba7825d389968caee0ba3507dced7e9063c918",
+      "title": "Product Hunt：Trigger.dev 代理可观测性 — 查看 AI 代理运行失败的原因并进行修复和重放",
+      "summary": "Product Hunt 上关于 Trigger.dev 代理可观测性的产品介绍页面。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-08T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/LNM37ONTBHBWWY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
