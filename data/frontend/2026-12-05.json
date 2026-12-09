@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+      "title": "Sierra 借助 Codex 在 2 天内完成原本需 3 个月的工作",
+      "summary": "Sierra 使用 Codex 构建并扩展了一个内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-04T00:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "title": "为加州公务员扩大 AI 访问权限",
+      "summary": "符合条件的加州州立及地方机构可以获取 ChatGPT Enterprise，且无每位用户的每月平台费用，并享受使用费 50% 的折扣。了解如何申请报价。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-04T16:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "id": "5232879038119e5daf1cea5da747152ebf5fd117959d59aecaae6299dca923ae",
+      "title": "Anthropic 公告",
+      "summary": "Anthropic 宣布完成首次公开募股（IPO），其中包括承销商行使全额购买额外股份的选择权...",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-05T04:07:16Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+      "id": "8d604e4674f697956f38c25acdf29949efdf60e6f770e1834ef0502fbe1233e1",
+      "title": "Qwen 4、Cognition 估值达 780 亿美元、Anthropic 的蜜罐技术",
+      "summary": "AI 编程初创公司 Cognition 在新一轮融资中筹集了超过 30 亿美元，估值达到 780 亿美元。该公司此前曾以 480 亿美元的估值筹集了 20 亿美元...",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2026-12-04T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "id": "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765",
+      "title": "Ash：面向边缘端打造的领先物理 AI 模型",
+      "summary": "虽然机器人的底层控制在本地运行，但驱动它们的 AI 模型通常无法做到这一点。视觉-语言-动作模型...",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-04T15:30:06Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "id": "6635470ecc37986fdec022666735a3ce6044fd731932f8eb24649ad8d95a3cbc",
+      "title": "深入了解 Artificial Analysis v5：AI 排行榜是如何重构的",
+      "summary": "当我们首次邀请 Artificial Analysis 做客时，我们讨论了悉尼的一个副业项目是如何变成一个排行榜的...",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-04T18:24:42Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+    },
+    {
+      "id": "3b30c8abc8c2eb383ad96575e488b355ce3596373fc5182292808b9cccc12adc",
+      "title": "11 月赞助者专属通讯",
+      "summary": "我刚刚发送了 11 月份的赞助者专属月度通讯。如果您是赞助者（或现在开始赞助），您可以在此处访问它...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-04T18:48:52Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "id": "b3cc91b365aa6a3c67728a0de3123541b99388ad8d54a3dcb6015f45f0ae9e71",
+      "title": "深入探讨 Ode 与 Anthropic 的 15 亿美元 AI 服务押注",
+      "summary": "当代码变得廉价时会发生什么，他们的项目选择方法、保持小团队以及为工作定价的方式。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-04T19:48:56Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+    },
+    {
+      "id": "bd25c335c971292adb18338805e39f49d1c608f6fc3d056bed5ae00fc0978068",
+      "title": "使用 Datasette Lite 在 WebAssembly 中运行 Datasette",
+      "summary": "在 lite.datasette.io 上的 Datasette Lite 运行服务器端的 Datasette Python Web 应用程序...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-04T23:34:10Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
+    {
+      "id": "c973dd454d97bfb1bc20316eba0bd07f9bfa8fd8c012619ef8de3d90cdebd8d1",
+      "title": "Talk Python：你好 Python 3.15，现在我们可以使用 3.11 了",
+      "summary": "我是 Michael Kennedy 主持的最新一期 Talk Python 播客的嘉宾。我们讨论了一系列话题...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-04T23:54:46Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
+    },
+    {
+      "id": "9f253171f61bb28c9ebefcf6c96acf424221680b3758d9938567facd79fa028f",
+      "title": "Anthropic 加入 OpenAI 和 MAI 的行列展示其预训练曲线",
+      "summary": "2026年12月4日 — 这是损失吗？",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-05T02:53:58Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+    },
+    {
+      "id": "3aa32745f514d339e8cbe0d1c130f319d2a973e06099e00b5fc5a4f71a6679ec",
+      "title": "BitterSecurity / Decepticon：用于红队的自主黑客代理 - 语言：Python - 今日获得 28 个 Star",
+      "summary": "用于红队的自主黑客代理 - 语言：Python - 今日获得 28 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-05T04:07:16Z",
+      "time_type": "fetched",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "id": "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
+      "title": "AI 是否重新发现了美国国家安全局（NSA）自 2015 年以来就知道的密码学攻击？",
+      "summary": "HN 故事，原始链接与作者信息。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T16:00:11Z",
+      "time_type": "published",
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "id": "4511ddf7ad702aacde60a960fd07a031b9b51383ccb19cd9f621ce99885050ec",
+      "title": "编程与“氛围编程（vibe coding）”之间的光谱",
+      "summary": "HN 故事，关于 2026 年 AI 辅助编程的文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T16:33:53Z",
+      "time_type": "published",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    },
+    {
+      "id": "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
+      "title": "Claude 仍然容易受到旧的越狱漏洞攻击",
+      "summary": "HN 故事，讨论 Anthropic 的 IPO 与安全问题。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T18:03:19Z",
+      "time_type": "published",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "id": "a01aee818330be8c2154fe8f5e25e45deb3e0284f72ff52d8993e5fafa2028bc",
+      "title": "测量模型能力以把握前沿进展节奏",
+      "summary": "HN 故事，探讨 Anthropic 的前沿研究文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T19:32:35Z",
+      "time_type": "published",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "id": "c95369e8183e38d77dfe52674da91ec50a74acb0e0522fd327bd4c06a1629f6b",
+      "title": "由大模型用汇编语言编写的 C64 3D 第一人称游戏",
+      "summary": "HN 故事，包含一个开源的 C64 汇编游戏项目。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T19:33:25Z",
+      "time_type": "published",
+      "url": "https://github.com/needlestack/lest-c64"
+    },
+    {
+      "id": "46089d677367d9b39e1f195da653390a7cbb164ae609ccc5fb32287be55a1586",
+      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个巨大难题",
+      "summary": "HN 故事，关于 OpenAI 解决计算机科学难题的报道。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-04T22:01:24Z",
+      "time_type": "published",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+    },
+    {
+      "id": "445447988611795612f5444265aeeaf10cc5ae31a6e13fcc06f3b5637951752f",
+      "title": "我的 OpenAI Dot 在我没有要求的情况下做出了发现",
+      "summary": "HN 故事，记录了一次意外的 AI 探索发现。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T00:32:42Z",
+      "time_type": "published",
+      "url": "https://echo.ls/dots-cwc/"
+    },
+    {
+      "id": "3b443485d171c2b9bdc30bd2a9e3b16ee17d69cba3a8195dc02c3a369c126489",
+      "title": "OpenAI：平滑的四维庞加莱猜想被推翻 [pdf]",
+      "summary": "HN 故事，附带 OpenAI 关于数学预印本的 GitHub 链接。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-05T01:56:13Z",
+      "time_type": "published",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    },
+    {
+      "id": "c3bb2641e9bf176c2dc5421ba2cab18e083db0e19227830e8c408cde4ab4869e",
+      "title": "Product Hunt: Propello — 将 Claude / Codex 订阅转化为类似 lovable 的应用构建工具",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ATJZYJDB7RKBK6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7068e7a5dba81c8ad9e1dae1adfd9e96ca53f78df90388d2207730437e74e8e6",
+      "title": "Product Hunt: AI Mobile Testing — 在每次发布前由 QA 智能体测试并验证您的应用",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/qa-tech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/WD5GPELTZ7WAZ6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "20794a28cca0ba764f088f99b8d0f74c9c1c1fab0dbe8a13e88ca1e8d09c0651",
+      "title": "Product Hunt: Glen — 为您所有公司智能体提供共享记忆",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/glen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%2...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/AM47DYWLXY6JLH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "be66088a007db51c7e942d3621aaeda8c9e3abba9eb69c7b2778e6d06a3ad075",
+      "title": "Product Hunt: Otari by Mozilla AI — 您的智能体所需的所有模型与工具",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/mozilla-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/SLPSJ2ER5R52BR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "e5d2c5c266b2d424298b244807d2ed8d663486ad2bd385a3c2c6f5708db0b1b5",
+      "title": "Product Hunt: Pictory — 在 Pictory、Claude 或 ChatGPT 中制作完整视频",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/pictory?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/C7UP7HI3LS5JWP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "8e306c23511ae0dd6eeee7b950351bd3d8fef58f3f27dc22dba607055af355f5",
+      "title": "Product Hunt: SoduWork — 适用于各个角色的 AI 工作助手",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-04T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ZY3GAZ4OGNA62R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "9e8011fe699f187bd4e9c0963fe408bb54aafa53bea5f0e2d9e0f886ee122018",
+      "title": "NeurIPS 2026 预览：alphaXiv 2026 年度百篇顶会论文",
+      "summary": "回顾并分享了过去一年中我们在递归智能体、自我蒸馏以及更快的推理速度等方面重点阅读的内容。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-06T05:37:01Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
+    },
+    {
+      "id": "3159b97282b2cc36732f66d8854bfe6356ac5f21a5d40885feb74ded5f52db60",
+      "title": "Datasette Apps - 在 Datasette 中针对数据构建自定义 HTML+JS 应用",
+      "summary": "Datasette Apps 是运行在 Datasette 内部的 HTML+JavaScript 应用程序。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-06T21:40:29Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    },
+    {
+      "id": "cde856e6851fd7abb7f79d80427803e2e40f1cc426a54147808f609f398524a1",
+      "title": "AI 系统工程的理由",
+      "summary": "一种针对 AI 工程的系统思维方法",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-06T21:52:58Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/aisys/"
+    },
+    {
+      "id": "16afb8cfe07ef24beb26fc9af90af21e054edeadcaea8f4b326a9fa79ce9434c",
+      "title": "RinDig / icm-architect - 智能体架构设计工具",
+      "summary": "Agent skill：将任何流程、想法或问题设计到 ICM 工作区中（作为智能体架构的文件夹结构），或将现有文件夹重构为一个 ICM 工作区。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-07T04:03:34Z",
+      "time_type": "fetched",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "id": "5611639b29cb7693827599f97cf5aa2df4bfd72b48401e49322d483ac600fc48",
+      "title": "ashishpatel26 / 500-AI-Agents-Projects：500-AI-Agents-Projects是一个精选的AI智能体用例集合，涵盖各个行业",
+      "summary": "500-AI-Agents-Projects是一个精选的AI智能体用例集合，涵盖各个行业。它展示了实际应用并提供了开源链接...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-07T04:03:34Z",
+      "time_type": "fetched",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects"
+    },
+    {
+      "id": "619778b05e1ce62fa7585a8cfbf90fa04810df83967d2aad010c8c47d9a7c807",
+      "title": "Local models are good enough now - 本地模型现在已经足够好用了",
+      "summary": "一则关于本地模型的讨论与博客文章，探讨了当前本地运行的模型在性能上已经达到足够好用的水平。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T12:32:50Z",
+      "time_type": "published",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    },
+    {
+      "id": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+      "title": "LLM UI 的设计缺陷及如何避免",
+      "summary": "讨论了大语言模型界面设计中常见的问题以及避免这些问题的方法。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T13:36:11Z",
+      "time_type": "published",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+      "title": "使开源模型成为数学家可靠的研究助手",
+      "summary": "讨论如何利用开源模型为数学研究人员提供可靠的助手支持。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T16:04:41Z",
+      "time_type": "published",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    {
+      "id": "75e5dd0c4a7c72c1196611c1423e9d242f41af87fd69d39ce0b36509d2ff9143",
+      "title": "Gemini API 支持对话中途的系统指令",
+      "summary": "Gemini API 现在支持在对话进行中更新系统指令。HN 讨论链接：https://news.ycombinator.com/item?id=50785466，原文链接：https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversat...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T17:08:35Z",
+      "time_type": "published",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "a589910bee441a57e4c70985dd08b0c9db6a726cdafbf48d127fb4a6ea4e4cdf",
+      "title": "Learnings from running an LLM honeypot network：原文摘要",
+      "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=50787125 Original URL: https://vectoral.com/blog/llm-honeypot-network Author: konnora Score: 84",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T20:02:17Z",
+      "time_type": "published",
+      "url": "https://vectoral.com/blog/llm-honeypot-network"
+    },
+    {
+      "id": "31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6",
+      "title": "NSA 正在权衡对 AI 驱动的密码学工作进行限制",
+      "summary": "相关 Hacker News 讨论及路透社报道：NSA 正在考虑对人工智能驱动的密码学相关研究和应用实施限制。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T20:29:13Z",
+      "time_type": "published",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+      "id": "53080591980250c10462e277c40c669ef371e8f98528f7b9836c5b697742645e",
+      "title": "Opus 5.5 静默修改了企业提示词中 42.8% 的业务指令",
+      "summary": "HN 讨论与原文链接显示，Opus 5.5 在 42.8% 的企业提示词中静默更改了业务指令。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T22:32:45Z",
+      "time_type": "published",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+    },
+    {
+      "id": "0bd986effd759336240e9fd27cabddd3ec658e1b716840b864a2ebcaee632c88",
+      "title": "Claude 现在会消耗用户自己的 token 来为 Anthropic 准备错误报告",
+      "summary": "HN 讨论帖，原帖链接指向 Twitter/X 上的相关内容。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-06T22:53:09Z",
+      "time_type": "published",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495"
+    },
+    {
+      "id": "d7c5ac1a72501c30dc6a8ca31339a4b541c0e9a12382ef985a7b2d14e8b083aa",
+      "title": "主权 Agent：通往不可逆失控的途径",
+      "summary": "HN 讨论帖及 CNAS 发布的关于 Sovereign Agents（主权 Agent）及失控风险的报告。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-07T03:10:45Z",
+      "time_type": "published",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+    },
+    {
+      "id": "f286df335f375067e28e67b8bf3ec9a29d520d73f0f6269408d5b81788ff0b63",
+      "title": "Product Hunt: PandaProbe — 帮助你的 Agent 减少错误",
+      "summary": "Product Hunt 页面链接，提供 PandaProbe 相关信息。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/CAWWOERL57BZO5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "c2ac5d5a199b6b62259b36b07ed0d949ffdb34f2c2dda9f6a2296952efbcf752",
+      "title": "Product Hunt: Human Required - 适用于 AI 编程的 Mac 专注应用",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/human-required?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/4N75NVQNNJJQJB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "1a0cc28e4e935fe7ed946747f766fbbdfc51e9f779857986b0126c0bf0c08e90",
+      "title": "Product Hunt: Mira — The agent workspace for builders who can't stop shipping：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/WXDVTHVEA6RQ4N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "3656f48f58fe75a529e6f4209128123a004df54722c46df41717ae484cc9a6b7",
+      "title": "Product Hunt: Qwen4-35B-A3B — 首款专为本地部署打造的开源权重 Qwen4 模型",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/UUE5BQBVQF6QCG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "25b97d5371563663e627aa008fd95ee8c727561e3721a355dca0590a9b71c3b7",
+      "title": "Product Hunt: SixWings — Turn GEO into a service your agency can sell and deliver：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/sixwings?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/5SZIIM5GD5KJXQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "a8b5e16f2b1675f0ddc6d264cacc28f46cc2de16a2dd94550919306f4516775e",
+      "title": "Product Hunt: TixSight — Know what your tickets are worth and when to sell：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/tixsight?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/OWB2EHSPS7BHAA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "44878e5a7015a2fee0dfaecdd0feec25d6a092691889fdff0b72bf1619341098",
+      "title": "Product Hunt: dl.new — A router with a flat bill for your coding agent：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/dl-new?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-06T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/LD4JODPPDPTXUL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}

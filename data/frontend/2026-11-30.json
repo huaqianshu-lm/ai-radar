@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "370d8453b070a7bffccc481b1ad8507eb64ebfc9e3d43f800d25d724a2c186ac",
+      "title": "Timestral：Mistral 的时间序列基础模型",
+      "summary": "Timestral 是 Mistral 的首个时间序列基础模型系列，只需少量参数即可提供最先进的概率多元预测。",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-11-30T03:59:02Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/timestral"
+    },
+    {
+      "id": "17b57b272351bf3be6c5b62e36bb28475c57758189efc125f5a9db0a417426e6",
+      "title": "sqlite-utils 4.2.2 发布",
+      "summary": "sqlite-utils 发布 4.2.2 版本，这是一个相当大的错误修复版本，包含了多位贡献者的代码贡献。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-11-29T22:28:22Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+    },
+    {
+      "id": "e7e8cb3d14ff0aaf1fc5ea387da241e3fd84463d498fd1bd4a3aef1465517874",
+      "title": "Lenny's Podcast: 编程已被解决——接下来我们该做什么？- Simon Willison",
+      "summary": "Simon Willison 第二次做客 Lenny Rachitsky 的播客节目，探讨了编程被 AI 改变后的下一步方向。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-11-29T23:58:09Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    },
+    {
+      "id": "f6c3adbf52c79b3178a8fe68d8bad68c272c64a5562b25346326a9a8e9cf0302",
+      "title": "elementalsouls / Claude-BugHunter：这是一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令以及跨 24 个核心漏洞整理的 681 个披露报告模式",
+      "summary": "这是一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令以及跨 24 个核心漏洞整理的 681 个披露报告模式。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-11-30T03:59:02Z",
+      "time_type": "fetched",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "id": "5e3b6c9f20fc1150cd860081a5ca11fd1f6fdfec502e80fdd20880a591670e13",
+      "title": "Google Antigravity ACP 使用 \"custom-agent\" 每 token 消耗 4 倍配额",
+      "summary": "来自 Hacker News 的讨论，指出 Google Antigravity ACP 在使用 custom-agent 时会产生每 token 4 倍的配额消耗问题。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-29T10:46:31Z",
+      "time_type": "published",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    },
+    {
+      "id": "717f0949bf8c7f9973e069d5d666db38f7b4b41c8c09b5c1e4aa6c61e271b0c5",
+      "title": "你尝试过使用你的 Agent 吗？",
+      "summary": "探讨如何更好地使用和体验 AI Agent 的相关文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-29T18:04:50Z",
+      "time_type": "published",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
+    },
+    {
+      "id": "090d8ba26feb9723a93200355401563f0c513cc5b4c286201b578a9d163d4ec2",
+      "title": "Anthropic 在理论密码分析领域取得重大突破",
+      "summary": "有消息称 Anthropic 在理论密码分析方面取得了重大突破。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-29T19:54:02Z",
+      "time_type": "published",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+    },
+    {
+      "id": "cc1729875938751b41a662f6f73a168222d3c2ab4cc10cddab2e906b165b8b92",
+      "title": "我和 Claude 发现了一颗矮行星候选天体",
+      "summary": "作者分享了自己与 Claude 合作发现一颗矮行星候选天体的经历。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-29T23:39:37Z",
+      "time_type": "published",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+      "id": "8c6183d434d2681d86261b20cab4a503ab2b1e219a145afd56cfaa8c40c1b9cb",
+      "title": "关于 AI 实验室破解 RSA-2048 的传闻",
+      "summary": "关于埃隆·马斯克提及的 AI 实验室破解 RSA-2048 的传闻，目前尚未得到证实。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-30T00:04:36Z",
+      "time_type": "published",
+      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/"
+    },
+    {
+      "id": "43effa78661cb37af7b0d6e7f811a31700ba49521ec9c8826df66c979425a5b3",
+      "title": "Tim Bray：AI 能做到符合道德吗？",
+      "summary": "Tim Bray 撰文探讨人工智能是否以及如何能够实现道德化。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-30T00:11:34Z",
+      "time_type": "published",
+      "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical"
+    },
+    {
+      "id": "736bcfb92a8cdfb02ddceb6cefb200d4d2cc7dc526e3381afd5e8cf0913ed41a",
+      "title": "研究人员在不改变输出的情况下将 AI 文本生成速度提升高达 7.5 倍",
+      "summary": "一项新研究表明，在保持输出结果不变的前提下，可以将 AI 文本生成速度提升最多 7.5 倍。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-11-30T01:08:47Z",
+      "time_type": "published",
+      "url": "https://arxiv.org/abs/2611.33896"
+    },
+    {
+      "id": "78bef9f49995e81c2c2a1e70e99eb898837c92a28a2a45c1ad9dae43fb9f2cab",
+      "title": "Product Hunt: Munito AI - 针对开源模型的欧盟推理 API，默认注重隐私",
+      "summary": "Munito AI 登陆 Product Hunt，这是一个面向开源模型的欧盟推理 API，主打默认隐私保护。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/4A5556UPWPRIDZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "75eb7605f0695567ada30c95fdc29212b1e4036940df8a60d975f5ffc16186f1",
+      "title": "Product Hunt: Scholar Search by Context.dev - 根据模糊记忆查找研究论文",
+      "summary": "Context.dev 推出的 Scholar Search 登陆 ProductHunt，可帮助用户通过模糊的记忆片段来查找学术研究论文。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/H7IPHGZKYANT2Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "c6b8683e97d2c608d4ddffd9cdd1c7d60d203bcabdcbfb4bb0b5d3dbf98d219a",
+      "title": "Product Hunt: Skillland - 安装前的 Agent 技能评分工具",
+      "summary": "Skillland 登陆 Product Hunt，提供在安装前对 Agent 技能进行评分的平台。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:00:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/CBEULBA4DV2IDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "4495bc3263412c457522841120abe9b36adcf8753275c245bd3915c92aee5fb2",
+      "title": "Product Hunt: AdsGroom - 使用 AI 投放 Meta 和谷歌搜索广告",
+      "summary": "AdsGroom 登陆 Product Hunt，旨在通过 AI 帮助用户轻松投放 Meta 和 Google 搜索广告。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/J7ARCVUNE4CYZM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "937620b351fe6a12d112d0b9a67382a382fb05ecd90bc1ed59ac599b99f89983",
+      "title": "Product Hunt: Bobble.do - 为每台 Mac 提供专属摇头娃娃",
+      "summary": "Bobble.do 登陆 Product Hunt，为 Mac 电脑带来趣味性的桌面摇头娃娃体验。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/JTPIKFV4U6T6XU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "655d389455ca11c340fdca4833d7fb39f15dce38f780f5d392bca1786af29735",
+      "title": "Product Hunt: ContentIn for Agents - 通过 Claude 或 ChatGPT 免费定时发布领英动态",
+      "summary": "ContentIn for Agents 登陆 Product Hunt，支持用户直接通过 Claude 或 ChatGPT 免费规划和安排领英（LinkedIn）帖子的发布。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/7SLFNIVUFD2BUR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "9a35e3ec2848400be7d9356b6cd905ea0db262cc6cc987db8995602ffdedf982",
+      "title": "Product Hunt: GLM-5.4 - Z.ai 的首个循环 Transformer 模型，专为编程构建",
+      "summary": "GLM-5.4 登陆 Product Hunt，这是 Z.ai 推出的首个循环 Transformer 架构模型，专为代码编写场景打造。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/SKQFIMSPT23AQN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "f10e192c9446b29c8bce8d4784e4f9e3a0e785cfb79f693ab9306c2eefe22a8b",
+      "title": "Product Hunt: Voice Cursor - 用语音操控电脑，其余交由它处理",
+      "summary": "Voice Cursor 登陆 Product Hunt，允许用户通过语音与计算机交互，由工具自动处理后续操作。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-11-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
