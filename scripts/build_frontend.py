@@ -51,8 +51,12 @@ def validate_frontend_data(path: Path) -> None:
             )
 
 
+STATIC_ASSETS = ("favicon.svg", "favicon.ico", "apple-touch-icon.png")
+
+
 def build(output: Path = DEFAULT_OUTPUT) -> tuple[Path, Path]:
-    html_source = PROJECT_ROOT / "web" / "index.html"
+    web_dir = PROJECT_ROOT / "web"
+    html_source = web_dir / "index.html"
     data_source = PROJECT_ROOT / "data" / "frontend" / "latest.json"
 
     if not html_source.is_file():
@@ -69,6 +73,11 @@ def build(output: Path = DEFAULT_OUTPUT) -> tuple[Path, Path]:
     latest_output = data_output / "latest.json"
     shutil.copy2(html_source, html_output)
     shutil.copy2(data_source, latest_output)
+
+    for asset_name in STATIC_ASSETS:
+        asset_source = web_dir / asset_name
+        if asset_source.is_file():
+            shutil.copy2(asset_source, output / asset_name)
 
     return html_output, latest_output
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131d31" />
+      <stop offset="100%" stop-color="#0b101b" />
+    </linearGradient>
+    <linearGradient id="pulse-grad" x1="5" y1="16" x2="27" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="65%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="radar-glow" cx="16" cy="16" r="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="url(#bg-grad)" />
+  <rect x="1" y="1" width="30" height="30" rx="8" stroke="#2dd4bf" stroke-opacity="0.36" stroke-width="1.2" />
+
+  <!-- Subtle radar glow and concentric rings -->
+  <circle cx="16" cy="16" r="12" fill="url(#radar-glow)" />
+  <circle cx="16" cy="16" r="10.5" stroke="#2dd4bf" stroke-opacity="0.18" stroke-width="1" />
+  <circle cx="16" cy="16" r="6" stroke="#2dd4bf" stroke-opacity="0.14" stroke-width="0.9" stroke-dasharray="2 2" />
+
+  <!-- Signal pulse waveform -->
+  <path
+    d="M5.5 19.5H9.5L13.2 8.5L18.3 23.5L21.8 16H26.5"
+    stroke="url(#pulse-grad)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Signal lock dot -->
+  <circle cx="26.5" cy="16" r="1.7" fill="#38bdf8" />
+</svg>
