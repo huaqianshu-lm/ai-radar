@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://weightspacelabs.ai/theta",
+  "content_hash": "42bd8c1d0e46e320c04043be1a5c61f7906f81159b77b5260c8cff340a2a0d06",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
+    "title": "Theta – 直接基于神经网络权重训练的基础模型",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50823377 原始内容网址：https://weightspacelabs.ai/theta/ 作者：goatley 得分：556"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/jamiepine/voicebox",
+  "content_hash": "1ff1121a767a1d8979acf2f15148c33aa0fada258bf2661508eb64e96b78860b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ca722902e449ecc12a84a971bf704ca64ef48e59a43ec11767f228faad5b7b19",
+    "title": "jamiepine / voicebox：开源 AI 语音工作室",
+    "summary": "开源的 AI 语音工作室，支持声音克隆、口述听写与内容创作。- 语言：Python - 今日获得 276 个星标"
+  }
+}

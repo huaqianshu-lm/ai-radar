@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/recall-eval",
+  "content_hash": "40176dc076326de8d701f3b2843fe83b4a70d36913c6f73aeff72d45efa1c7b4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "39b148bd8d8c41677030d35ee1f19239e2dd747b4f37d5a87b3181467bed1466",
+    "title": "你的智能体记忆能找到答案吗？介绍 recall-eval",
+    "summary": "编码智能体如同金鱼般记忆短暂，而记忆工具能让它们在不同会话间保持一致。为了改进这一点..."
+  }
+}

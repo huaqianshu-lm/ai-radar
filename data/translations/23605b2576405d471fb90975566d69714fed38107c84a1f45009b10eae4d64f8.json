@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "content_hash": "a4877e0030e3847af427e1e69d6d84f6aa3d354495a57c5aebd04d21d613a935",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "43db9794c5546acd7bc55447be942ee05c9590e4f9266293f1f1fca40eef13a9",
+    "title": "能够唤醒的智能体：CUGA 如何实现监听、行动与回报",
+    "summary": "启动一个 CUGA 智能体非常简单，现在你可以让它定期唤醒并协同工作..."
+  }
+}

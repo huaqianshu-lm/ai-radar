@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/forcedotcom/sf-skills",
+  "content_hash": "f6c4d9a1e49769fc123f93e6522e43a50e3ccc7e41c5db96e0ab267c20c4dcab",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8ca8ef399e3a6d5d942c97cf5bcda1da80a8c2f92962028779e7dffb490ee59e",
+    "title": "forcedotcom / sf-skills：Agent 技能集合",
+    "summary": "Salesforce 精选的用于构建应用程序的 Agent 技能集合。针对 Agentforce Vibes 进行了优化，并与所有 AI 工具兼容。使用 Python 开发。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+  "content_hash": "988dee8d7f2b5eb070dd320356c9e30a7d644698790eba1790cac164dccb5ba8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d2b19148ec7b39dd04ff3083d6b31bf0cadfce7f123f98e0908a39821ea9b1bf",
+    "title": "majidmanzarpour / threejs-game-skills：用于构建可玩且精美的 Three.js 浏览器游戏的 Agent 技能，包含游戏玩法、3A 级画风、UI、QA，以及可选的 AI 生成 3D、图像和音频等功能",
+    "summary": "用于构建可玩且精美的 Three.js 浏览器游戏的 Agent 技能，包含游戏玩法、3A 级画风、UI、QA，以及可选的 AI 生成 3D、图像和音频等功能。"
+  }
+}

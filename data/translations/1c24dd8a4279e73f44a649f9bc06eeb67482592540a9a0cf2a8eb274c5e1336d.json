@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "content_hash": "402188106b41d2dc65a5df1375a4da2abe2ab70c28d5a8f2145ee4df89a09dd7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "28093f77227eb7cb76965558baee4e02d5d7ea6da693f7c451a11c054f1ef74f",
+    "title": "使用小型语言模型在 Lenovo ThinkStation PGX (NVIDIA GB10) 上24小时内能构建什么",
+    "summary": "Dharma-AI 是联想和 NVIDIA 选中的初创公司之一，探讨了在特定硬件平台上使用小型语言模型在24小时内可以开发出的应用成果。"
+  }
+}

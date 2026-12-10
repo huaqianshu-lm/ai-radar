@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+  "content_hash": "25b5fbd13ca2c8336fcc37387333f084b5bc72246459d9ab885a6e96ce696983",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1bbd1bbba6b6a80ed1a4234ac9778d42f188dd2b13640688537438fc435543c9",
+    "title": "datasette-llama-server-mac 1.1.1a0 发布",
+    "summary": "datasette-llama-server-mac 1.1.1a0 版本发布，这是一个轻量级插件，打包了来自 llama.cpp 的最新编译版 macOS 的 llama-server 二进制文件。"
+  }
+}

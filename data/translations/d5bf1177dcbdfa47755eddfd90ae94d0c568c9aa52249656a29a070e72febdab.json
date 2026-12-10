@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/new-security-audit-skill",
+  "content_hash": "d516756c275aa745fa99b383b4e524d13d05cf256aa4691d8381b4be541c8649",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a09bb12f9ff0c34f3001821bad791e07de63f143cd4b7f46adb0be4cbe98a13a",
+    "title": "开源全新的 security-audit 技能：基于我们发现的漏洞以及遗漏的漏洞构建",
+    "summary": "我们的开源 security-audit 技能推出了新版本。它能发现其他开源工具遗漏的漏洞，可在任何现代前沿模型上运行..."
+  }
+}

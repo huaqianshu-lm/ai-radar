@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+  "content_hash": "eea7e8e731e34c6bd1b6f7d5cec2630f2dbea6766a9a88e187e466b84815f3d8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8e1f3261dca77971c98b7c0ac7c05b491140e83a58132403317a728cccd96ac5",
+    "title": "datasette-llama-server 0.1a0 发布",
+    "summary": "发布 datasette-llama-server 0.1a0。llama.cpp 项目中的 llama-server 二进制文件非常出色，它可以使用 OpenAI 兼容的接口托管来自 Hugging Face 的任何 GGUF 模型。"
+  }
+}

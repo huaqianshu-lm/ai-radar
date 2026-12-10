@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/facebookresearch/universal-brain",
+  "content_hash": "0af4ea93b1f257f392cecde241ebf9fc97f48e7aa0ef8350786be0a05855769c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934",
+    "title": "Meta 的通用大脑模型：一个编码器支持五个脑机设备，训练时长 11.3 万小时",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50832741 原始内容网址：https://github.com/facebookresearch/universal-brain 作者：wondersky 得分：240"
+  }
+}

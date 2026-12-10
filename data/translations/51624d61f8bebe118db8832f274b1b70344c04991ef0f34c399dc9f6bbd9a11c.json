@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "content_hash": "de763fe05eb8d096a492892dbe47d4d7c0024e282fe82ac50cfc9785c91b2fab",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU：原文摘要",
+    "summary": "原文摘要：# QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU Today, Tether AI Research is releasing TranscribePsy2, the second genera..."
+  }
+}
