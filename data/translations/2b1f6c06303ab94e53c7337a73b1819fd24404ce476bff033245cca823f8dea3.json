@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "content_hash": "bfd454097d659bc14f95fbc69d5d9b287043501262693515c2bd897caa4c1786",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1",
+    "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+    "summary": "2026 年 12 月 9 日，欧盟委员会发布了《评估 AI 操纵》……"
+  }
+}

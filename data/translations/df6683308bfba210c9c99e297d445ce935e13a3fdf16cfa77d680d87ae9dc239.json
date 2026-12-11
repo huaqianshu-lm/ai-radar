@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+  "content_hash": "48e745cdfee8bd788953e38f8906ff7ce45f7baa0ceef4cd5595e9f00cad3d44",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cb97825bf01ead3857b74187d5bb453b1adf977e821556b7f467cfbc934a732d",
+    "title": "Gemini Transcribe 1：相关 Hacker News 讨论及 Google 官方博客关于 Gemini 模型的转录功能介绍",
+    "summary": "相关 Hacker News 讨论及 Google 官方博客关于 Gemini 模型的转录功能介绍。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-10",
+  "content_hash": "265300871e427efc4cc1bd9c7ea08a34e59e09318624f55fa2cdf40aee952cd2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2cfba683841f586d6f87f30a5c9062584d787984bf23122fa0de446545e804fd",
+    "title": "Claude Explore 🤖、Midjourney v9 🖼️、Gemini agents 🌐：Canto-2 是 Wispr Flow 内部的新语音转文本模型",
+    "summary": "Canto-2 是 Wispr Flow 内部的新语音转文本模型。在真实世界的英语听写测试中，它的错误率比包括 Google 在内的所有其他测试模型都要低。"
+  }
+}

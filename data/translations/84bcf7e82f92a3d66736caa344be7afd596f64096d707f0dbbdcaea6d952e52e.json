@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/decision-models-security",
+  "content_hash": "4856767bf1b11008f775a3e15aaef5cd81f133fce20d84ce3f137a266cb11b18",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f6d96338191ee885dc3ce0d6e0ac513ce6585fb3896c918f9ad782da58cef3af",
+    "title": "安全决策模型：Gemini 领先，Jev 存在泄漏，Clef 成本加倍",
+    "summary": "我们对 Gemini、Jev 和 Clef 进行了测试，以查看哪个决策模型在不干扰合法工具调用的情况下，能最好地阻止被劫持的工具调用。"
+  }
+}

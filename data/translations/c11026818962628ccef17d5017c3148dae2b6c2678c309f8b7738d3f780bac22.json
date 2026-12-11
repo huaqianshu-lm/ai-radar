@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/ZOFEKYU3EQWEE5",
+  "content_hash": "8a5c03092e4b28c3191227e83ef294a2ce10bc997dc2ecfb5d6fd73045ee1498",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4c15ddc895110de04ed7df4779b2ed3e91068c87ab9df68ce28c7b9891360cfa",
+    "title": "Product Hunt: Koyal TTS by Plivo — 原生支持 14 种以上语言且延迟小于 200ms 的语音智能体 TTS 引擎",
+    "summary": "Plivo 推出的 Koyal TTS 专为语音智能体设计，支持 14 种以上语言且响应延迟低于 200 毫秒。"
+  }
+}

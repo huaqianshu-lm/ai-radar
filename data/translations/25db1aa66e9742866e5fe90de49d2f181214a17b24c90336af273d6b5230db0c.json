@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/ISDS3MRC3AZVK5",
+  "content_hash": "a66ca5f253b42fdc4a8498333adf24968725a46faa9c48d7a06ecf0fc9a0dffa",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "63481c8f4d6997a1a0dd5dd38abe66ba2a6ccb1dcc35b574cc32976e1b2e3ebb",
+    "title": "Product Hunt: Behavly — 面向 SaaS 的智能分析与生命周期邮件工具",
+    "summary": "Behavly 是一款面向 SaaS 企业的 Agent 智能分析和生命周期邮件营销工具。"
+  }
+}

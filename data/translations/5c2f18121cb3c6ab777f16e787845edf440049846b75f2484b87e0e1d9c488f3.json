@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/risk-report-updates",
+  "content_hash": "0ea0951aaa960f15f5f2f887b830b9e122d7fe8c6e53ee0dc4f30b1cfe11bbcc",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "88ab0d834e140996004aa71005ddaa60d767962807d7db211f9ef937edffc6c2",
+    "title": "更新 8 月份风险报告中的对齐与 AI 研发风险评估 — Anthropic",
+    "summary": "2026 年 8 月，我们发布了最新的风险报告，这是对我们的 AI 系统构成的灾难性风险水平以及我们为减少风险所做工作的定期评估……"
+  }
+}

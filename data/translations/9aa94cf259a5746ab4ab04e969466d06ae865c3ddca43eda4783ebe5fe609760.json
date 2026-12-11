@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+  "content_hash": "a78d3d6273165695b9d27be95d7a5797bf720b82ab07dcab5bb62d45f4e20f2d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b63372badf6926ecfa93044c1325684ee389a89ef768ad379230b00c03b5aa39",
+    "title": "预训练数据在模型不对齐问题中扮演重要角色",
+    "summary": "Anthropic 的研究指出，模型预训练数据可能会对AI模型的目标不对齐产生重大影响。"
+  }
+}

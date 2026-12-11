@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/BaaRai/ARTEX",
+  "content_hash": "86e127258f75918e13799eb0c2a7e639016dc1d0497eaa6fd7440a64aecf27e3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d613713582a82efc6b15e938b7ec3e57c878bd6a79c2b07fc6876371d88cc3c7",
+    "title": "Artex：AI 自主渗透测试系统",
+    "summary": "一个基于人工智能的自主渗透测试系统项目。"
+  }
+}

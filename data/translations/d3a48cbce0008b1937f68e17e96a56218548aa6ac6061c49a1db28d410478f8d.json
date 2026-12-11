@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/phonon-15-languages",
+  "content_hash": "725d9bef18ae44fc319b08dac952696ca62fc3248c80ea813251291914be4421",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad",
+    "title": "Phonon TTS 现在支持 15 种语言",
+    "summary": "今年 10 月，我们发布了 Phonon，这是一个可在您自己的设备上运行的小型文本转语音 (TTS) 模型。从那时起……"
+  }
+}

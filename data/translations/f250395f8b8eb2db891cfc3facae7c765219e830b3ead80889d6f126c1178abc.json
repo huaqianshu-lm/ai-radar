@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+  "content_hash": "2a91f88560ca60098f2d6e699b46df0f0f5ba9a9f2cf7227e679cfee62891535",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "97b2f7d623d70c5d4d828656c6c5571b7a9a619db99b9e68769174eacf197d63",
+    "title": "sqlite-utils 迁移：用于在 SQLite 数据库中重复应用架构变更（降临日第 10 天）",
+    "summary": "sqlite-utils 迁移，用于在 SQLite 数据库中重复应用架构变更（降临日第 10 天）。我在第 4 版中向 sqlite-utils 添加了数据库迁移……"
+  }
+}

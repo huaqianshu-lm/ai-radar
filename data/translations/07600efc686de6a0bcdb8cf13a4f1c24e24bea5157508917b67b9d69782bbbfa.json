@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/hf-s3ream",
+  "content_hash": "5a31c7720f4d43ee405e6f65b1f2d4075b11554e3f56ee754efe38abd5bfcbbe",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
+    "title": "从 Amazon S3 到 Hugging Face 存储桶的 PB 级流式复制",
+    "summary": "今天我们引入 hf-s3ream，这是一个将数据从 AWS S3 存储桶复制到 Hugging Face 的工具……"
+  }
+}

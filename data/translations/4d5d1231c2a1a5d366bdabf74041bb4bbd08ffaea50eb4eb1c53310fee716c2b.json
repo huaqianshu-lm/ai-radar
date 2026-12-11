@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/MervinPraison/PraisonAI",
+  "content_hash": "cf2fca93714b1b198778946c016aa88adfab821ce7d1dacd60d2fb067138987c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7af51f043b61b8b57b127ce6ab7c21c0a52af23246b2d397cf93bc839aeaec5b",
+    "title": "MervinPraison / PraisonAI：面向高度监管团队以及任何希望在自己的计算机上使用 AI 的人的私有 AI 智能体",
+    "summary": "面向高度监管团队以及任何希望在自己的计算机上使用 AI 的人的私有 AI 智能体。完全离线运行的开源 Python 智能体框架。- 语言：Python"
+  }
+}

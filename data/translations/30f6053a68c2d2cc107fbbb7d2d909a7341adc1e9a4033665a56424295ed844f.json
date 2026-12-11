@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
+  "content_hash": "7805a05490dbb5eefb1dff85bdea36ff1179986447b3f30ff95191d22584fc7e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3026c97b0e6ba32bd654aaa56946a203076919f0f613b8b30fe854200018284b",
+    "title": "Grafana 推出用于可观测性的开源权重模型",
+    "summary": "Grafana 实验室宣布推出专门的开源权重模型，以支持可观测性相关应用。"
+  }
+}

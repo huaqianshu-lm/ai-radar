@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "content_hash": "47aee0cd5f8d1208e5080e68419c7ca8ec23f7fd90efd02cbd553b5613d84ca9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "33270ab39ee3c0db26b8950466cbdcf1872ac2540418f36befb5a22286e005dd",
+    "title": "使用 Google Cloud TPU 训练下一个 Olmo",
+    "summary": "通过与 Google Cloud 合作，我们正在探讨模型架构、训练方法等方面的进展……"
+  }
+}

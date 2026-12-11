@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "content_hash": "13e05f81003cc4ebbcab88c21722d1bf0af183cd2e25af3f4299a481be1da080",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990",
+    "title": "Nemotron 模型背后的开放数据",
+    "summary": "探索 Nemotron 3 和 3.5 模型背后发布的训练数据、其构建方式以及在 Hugging Face 上的查找位置。"
+  }
+}

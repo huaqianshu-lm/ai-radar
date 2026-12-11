@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/R54MEV47CTM7DC",
+  "content_hash": "735d7014ea46b489b63eace95f29dfadb23dc0567bfe16b4dbfb92d66941b9ab",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "311d5571ff2f053a61eb9f8b995c33e1e9b11ddc549782c0591e0c57499e368c",
+    "title": "Product Hunt: Tacit Headphones — 将无声唇语转化为 AI 提示词的耳机",
+    "summary": "Tacit Headphones 能够捕捉用户无声动嘴说出的词语，并将其转化为 AI 提示词。"
+  }
+}

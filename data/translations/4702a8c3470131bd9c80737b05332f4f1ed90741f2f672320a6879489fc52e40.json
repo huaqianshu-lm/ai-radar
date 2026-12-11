@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/color-speech",
+  "content_hash": "392637fc6db3c40c58d951df2b42fb7c39465b8aeb08ecfcf7c51a1d8e8122a1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e139230d88f71be26c8c3aa1274fd5d13a42ac4739073f7c48b6ca0a2e7e876d",
+    "title": "使用开源模型加速 Color 的内测开发",
+    "summary": "今天是星期三，你妈妈的生日快到了。想象一下，你身边的人带来了……"
+  }
+}

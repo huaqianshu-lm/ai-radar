@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+  "content_hash": "60772967ddcbd42ee2e7b88051949577be2b08521d8c8a86e2f7007db75ab035",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4aec34f217c070879c31004a4de5829a28bf2ceb2dc156f5bfc7a0e54a9cc13c",
+    "title": "sqlite-utils 4.3：版本发布：sqlite-utils 4.3",
+    "summary": "版本发布：sqlite-utils 4.3。正如这个月越来越常见的那样，录制关于 sqlite-utils 中迁移的降临日历视频激发了我添加新功能的灵感……"
+  }
+}

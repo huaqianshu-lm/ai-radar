@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/5GNQOTSUDL3C7B",
+  "content_hash": "7e5bf382f4415aac2c9e64289d9bfa8b13dcd672b0b143858bfdf4d3ccec7f6a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "64e0dbc7724b670e8bcf90d841d6f2e4fa2a450a2589e53a64c1958d7606bdc6",
+    "title": "Product Hunt: frugl — 在本地机器微调 1B 大模型，无需云端 GPU",
+    "summary": "frugl 允许用户直接在本地电脑上对 1B 参数规模的大语言模型进行微调，无需依赖云端 GPU。"
+  }
+}

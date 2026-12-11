@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+  "content_hash": "298b4a647e135bb9ad8f2fbe0fdaf96f1713ce2ba57f01b5fa1e4b2795abde79",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "fb3cbca66bd377f51626744aa77759b67175b5b16c6dfbe25c351700033bc6c5",
+    "title": "orjson 中未修补的关键漏洞",
+    "summary": "orjson 中未修补的关键漏洞。Trail of Bits 在 orjson Python/C JSON 解析库中发现了关键漏洞，并且无法获得……"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "content_hash": "9ce57978ed8dd425a567a70a12ef110c6c80aceb2fec3cef1561ad2bd959679e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
+    "title": "使用 AI 重建分子结构",
+    "summary": "OpenAI 与 Ligo Biosciences 构建了 CryoAnalysisBench，用于在 100 个冷冻电镜任务上测试 AI。GPT-6.2 Astra 在一些较简单的分子结构上达到了专家的结果。"
+  }
+}

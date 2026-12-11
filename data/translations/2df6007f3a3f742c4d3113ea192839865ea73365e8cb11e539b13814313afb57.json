@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/UQGO47CXFELPZM",
+  "content_hash": "8c8947465483277d5445fa4a249b244133af0ab1f9506346ff88d2234176c6a3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b2ebebe9c1e319c4d481f344d5f8f31038129c0288f595844314db98e544c792",
+    "title": "Product Hunt: Lumo Code — 专为终端打造的私密 AI 编程助手",
+    "summary": "Lumo Code 是一款集成在命令行终端中、注重隐私保护的 AI 编程工具。"
+  }
+}

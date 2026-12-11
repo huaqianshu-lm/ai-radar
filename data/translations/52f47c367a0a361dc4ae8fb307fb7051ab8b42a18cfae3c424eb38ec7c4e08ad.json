@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/freqtrade/freqtrade",
+  "content_hash": "f48e170904eb535a936bd05f677d408af80016685b87641e6e32f413ad0c7ad1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "538bbf2ca517deb942ba82fa79748a6ee7eb1ad69561c64802407132722dc602",
+    "title": "freqtrade / freqtrade：自由且开源的加密货币交易机器人，基于 Python 开发",
+    "summary": "自由且开源的加密货币交易机器人，基于 Python 开发。"
+  }
+}

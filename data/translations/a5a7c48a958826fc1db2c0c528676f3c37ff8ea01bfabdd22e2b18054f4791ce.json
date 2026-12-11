@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+  "content_hash": "125d2bda92788cce7c15d8b4ed29075f6a240a24b548a93d718fab6468644757",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f3b98ebd5cc3efb04e7a2538e5843efe08994cbaba4b80a4d1aacd590ec0aad6",
+    "title": "AlphaFold Kinome：绘制细胞内部连线 — Google DeepMind",
+    "summary": "我们的新模型可预测激酶如何开启和关闭蛋白质以协调细胞决策，从而提供帮助……"
+  }
+}

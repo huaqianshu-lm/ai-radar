@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+  "content_hash": "0be1d47a32ce104638ed380400ef553304762a0aecab413f177083f1fa502985",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "610a1ab6131342ac85d2a320b443aabd91b20cf709e8d34cc27f04c71face35f",
+    "title": "如何使用 AI 制作真正的像素艺术游戏",
+    "summary": "介绍如何利用人工智能技术来开发和制作真实的像素艺术风格游戏。"
+  }
+}

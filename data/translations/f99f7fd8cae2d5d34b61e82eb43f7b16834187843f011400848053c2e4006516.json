@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/OO6SC4OCPXN3F6",
+  "content_hash": "5a518515a5b3393c779b31cc81e3aa9a7149fe91451de5ba786398c761f00fc0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e29a7011236bf2ce7657077564d013a417f3395293ced0674228021e502be522",
+    "title": "Product Hunt: Brandfetch for ChatGPT — 在 ChatGPT 中直接使用 5000 万+ 品牌的真实标志、颜色和字体",
+    "summary": "将超过 5000 万个品牌的官方 Logo、配色和字体数据引入到 ChatGPT 中使用。"
+  }
+}

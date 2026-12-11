@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/PQ45YCZZK4BK3E",
+  "content_hash": "985f7088bc5eae4cf8bc9f9d2c0110341ba247377db6e8a0e373d23ec6a4815e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f2cbebce8f027e9f6c13c075be3e8bafe98ce834fb94d6e13740b3bc68d835cf",
+    "title": "Product Hunt: Claude Explore — 寻找、重混并分享人们用 Claude 创作的内容",
+    "summary": "Claude Explore 是一个发现、二次创作和分享 Claude 相关生成内容的平台。"
+  }
+}
