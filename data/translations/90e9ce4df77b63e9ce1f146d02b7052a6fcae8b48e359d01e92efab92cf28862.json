@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/datahub-project/datahub",
+  "content_hash": "f66e591e3c9deccdb477e59cfd2e9e014514a73485a17455dd7e286ae9a4f1eb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5f44af132b759edd7fb0c1d8e5b2d2f85444d3374f1482ff69a17855b54f5ad5",
+    "title": "datahub-project / datahub：用于数据和 AI 技术栈的上下文平台，使用 Python 编写",
+    "summary": "用于数据和 AI 技术栈的上下文平台，使用 Python 编写。"
+  }
+}

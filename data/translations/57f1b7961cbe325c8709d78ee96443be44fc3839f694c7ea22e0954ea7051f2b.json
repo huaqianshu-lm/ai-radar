@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+  "content_hash": "ef17cd80e2c78082699e907aec98a35dc06586fc88a2cc14eab382a0e924b459",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8472a1b2c22e2aaeba373e7f3e82a6311f800954410ebebc1d38c9a5fe594f8e",
+    "title": "[AINews] TRACE Act 追踪开源权重下载",
+    "summary": "2026年12月10日消息，TRACE Act 对上传权重的人和下载权重的人规定了不同的规则。"
+  }
+}

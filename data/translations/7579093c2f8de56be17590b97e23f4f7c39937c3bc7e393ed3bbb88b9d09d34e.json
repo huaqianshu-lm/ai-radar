@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://cryptography-letter.ai/",
+  "content_hash": "39968ea6c3e0457558b8b9cf6b6123b0cb2d600d45d83add82165b732a31a008",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c81598cfb837194af4f40326ae1e850de5937b3d85ec4dded21def23b3512523",
+    "title": "密码学研究人员的声明",
+    "summary": "Hacker News 讨论帖，链接指向 cryptography-letter.ai。"
+  }
+}

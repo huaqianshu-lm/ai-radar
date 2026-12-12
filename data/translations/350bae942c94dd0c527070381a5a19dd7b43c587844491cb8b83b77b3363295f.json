@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/open-sourcing-infire",
+  "content_hash": "76a6a60656c661a8ae3f5132a778582ed2ee899dfb989f94c3bb2ca20fb9ba2f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2facd0b0efac07860a7c22737aaa0403e8266303b6c6bd3174a0b1972cad9834",
+    "title": "开源 Infire：使用 Rust 构建推理引擎的经验教训",
+    "summary": "使用 Rust 和基于 RDMA 的分离式 prefill 构建了 Infire 以提升 GPU 效率，在 Kimi K2.7 Code 上实现了比 SGLang 快高达 44% 的 prefill 性能，现已开源。"
+  }
+}

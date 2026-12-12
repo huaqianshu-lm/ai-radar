@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+  "content_hash": "c69ac5a305d442bd28c69c173f6130fefdccf929151e36293e5c3841c6fc5b02",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ceabf40805ab1a5b5cc102f3000ada16055b0234df17a6cc4f7081e2b8f48c71",
+    "title": "datasette-graphql 3.2a0：发布 datasette-graphql 3.2a0，支持与 Datasette Agent 的可选集成，安装后可为 Agent 赋予相关工具",
+    "summary": "发布 datasette-graphql 3.2a0，支持与 Datasette Agent 的可选集成，安装后可为 Agent 赋予相关工具。"
+  }
+}

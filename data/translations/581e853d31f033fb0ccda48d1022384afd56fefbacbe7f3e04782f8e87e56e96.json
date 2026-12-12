@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "content_hash": "7d3f3ca93d25a209a473a38d46cabde757c76282f1dce7d71af5dc23687c8186",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
+    "title": "Mozilla 如何使用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+    "summary": "Mozilla 报告称，通过使用 GPT-6 Cyber 进行大约三周的测试，发现了 146 个 Firefox 漏洞。其浏览器工程师在修复前会对发现的问题进行评估和审查。"
+  }
+}

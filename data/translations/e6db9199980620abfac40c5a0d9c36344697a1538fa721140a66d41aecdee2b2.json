@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/NVIDIA/Megatron-LM",
+  "content_hash": "ef20290c57063a19b069a981ef2998061499faf052872645b91e88b068bf5feb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "97b126ef802080f2ae679446cbd960ae3ec0d10914eace09bdbe669b0d395c35",
+    "title": "NVIDIA / Megatron-LM：用于生成式 AI 模型分布式预训练和后训练的框架，使用 Python 编写",
+    "summary": "用于生成式 AI 模型分布式预训练和后训练的框架，使用 Python 编写。"
+  }
+}

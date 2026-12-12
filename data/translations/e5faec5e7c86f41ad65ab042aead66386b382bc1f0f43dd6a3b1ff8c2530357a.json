@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+  "content_hash": "615086495f99a1773021a8e4eed7e67c2549b082fec10d44f5c260e41ed7d3f4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d",
+    "title": "使用 CANOS-PST 和 CANOS-Switch 缓解电网拥堵 —— Google DeepMind",
+    "summary": "介绍了两种可在几毫秒内帮助缓解电网拥堵的新机器学习方法。"
+  }
+}

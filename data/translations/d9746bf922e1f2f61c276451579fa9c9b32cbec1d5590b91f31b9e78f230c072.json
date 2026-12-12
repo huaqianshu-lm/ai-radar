@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/anthropics/claude-quickstarts",
+  "content_hash": "0d89616ebf4f95144a18dc3b9f89ae4546533c61f95b1904e0bef195413c9b29",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b3731f96b1a0159dac974dc62180413e90ef957522a7f8ed1c8fa6a31e18d18c",
+    "title": "anthropics / claude-quickstarts：一个项目集合，旨在帮助开发者使用 Claude API 快速开始构建可部署的应用程序，使用 Python 编写",
+    "summary": "一个项目集合，旨在帮助开发者使用 Claude API 快速开始构建可部署的应用程序，使用 Python 编写。"
+  }
+}

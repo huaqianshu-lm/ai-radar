@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/WTD2G7EET6UUHM",
+  "content_hash": "7308c0d7a2aa6430fe2901536e095d1356df164899099ce8e8c7a64e4aa6640a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7cd2e6d3fa2660ada563898ae6635999eb97433ae0d2e31dfb7399b0a4fdf20b",
+    "title": "Amazon Trainium3SR: AWS 用于实现更快速 Token 输出的双芯片推理系统",
+    "summary": "Amazon Trainium3SR 的 Product Hunt 页面，介绍了该 AWS 双芯片推理系统以实现更快 Token 输出的相关信息。"
+  }
+}

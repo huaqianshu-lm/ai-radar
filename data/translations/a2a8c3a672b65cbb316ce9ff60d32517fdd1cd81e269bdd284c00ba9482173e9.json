@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://rdui.app/",
+  "content_hash": "7d1729ae222732bf9347da176503c5c018b576e20b2766cd5f9d162f87698bae",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0dd19edf19e53e29b022d8019ba74b56671bab95c01fa9f0544ee9e7706670b9",
+    "title": "Show HN：RDUI – 反应扩散沙盒（WebGPU）",
+    "summary": "Hacker News 展示帖，链接指向 rdui.app，作者制作该 UI 工具包源于一个有趣的构想。"
+  }
+}

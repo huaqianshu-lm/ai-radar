@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "content_hash": "bd5f7ef2813f6665cce3abe53c64d6037affc58cf9119a450f17c19080d3a436",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0",
+    "title": "群组、单体、消息板与工件库：何时让智能体群组对话才有用？",
+    "summary": "关于如何从头构建 Agent Swarms 的博客系列的第二部分。"
+  }
+}

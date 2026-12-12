@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+  "content_hash": "ce00e62b8022d1b9977574233e14fcffacf7c6b7085ab7b73b8f78a0df1fd0b8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "921bd3f501f17f11b29fbf1bcbb34aa9e264c800b117c895a63a79b67b468083",
+    "title": "为 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询",
+    "summary": "datasette-graphql 插件为 Datasette 添加了一个 GraphQL 端点。"
+  }
+}

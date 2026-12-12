@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://arxiv.org/abs/2509.24372",
+  "content_hash": "35533705a89b0bf97dd1fd268153c167bdf0d4d9149f0d8978be8957af254d5b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1dff474bfb30f17016713ee9fc638d6ccd2979e04fc078fddb4e4338b2055528",
+    "title": "大规模演化策略：超越强化学习的大语言模型微调",
+    "summary": "Hacker News 讨论帖，链接指向关于大语言模型微调的 arXiv 论文。"
+  }
+}
