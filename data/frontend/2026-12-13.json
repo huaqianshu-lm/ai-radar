@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "e63c44ee253751eb72aef3f2b8bd6200913735fee19428e07e0f2cafc0129b53",
+      "title": "AI for Science 扩展至更多基金会与机构 —— Anthropic",
+      "summary": "我们正重点介绍来自全球的 20 家科学基金会、机构和研究小组，我们已与他们达成合作，以推进 AI for Science 的发展...",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-13T09:54:57Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+    },
+    {
+      "id": "4c67cf659ca71700c4f20f4b46e2925f078b7544bf256f732bdfc2dc2be80873",
+      "title": "datasette-auth-atproto 0.1：原文摘要",
+      "summary": "原文摘要：Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette in...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-12T23:35:39Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+    },
+    {
+      "id": "809d5ea15c65ed5e7d259cb584eeb844aaa9491d5bb3d959f194ce86b722d1df",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)：原文摘要",
+      "summary": "原文摘要：Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plu...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-12T23:54:53Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+    },
+    {
+      "id": "886299adc4b73fafc5432e02cbef0cab8422af6fac97877980d768b73aca21a6",
+      "title": "microsoft / TokenEconomizer：代码智能体的经验驱动黑盒成本控制",
+      "summary": "面向代码智能体的经验驱动黑盒成本控制工具，使用 Python 语言开发，今日获得 109 个 Star。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-13T09:54:57Z",
+      "time_type": "fetched",
+      "url": "https://github.com/microsoft/TokenEconomizer"
+    },
+    {
+      "id": "50222d37d081c85f3bf8e6d4515ec9b99c9e6b2ae957be91732d5274133815ee",
+      "title": "No Slop UI - 一个拒绝粗制滥造界面的项目",
+      "summary": "作者 LeoStehlik 分享了他对那些粗制滥造的 UI 界面的不满，并发布了相关项目。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-12T12:34:40Z",
+      "time_type": "published",
+      "url": "https://no-slop-ui.dev/"
+    },
+    {
+      "id": "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
+      "title": "The abc conjecture [pdf] (ABC猜想)",
+      "summary": "关于ABC猜想的预印本论文PDF文件，发布在openai的math代码库中。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-12T18:11:14Z",
+      "time_type": "published",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "id": "322c88cd3cd7b2815348415cbc1d08c3eaad565bbb0c5f36463a8c983241ebad",
+      "title": "在499美元的笔记本电脑上离线运行1.1T参数的前沿模型",
+      "summary": "HN 讨论链接：https://news.ycombinator.com/item?id=50868221 原始链接：https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/ 作者：ruckfool 得分：51",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-12T18:44:52Z",
+      "time_type": "published",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/"
+    },
+    {
+      "id": "9ea7545e862ff47e29fade6c4c079ef9234e3528a3024367143f50e5813b14e8",
+      "title": "Algebraic Independence of Odd Zeta Values [pdf] (奇 Zeta 值的代数独立性)",
+      "summary": "HN 讨论帖链接及 OpenAI math 仓库中的相关预印本原文链接。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-12T22:26:36Z",
+      "time_type": "published",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+    },
+    {
+      "id": "b6fd21b072f490e6b7e1365115789365524c4473155cca10e0f2c77f93563fb5",
+      "title": "Opus 和 Sonnet 在技能中不断打破书面规则",
+      "summary": "讨论了关于 Opus 和 Sonnet 模型在执行技能时违反既定书面规则的现象。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-13T03:53:26Z",
+      "time_type": "published",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+    },
+    {
+      "id": "18b0c7b14e6e51ba375c71bedb68f6c17998d91f6d80c0377daa0cfd7a30781a",
+      "title": "Agent+ by Tarrasmart：聚合所有未读聊天并提供销售工具的收件箱",
+      "summary": "Product Hunt 页面信息：https://www.producthunt.com/products/agent-by-tarrasmart?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%2...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/MM7Y2RTAVSADKO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "90341bd20d7eb5053673acf3c532cd2ecc3293f616309f11ce400ae099c290f7",
+      "title": "Product Hunt: ArtifactKit — One home for the artifacts you make with any AI agent：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/artifactkit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RWGX6C3DPKUH3E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7ebf371f83cc9ece4daf135448b24df17705a315f2bf5f2f94cc63e0b5d4e892",
+      "title": "Product Hunt: Aucert — 用于在每个构建版本上测试移动应用的 AI 专家",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/aucert?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/57O3JECUVGDADH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "dd922e43fb4587d3f3f79a6b0f8dd9b5b0a7ce893680bdc775ae0f113b90eb62",
+      "title": "Product Hunt: BrewPing — Control coding agents from your phone over your LAN：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/brewping?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QXWWP5BUMNFITV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "9b3ff092f02e7dc67ec1c109ca642ca74c01d8f55dd38de0932890a75f898713",
+      "title": "Product Hunt: DocsAlot Support Widget — AI support answers from your docs, right on your website：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/docsalot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/DB7WANSPRP4Q7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "a83629d533b78470909c3f46ba21e5272c1b81f42a549a1e72eee09460c13708",
+      "title": "Product Hunt: Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/HFTZAVXGKR7LXT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "96723eca47d1246dd562a80ae04689735dd0880e99b27b8d80c4916f83ea0cf6",
+      "title": "LocalBrief: 适用于 iPhone 和 Mac 的 100% 离线 AI 会议记录与工作室应用",
+      "summary": "Product Hunt 页面信息：https://www.producthunt.com/products/localbrief?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/S4JHTGKUGWY6Z5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "8da8f4b1ece8ab59a7f0ddb56ecd13afc1f5eb060192fbbd081f1891f6bf169a",
+      "title": "Product Hunt: Sitepeel — Copy any website's design, fonts, colors and assets：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/sitepeel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/IRMM4QYEXXN2GI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7975bac3cdd1fcc9315ae81104176e6bbe017caa177820cc2db5e3e586b10007",
+      "title": "SoftSync: 用于业务增长的多合一 AI CRM",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/4ALD6HSBNBJBPD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "ac24fc856efa9d369d94a9164e5bee161bc5bc5623953e51828dd0d0435ae786",
+      "title": "Product Hunt: Treehouse — 团队与 AI 代理的共享文件夹",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/treehouse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-13T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/KST6XEC47DYHIR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
