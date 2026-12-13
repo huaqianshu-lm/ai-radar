@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+  "content_hash": "8fefcf44348cbce7a4d82d65dfecb12e2c809836a19d2c423b9dbd8be9749eb4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9ea7545e862ff47e29fade6c4c079ef9234e3528a3024367143f50e5813b14e8",
+    "title": "Algebraic Independence of Odd Zeta Values [pdf] (奇 Zeta 值的代数独立性)",
+    "summary": "HN 讨论帖链接及 OpenAI math 仓库中的相关预印本原文链接。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "content_hash": "b7d6a67e7780529a381c54ee9637ef82512dc47c6a7c122cd46a3b658d8e9274",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
+    "title": "The abc conjecture [pdf] (ABC猜想)",
+    "summary": "关于ABC猜想的预印本论文PDF文件，发布在openai的math代码库中。"
+  }
+}

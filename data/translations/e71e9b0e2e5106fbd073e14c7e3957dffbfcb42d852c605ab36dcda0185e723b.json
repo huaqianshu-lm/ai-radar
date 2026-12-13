@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+  "content_hash": "621543e91b581d8abb21dbd8600e24bf1d65e985ec2232d1694d0d5f0771d77e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b6fd21b072f490e6b7e1365115789365524c4473155cca10e0f2c77f93563fb5",
+    "title": "Opus 和 Sonnet 在技能中不断打破书面规则",
+    "summary": "讨论了关于 Opus 和 Sonnet 模型在执行技能时违反既定书面规则的现象。"
+  }
+}

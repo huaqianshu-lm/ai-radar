@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop",
+  "content_hash": "49664ef74b650f37f935f10b51abe88f5bf721803f626a3391765e14d16eb16a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "322c88cd3cd7b2815348415cbc1d08c3eaad565bbb0c5f36463a8c983241ebad",
+    "title": "在499美元的笔记本电脑上离线运行1.1T参数的前沿模型",
+    "summary": "HN 讨论链接：https://news.ycombinator.com/item?id=50868221 原始链接：https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/ 作者：ruckfool 得分：51"
+  }
+}

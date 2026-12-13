@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://no-slop-ui.dev/",
+  "content_hash": "1d3d3b7f93957a95810925a97fd5edac697beb0dc3f1a90971e6fea9b40a3d05",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "50222d37d081c85f3bf8e6d4515ec9b99c9e6b2ae957be91732d5274133815ee",
+    "title": "No Slop UI - 一个拒绝粗制滥造界面的项目",
+    "summary": "作者 LeoStehlik 分享了他对那些粗制滥造的 UI 界面的不满，并发布了相关项目。"
+  }
+}

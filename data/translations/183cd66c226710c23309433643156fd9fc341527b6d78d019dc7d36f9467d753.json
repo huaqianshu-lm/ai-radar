@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+  "content_hash": "61011d4fe2c7dc5c230e9ab7e818c872c765ab1c56d0a293dface83048c7a315",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "809d5ea15c65ed5e7d259cb584eeb844aaa9491d5bb3d959f194ce86b722d1df",
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)：原文摘要",
+    "summary": "原文摘要：Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plu..."
+  }
+}

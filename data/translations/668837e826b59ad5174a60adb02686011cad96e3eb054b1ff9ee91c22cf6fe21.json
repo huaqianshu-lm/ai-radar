@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/microsoft/TokenEconomizer",
+  "content_hash": "4304bcd41e6ef858d48ed1348f5af1d4746e29d3643b2261a4acafe111f7b7e2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "886299adc4b73fafc5432e02cbef0cab8422af6fac97877980d768b73aca21a6",
+    "title": "microsoft / TokenEconomizer：代码智能体的经验驱动黑盒成本控制",
+    "summary": "面向代码智能体的经验驱动黑盒成本控制工具，使用 Python 语言开发，今日获得 109 个 Star。"
+  }
+}
