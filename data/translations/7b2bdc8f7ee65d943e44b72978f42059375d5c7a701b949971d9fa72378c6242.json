@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/7VY7ODEO3FYJE3",
+  "content_hash": "64e6f9921871c042896f07fe2582efd024ee4ba7a019ba431fa32531baa504b7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1aef028703c573343809ce0ba059909ce99259e3229c89163d2c22ba17fca327",
+    "title": "Product Hunt: Google Antigravity v2.39.0 — 分支对话并使用您自己的 Gemini API 密钥",
+    "summary": "Google Antigravity v2.39.0 亮相 Product Hunt，支持对话分支功能并允许用户使用自己的 Gemini API 密钥。"
+  }
+}

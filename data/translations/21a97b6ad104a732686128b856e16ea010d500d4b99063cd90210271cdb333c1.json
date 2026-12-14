@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/YNMHFUZIQVAABA",
+  "content_hash": "92ce1bb1a4a369f0fd255e967880228cf19ff44ec7b6158d9d0adc959c335e05",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ec5322e82073bf596eb95cc195e4b4bf8a53e0db9dd3e94e291709749b36ec54",
+    "title": "Product Hunt: Ralio — 为 AI 代理支付提供安全护栏、身份识别与审计",
+    "summary": "Ralio 亮相 Product Hunt，为 AI 代理的支付环节提供安全护栏、身份认证和审计功能。"
+  }
+}

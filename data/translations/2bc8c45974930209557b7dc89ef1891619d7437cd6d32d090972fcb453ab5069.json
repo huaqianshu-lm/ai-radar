@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/BCDKV6X2GBDMHC",
+  "content_hash": "3d128591b0cac3dd66fd6638ae0575498ff5860aa1a0a3c55ed6193fb42f37d9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ed6db381c345590abc05a16302b02217b43c5841c28c640aa5514d8dc9bfc1e3",
+    "title": "Product Hunt: Website Conversion Audit — 找出网站流失转化的地方（5 分钟 AI 审计）",
+    "summary": "Website Conversion Audit 亮相 Product Hunt，提供 5 分钟的 AI 审计服务，帮助找出网站流失转化流量的环节。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/NJ23DUJG3V7M67",
+  "content_hash": "a175e9469c66cb11260e50c63545fc772d9da8bdf4a9a54b8b244e88c14d57ac",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0c2f5d14b5654a9fdc619f23d732e6657c529caaf3cb7f89e7f25847db33ec9a",
+    "title": "Product Hunt: Doc2Doodle — 几分钟内将任何文档转换为 AI 解说视频",
+    "summary": "Doc2Doodle 亮相 Product Hunt，支持在几分钟内将任意文档转化为 AI 驱动的解说视频。"
+  }
+}

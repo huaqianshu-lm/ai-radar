@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/BGHVK7WQ5Z54RC",
+  "content_hash": "c2acfda3c1e7e9b06f024381140272e5e2b9bb260711dccaf37129fd5d3e0561",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3eae9b7f2a7d5f1ebee45b03e15d25895fa272154b2529a24b3dd47ffa6aeec1",
+    "title": "Product Hunt: Sunzu — 验证从发现到 CI/CD 的产品体验",
+    "summary": "Sunzu 亮相 Product Hunt，帮助用户验证从产品发现到持续集成/持续部署（CI/CD）的完整体验。"
+  }
+}

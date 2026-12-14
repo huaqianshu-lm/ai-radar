@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/L5LP6B7MWBIHPX",
+  "content_hash": "2686bad66e788b664528eba5a3daa90d35e737b18da383aa5271a2cb9ffb7c8f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "eabf8cea7bb6a5aa88da65aaa55043005fa361e9f79f69c800800e33fc3b6c48",
+    "title": "Product Hunt: Arcjet — 为公司运行的每个 AI 代理设定统一的规则集",
+    "summary": "Arcjet 亮相 Product Hunt，为公司运行的所有 AI 代理提供一套统一的安全与控制规则。"
+  }
+}

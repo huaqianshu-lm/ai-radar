@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+  "content_hash": "ecd691d886dc9989fa96b60f90fe7ca5991bd0066c67b4db8cf7e36a323f87c2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c7705fb4ece042b3e30f2b829f373b690c8312e38cc19902b9038948a57e6392",
+    "title": "shot-scraper video：帮助代理制作工作视频（Datasette 圣诞日历第 13 天）",
+    "summary": "今年早些时候，作者在 shot-scraper 中添加了视频命令，用于帮助代理制作其工作过程的视频。"
+  }
+}

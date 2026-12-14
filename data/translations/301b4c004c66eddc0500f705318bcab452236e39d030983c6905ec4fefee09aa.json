@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+  "content_hash": "f406ab65821dbf26b7c865fa0d61581270df86cc371ad4893b6656c8c0366541",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1dd8ffe7dda5de2be5a671e767947e129fa3418ca9cd3f986648d292887f0344",
+    "title": "AI 代理利用来自 303 个显示器的密钥破解了 HDMI 的 HDCP 2.x 加密",
+    "summary": "AI 代理通过使用来自 303 个显示器的私钥，成功破解了 HDMI 的 HDCP 2.x 加密。"
+  }
+}

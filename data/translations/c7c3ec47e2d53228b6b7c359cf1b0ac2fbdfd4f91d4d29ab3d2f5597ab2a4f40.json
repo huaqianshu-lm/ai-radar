@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "content_hash": "53d1b6aea3e90e0bc955c748ca676ba1bc47f459af99beda076ad2752276ecad",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
+    "title": "AI 每 15 天产生的文本量相当于整个公共互联网",
+    "summary": "研究表明，人工智能输出的内容体量正以惊人的速度增长，每 15 天就能达到相当于公开互联网的规模。"
+  }
+}

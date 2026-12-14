@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/6YJ3VKB45BHASB",
+  "content_hash": "fb5b4e7431e2b310364f11809fe854b59f7666adac643d71fe4b7587448293d9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a6533c6c4db21a66e0abb01b787048636a4685f5ccbd3e87a6631c530ce7a759",
+    "title": "Product Hunt: Jason AI GTM Harness — 在你的 AI 代理中内置由九名专家组成的 GTM 团队",
+    "summary": "Jason AI GTM Harness 亮相 Product Hunt，可在 AI 代理内部构建一个包含九名专家的市场开拓（GTM）团队。"
+  }
+}

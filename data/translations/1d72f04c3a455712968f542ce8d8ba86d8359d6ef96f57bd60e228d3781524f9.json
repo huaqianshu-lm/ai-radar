@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "content_hash": "63141f0f1f04570191b1bef2e819b60e94cdc155916055c34a94254dc4d30818",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "43b88fb1576c07378d5084ab9c63814f36d7576b68fb186950c8fee83a045afd",
+    "title": "面向开源权重模型的确定性 BitTorrent Infohashes",
+    "summary": "关于面向开源权重模型的确定性 BitTorrent Infohashes 的相关文档和打包规范说明。"
+  }
+}

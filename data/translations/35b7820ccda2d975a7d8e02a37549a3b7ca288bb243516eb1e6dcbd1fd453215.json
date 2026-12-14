@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/antoniaci/blackbird",
+  "content_hash": "cb9a8bc3580d8cd461652a97823a426785875d533a60493946985b68f908133d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "aea44b7b0c0244457b3b76c4f7ecaa05d18d3003917b1e968e5bed6cd4d9de0e",
+    "title": "antoniaci / blackbird：一个开源情报（OSINT）工具，用于通过用户名和电子邮件在社交网络中搜索账号，使用 Python 开发，今日获得 67 个星标",
+    "summary": "一个开源情报（OSINT）工具，用于通过用户名和电子邮件在社交网络中搜索账号，使用 Python 开发，今日获得 67 个星标。"
+  }
+}
