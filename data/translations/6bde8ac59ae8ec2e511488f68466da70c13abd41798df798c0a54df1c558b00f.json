@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
+  "content_hash": "60460d1ec271318612c17d7ac5b68662f8243798304352cf75d76c0e3d39c3a1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "44f76aa0187c8dc9c48545ba939e5529984bbb793ad7f60f4edac771784450fd",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements：原文摘要",
+    "summary": "原文摘要：AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy com..."
+  }
+}

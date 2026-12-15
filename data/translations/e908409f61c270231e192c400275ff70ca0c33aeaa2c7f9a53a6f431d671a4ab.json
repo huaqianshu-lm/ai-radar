@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://nu-mcp.nubank.com.br/?lang=en",
+  "content_hash": "3360e6e29c04320d39d4c7586667d304cff13e277a0a86b7a3c14df6d08f5a40",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "15dd2ae9f3a29928f99ff1f94c12958a893b8b9e1fea50f0630aea3bc834ad23",
+    "title": "巴西 Nubank 将为 AI agents 提供 MCP server",
+    "summary": "巴西数字银行 Nubank 宣布将为其 AI 代理（AI agents）提供一个模型上下文协议服务器（MCP server）。"
+  }
+}

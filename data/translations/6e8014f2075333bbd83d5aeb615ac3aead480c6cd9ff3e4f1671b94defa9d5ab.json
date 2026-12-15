@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "content_hash": "b92ec3aea34b527fd5774837b1c3e64d4680b55ef387e4a200fbe203094012b7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b0322f4778df8572a95395999a4b5ec2d273d50ee5b2302b8a3cc89cbf625e0e",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation：原文摘要",
+    "summary": "原文摘要：# Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation In our first post we said Ash is built for the edge. Here it is, driving a..."
+  }
+}

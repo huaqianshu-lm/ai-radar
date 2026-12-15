@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/microsoft/markitdown",
+  "content_hash": "83c8490321f06aba48e8814fb4111c59fbfeab62a574aa8e67316cc13de10b27",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "dec36f96df8d997b886d778052919e729e5e6cf0f7d9068a89efff8467c9514f",
+    "title": "microsoft / markitdown：用于将文件和 Office 文档转换为 Markdown 格式的 Python 工具",
+    "summary": "用于将文件和 Office 文档转换为 Markdown 格式的 Python 工具。"
+  }
+}

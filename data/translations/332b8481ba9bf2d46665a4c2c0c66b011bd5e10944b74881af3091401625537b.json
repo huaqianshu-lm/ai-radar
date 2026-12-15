@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+  "content_hash": "09981a70de8d87a14058b07909c78b715c9457e3493147d1b90375c46647dd48",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "494ff3fa69b1c0af806106aea5e105143ede24ca6bd6ed8e782593eec0964138",
+    "title": "Perplexity：Agent API 中的浏览器",
+    "summary": "HN 讨论帖以及 Perplexity 关于引入 Agent API 中浏览器的官方博客文章。"
+  }
+}

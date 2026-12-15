@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+  "content_hash": "8c4611f05ba39a8033227f82fbf647b3d049c16dd0da2e11bd16b1a16099e13f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bd333cb29006a72d3f6f081668def0b4756ae012d68b262dc430ec76075a8e30",
+    "title": "Quoting Sarah Drasner：原文摘要",
+    "summary": "原文摘要：AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need f..."
+  }
+}

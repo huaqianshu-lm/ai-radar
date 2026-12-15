@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+  "content_hash": "2b47b7c860d9a921931eb324b303f148fa84895e79150bec213a24918a57d6d9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b578db562ab9174439cd8b22167ee6e9634e351bc24385fc56dff0cb45653f66",
+    "title": "sqlite-utils 4.4：原文摘要",
+    "summary": "原文摘要：Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table..."
+  }
+}

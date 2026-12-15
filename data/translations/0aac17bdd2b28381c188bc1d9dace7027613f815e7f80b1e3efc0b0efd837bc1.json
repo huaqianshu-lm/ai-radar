@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/ECVSIADLWMX3Z4",
+  "content_hash": "ccb68cd4bf9ce8643336353eda0f01c2f8b118e4aa63c044a8716033bba18080",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ce8ffb744c183bd2f8fe6d3e148435a0397b896ae5dda3f65950978a14d93302",
+    "title": "Product Hunt: SciSpace API — 通过一个 API 调用在应用中运行完整的研究 Agent",
+    "summary": "Product Hunt 页面：https://www.producthunt.com/products/typeset?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494..."
+  }
+}

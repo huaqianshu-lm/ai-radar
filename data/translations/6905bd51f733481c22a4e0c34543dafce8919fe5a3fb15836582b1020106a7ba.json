@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/phonon-small",
+  "content_hash": "8fee54b4c97ce1c0018e264eff00b5ba8780da5429708cfa39f290f27731f94b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b8d15c129b8995d54fb4d67d6bb7cdfff1b0c7ade9a8f12ab2e146aa4abe9cfa",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB：原文摘要",
+    "summary": "原文摘要：# Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB On October 20, we released Gradium Phonon, open-source text-to-speech that..."
+  }
+}

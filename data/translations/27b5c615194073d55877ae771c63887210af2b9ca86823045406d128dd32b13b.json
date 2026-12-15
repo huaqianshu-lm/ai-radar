@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+  "content_hash": "5bdafe403af242c9ddee5b7f0b2ad7bd7c2c2322c11c5e3a7f08765203759c2d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3d130829cffe16e6733ff2fa61e14f069fe36a6fa70405370fdd8b04720b1c41",
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)：原文摘要",
+    "summary": "原文摘要：Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an al..."
+  }
+}

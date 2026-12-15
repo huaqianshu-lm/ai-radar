@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "content_hash": "a5728350e908c509613a8ed3bd9a1bd263b7dcabaf1d1708a90661323d2d60bd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models：原文摘要",
+    "summary": "原文摘要：# Building Robust and Domain-Adapted Tabular Foundation Models *Identifying and addressing systematic model weaknesses through adaptive synthetic data generatio..."
+  }
+}
