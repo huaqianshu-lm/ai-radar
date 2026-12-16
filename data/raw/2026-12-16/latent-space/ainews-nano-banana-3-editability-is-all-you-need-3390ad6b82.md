@@ -6,7 +6,7 @@ canonical_url: "https://latent.space/p/ainews-nano-banana-3-editability-is-all-y
 source: "Latent Space"
 source_type: "developer"
 published_at: "2026-12-09T12:07:44+00:00"
-fetched_at: "2026-12-15T16:25:35+00:00"
+fetched_at: "2026-12-16T10:05:57+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

@@ -6,7 +6,7 @@ canonical_url: "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
 source: "Cloudflare AI Blog"
 source_type: "developer"
 published_at: "2026-12-14T17:16:25+00:00"
-fetched_at: "2026-12-15T16:25:35+00:00"
+fetched_at: "2026-12-16T10:05:57+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

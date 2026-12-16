@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+  "content_hash": "292441b70cea8c58e6024322207e2883bc8bdc43989b7e19cb2e3f5e461b0b7a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a6468020bf9802aba2e121b2a18ca36c277d0db952c0b3d8c1ec13872afd1ad5",
+    "title": "datasette-agent-sandbox 0.1a0：原文摘要",
+    "summary": "原文摘要：Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing..."
+  }
+}

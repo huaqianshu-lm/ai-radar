@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50905886",
+  "content_hash": "9477d08f29fa07a0cdc9519fd083d1235eb6e358b2b34fa908ee21c4b2f13169",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "01d3261e1aeab97f6be4033872c7a1c3ba199a045be6688582f19dacc946fb5b",
+    "title": "Show HN: Dedalus Machines – 让 EC2 重新具备吸引力",
+    "summary": "HN 讨论帖，作者 windsor 评分 124。作者曾极度喜爱 AWS Lambda，因为只有在其运行时才计费..."
+  }
+}

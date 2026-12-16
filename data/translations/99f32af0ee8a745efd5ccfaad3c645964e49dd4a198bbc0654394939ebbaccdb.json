@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "content_hash": "3539cf851061a99f8e4cc9d36cd70b14a22ce3cce6419e11d0124ec9f37ea130",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8613b98d30c20058ed6a42d168c33a0fcff9968ef4f6730cbe8aed5d9a1a6ec5",
+    "title": "Anthropic 干扰了一起欺诈性招聘行动",
+    "summary": "在 2026 年，Anthropic、OpenAI 和 Meta 分别在其各自的服务中检测并干扰了一项旨在欺诈性招聘外国人员的活动。"
+  }
+}

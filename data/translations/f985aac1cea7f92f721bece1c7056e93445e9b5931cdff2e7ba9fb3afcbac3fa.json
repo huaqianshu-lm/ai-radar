@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/16/datasette",
+  "content_hash": "f402ffef674ff21aa291835b74547f90c51e27ba45c8e81fd252fb288bb29230",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b84ea4c7f761c909cbbc032870d385907fc91eb1974d9c1d44728fa67d0160fa",
+    "title": "datasette 1.0a49：原文摘要",
+    "summary": "原文摘要：Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one..."
+  }
+}

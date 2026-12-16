@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/meet-skydive",
+  "content_hash": "9bb812ba158cb4bbbe49daff7c3c3dd51401e3595a4bc58f3e2eec5e81e4b9f6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+    "title": "了解 Skydive",
+    "summary": "Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以通过文字或语音指令与它交互，并在其工作时进行引导。"
+  }
+}

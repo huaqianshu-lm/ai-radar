@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "content_hash": "047ebfc7fa28ae5c97c2a276f40378e0adba6f32ce9bad9f9f2beccc90552c9a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model：为大语言模型引入表格上下文学习",
+    "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model 将表格上下文学习能力带给 LLMs。"
+  }
+}

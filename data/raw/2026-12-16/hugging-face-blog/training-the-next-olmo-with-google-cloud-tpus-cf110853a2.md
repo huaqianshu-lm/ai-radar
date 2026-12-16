@@ -6,7 +6,7 @@ canonical_url: "https://huggingface.co/blog/allenai/google-cloud-neurips"
 source: "Hugging Face Blog"
 source_type: "developer"
 published_at: "2026-12-10T15:05:52+00:00"
-fetched_at: "2026-12-15T16:25:35+00:00"
+fetched_at: "2026-12-16T10:05:57+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

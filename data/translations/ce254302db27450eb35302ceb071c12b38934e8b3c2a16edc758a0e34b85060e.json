@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/diffusersjs",
+  "content_hash": "0f559a0ae5a4753d23ab0bf62b355fbfbe74e7a2ca593868743071cd8430dc18",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
+    "title": "介绍 Diffusers.js：在浏览器中进行本地图像、视频和音乐生成",
+    "summary": "今天我们发布了 Diffusers.js，这是一个运行先进技术的 JavaScript 库..."
+  }
+}

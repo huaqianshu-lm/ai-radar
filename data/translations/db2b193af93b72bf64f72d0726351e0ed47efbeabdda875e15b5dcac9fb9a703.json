@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/4WN2MIRKBWJ3SP",
+  "content_hash": "5fb6ca18446a4b1a025746ea744f5c031624863bf68726ad0fc0b187d8665e69",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e5eeab9fae9167857fa65a336b185a3249a17d87b1293bd53e80283851cb96fb",
+    "title": "Product Hunt: Geekflare Crawl API — 通过一次 API 调用将整个网站爬取为 Markdown",
+    "summary": "Product Hunt 页面：展示 Geekflare Crawl API 产品。"
+  }
+}

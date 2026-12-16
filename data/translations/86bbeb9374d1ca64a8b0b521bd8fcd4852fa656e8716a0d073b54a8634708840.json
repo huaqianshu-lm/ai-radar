@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://jo3-l.dev/posts/chonky-sdk",
+  "content_hash": "b99ea7895da01254eb4bb009e4d229b0df00ab5dd4c7175f9c8ef06fc34c6f52",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f3745232613f149d52846034d56e81f7da7e15bef3b93d044e667fe075857de9",
+    "title": "Anthropic 和 OpenAI SDK 使我的 Go 二进制文件体积暴增 75 MB",
+    "summary": "HN 讨论帖，原文链接位于 jo3-l.dev/posts/chonky-sdk/，作者 jo3_l，评分 220。"
+  }
+}

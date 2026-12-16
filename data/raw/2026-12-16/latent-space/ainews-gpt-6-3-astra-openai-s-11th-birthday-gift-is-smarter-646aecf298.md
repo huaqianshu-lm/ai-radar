@@ -6,7 +6,7 @@ canonical_url: "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f6
 source: "Latent Space"
 source_type: "developer"
 published_at: "2026-12-12T04:30:34+00:00"
-fetched_at: "2026-12-15T16:25:35+00:00"
+fetched_at: "2026-12-16T10:05:57+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

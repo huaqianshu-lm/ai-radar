@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "content_hash": "4f8496d11e8e32e56eae02f772dfa3a88fbdec12ba48cf8b04941032d9fc2e83",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "18c4d44b746c5f8c78752765e2e6d63fafeb1df0921ef37c22e5f05a4c900921",
+    "title": "Anthropic：在尖端 AI 公司中嵌入独立评估员的政策原则",
+    "summary": "随着 AI 模型变得越来越强大，公众不应只能听信开发者对这些系统安全性的保证。今年 6 月，我们推出了名为 f... 的政策框架"
+  }
+}

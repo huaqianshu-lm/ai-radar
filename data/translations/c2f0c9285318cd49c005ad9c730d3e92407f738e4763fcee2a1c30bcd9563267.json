@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/microsoft/markitdown",
+  "content_hash": "0667149a42ceb1d4d27dff9dcbaad59aabd2e8818dddf3ed258d40ffbd0333d0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "dec36f96df8d997b886d778052919e729e5e6cf0f7d9068a89efff8467c9514f",
+    "title": "microsoft / markitdown：原文摘要",
+    "summary": "原文摘要：Python tool for converting files and office documents to Markdown. - Language: Python - 274 stars today"
+  }
+}

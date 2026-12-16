@@ -6,7 +6,7 @@ canonical_url: "https://ai.meta.com/blog/introducing-muse-spark-msl"
 source: "Meta AI Blog"
 source_type: "official"
 published_at: ""
-fetched_at: "2026-12-15T16:25:35+00:00"
+fetched_at: "2026-12-16T10:05:57+00:00"
 content_type: "markdown"
 is_list_page: false
 ---

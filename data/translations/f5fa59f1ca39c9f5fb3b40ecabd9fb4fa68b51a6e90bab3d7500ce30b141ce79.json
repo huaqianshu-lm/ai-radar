@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "content_hash": "f4c97876d4687d9f5bd61c1a16d7f16eb5c4dda62e1c21bc6c4a3fcd1facab26",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
+    "title": "Meesho 如何利用 AI 处理低风险 Pull Request",
+    "summary": "Meesho 的代码审查系统基于 GPT-6.1 Sol 和 Codex SDK 构建，可检查已知的错误，并标记高风险更改以供人工审查。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/harbor",
+  "content_hash": "e1877a509a9a7422ea98b3a37304d653b0fc5b899f1c50317c7abbe08c2e4884",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "183c8ed2f26b6260e9a1d40263a48d2898efbde58d296a4c788805bef899d827",
+    "title": "Harbor 如何成为 AI Agent 评估的标准 — Alex Shaw, Manifest",
+    "summary": "Terminal-Bench 背后的团队是如何打造出 AI Agent 评估标准的？我们在二月份参加 Harbor 聚会时，现场座无虚席。"
+  }
+}

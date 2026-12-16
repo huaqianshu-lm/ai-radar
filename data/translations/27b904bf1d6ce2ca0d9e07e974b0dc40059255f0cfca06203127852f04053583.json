@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+  "content_hash": "702710bb9d75bb8d49e77082d521ba673432351165783d09d6a98832b65a51d6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4f2db7d58c6615c998698bc0693ac9a40be9af754925a26d328f31bf3fe83cb1",
+    "title": "datasette-agent-sandbox-sprites 0.1a0：Datasette Agent 沙盒插件",
+    "summary": "发布 datasette-agent-sandbox-sprites 0.1a0。这是 Datasette Agent 的一个新插件，允许你的代理会话在由 Fly 的新 Spr... 驱动的沙盒中执行代码。"
+  }
+}

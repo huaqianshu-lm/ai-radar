@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+  "content_hash": "62d305929309ed4688f9164ef903abc1337a1a10be06f5383bd805bc8c9d8b24",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "185080442fe29985190c79358c4903335fe7e86a59fd87c2c6eea3c05f5c7f92",
+    "title": "datasette-secrets 0.3a1：原文摘要",
+    "summary": "原文摘要：Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted..."
+  }
+}

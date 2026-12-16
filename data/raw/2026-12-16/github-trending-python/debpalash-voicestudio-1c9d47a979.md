@@ -6,7 +6,7 @@ canonical_url: "https://github.com/debpalash/VoiceStudio"
 source: "GitHub Trending Python"
 source_type: "developer"
 published_at: ""
-fetched_at: "2026-12-15T16:25:35+00:00"
+fetched_at: "2026-12-16T10:05:57+00:00"
 content_type: "markdown"
 is_list_page: false
 ---
@@ -14,4 +14,4 @@ is_list_page: false
 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
 - Language: Python
-- 826 stars today
+- 726 stars today
