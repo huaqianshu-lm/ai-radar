@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+      "title": "Brex 如何测试 Daybreak 以加速安全审查",
+      "summary": "Brex 正在应用安全领域测试 Daybreak。其信任负责人分享了工程师在早期审查期间关于对警报进行优先级排序的经验教训。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-16T00:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
+    {
+      "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
+      "title": "德国电信如何将对话转化为连接",
+      "summary": "了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译内置到电话中，从而打破语言障碍并加速创新。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-16T00:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "id": "cf141fdc12f8c7b19cbcf64507cfe5ff563ea38aa496005d2a8c26f92cba0a45",
+      "title": "Arm 与 Anthropic 共同推进模型硬件标准",
+      "summary": "在过去的一年里，Anthropic 和 HHMI Janelia Research Campus 一直与计算平台公司 Arm 合作，以推出模型硬件标准 (MHS)。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "id": "351681e7d4a706c0051b8cd7d1be79b93ca8acd9a13aa38c6528fb4c8ae517d4",
+      "title": "Gemini Decision 2 🧠、Lyria 4 🎵、Beal 证明 🧮",
+      "summary": "# TLDR AI 2026-12-16 ## Gemini Decision 2 🧠、Lyria 4 🎵、Beal 证明 🧮 ### Lyria 4 (7 分钟阅读) Lyria 4 是 Google DeepMind 的最新音乐模型。专为协作打造...",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2026-12-16T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2026-12-16"
+    },
+    {
+      "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
+      "title": "tokenizers v1.0.0：更快、更准、无处不在",
+      "summary": "这篇文章在暗黑模式下外观最佳：请在页面底部切换主题。这是首个版本发布三个月后的更新。",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-16T00:00:00Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
+      "id": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
+      "title": "Hugging Face 备忘录系列",
+      "summary": "鉴于政策和决策者、研究人员以及社区成员对热门政策话题的高度关注，我们正在推出……",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-16T12:20:44Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
+    {
+      "id": "02ad8e7066738cfb3523068e34e9b9bd8698b715b7dceb0cd3039ba0f54662f4",
+      "title": "大量网络爬虫请求被浪费，我们研究了如何使其更智能",
+      "summary": "大约三分之一的爬虫请求获取的内容是爬虫已经拥有的。以下是我们测得的数据、原因以及帮助爬虫回归的有效方法。",
+      "source": "Cloudflare AI Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-16T14:00:00Z",
+      "time_type": "published",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/"
+    },
+    {
+      "id": "5b5a97fd8aed472f4f9fbe1a98e6228bebe1a957355db6134a075d267a724e95",
+      "title": "以毫秒为单位的一年：2026 互联网雷达年度回顾",
+      "summary": "机器人占据了 HTML 请求的大多数，一场世界杯决赛转移了全球流量，Starlink 覆盖了地图的偏远角落，互联网变得更加安全。",
+      "source": "Cloudflare AI Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-16T14:01:07Z",
+      "time_type": "published",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+    },
+    {
+      "id": "7ba05cd5e5d14979acc102e157741059ca5286b4ff069333a77f31c9f5631dae",
+      "title": "加州褐鹈鹕",
+      "summary": "位于美国加利福尼亚州派勒角港的加州褐鹈鹕。在这个季节的本地海滩上仍然能看到这些壮丽的鹈鹕，这并不是个好消息。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-16T16:35:00Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
+    },
+    {
+      "id": "97b54fc9f57a337351bc82de7ac09440efcb5a714d82593288cf60bc93f580bc",
+      "title": "xkcd 3338：互联网朋友",
+      "summary": "今天的 xkcd 非常精彩，值得花时间阅读（篇幅较长）。通过 Lobste.rs 标签：internet-history, xkcd, ai。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-16T22:17:40Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+    },
+    {
+      "id": "3c7778c1c260bd4cc414846594aab5abe681f2d03152dfc0affacdfa44f6a92c",
+      "title": "datasette-enrichments 0.7a0：发布：datasette-enrichments 0.7a0",
+      "summary": "发布：datasette-enrichments 0.7a0。Datasette Enrichments 提供了一个用于丰富 Datasette 中表格的平台——通过对每一行执行操作来实现。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-16T22:37:40Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+    },
+    {
+      "id": "e23e0c553f0ff327dd175e3776959e178005af8f3b8d94f60650f20e48bea14b",
+      "title": "🔬 生物学的 GPU —— Adrian Veres 与 Sam Sinai（Dyno Therapeutics）",
+      "summary": "AI 模型能为生物学家做出的最有价值的事情是什么？Sam Sinai 有一个相当不错的答案：为他们节省一场实验。Sam 和 Adrian Veres 曾是室友...",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-17T02:22:56Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/dyno/"
+    },
+    {
+      "id": "17dd79d7bf96908beefcc1c8d1feb9547e1aac30bcf3abfddcb0038456a07cee",
+      "title": "Zie619 / n8n-workflows（n8n 工作流集合仓库）",
+      "summary": "我能找到的所有 n8n 工作流（也来自其官网）- 语言：Python - 今日获得 25 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/Zie619/n8n-workflows"
+    },
+    {
+      "id": "2d6ba8fc0269fd5257cd2d0d44455060493fcea59d62919064880983a68bf328",
+      "title": "anthropics / knowledge-work-plugins（Claude 知识工作插件仓库）",
+      "summary": "主要供知识工作者在 Claude Cowork 中使用的插件的开源代码库 - 语言：Python - 今日获得 196 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/anthropics/knowledge-work-plugins"
+    },
+    {
+      "id": "e510ab3edae1804041bd2f1789e42269d4d0534b934ebe189db4fad03c0e4673",
+      "title": "beenuar / AiSOC：开源 AI 安全运营中心",
+      "summary": "开源 AI 安全运营中心：包含警报融合、LLM 智能体分类、MITRE ATT&CK 调查，以及针对每个智能体步骤的可重放决策分类账。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/beenuar/AiSOC"
+    },
+    {
+      "id": "005bd9f29aff8832050b843a0d5451f4a91eae39424376761245670799a1450b",
+      "title": "commaai / openpilot（开源驾驶辅助系统）",
+      "summary": "openpilot 是一个机器人操作系统。目前，它为 300 多款支持的汽车升级了驾驶辅助系统 - 语言：Python - 今日获得 359 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "id": "04dd280685a49f8907c4a7ea21329689b833ddf5bbd8b8b7e82c3d49c77fc33c",
+      "title": "jamwithai / production-agentic-rag-course（生产级智能体 RAG 课程仓库）",
+      "summary": "无描述 - 语言：Python - 今日获得 173 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    {
+      "id": "4f07eea645524bc8e97f20900889bc54a3a235c33b57ef774705f104cdc6caaa",
+      "title": "vllm-project / vllm-ascend（华为昇腾硬件 vLLM 插件）",
+      "summary": "由社区维护的华为昇腾（Ascend）上 vLLM 的硬件插件 - 语言：Python - 今日获得 6 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "id": "34298abdfe8bab767ab1ae4cd7bd06bb1f55a8fbb435a2ba2325570b9992f4b0",
+      "title": "wagtail / wagtail（Django 内容管理系统）",
+      "summary": "一个专注于灵活性和用户体验的 Django 内容管理系统 - 语言：Python - 今日获得 9 个星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/wagtail/wagtail"
+    },
+    {
+      "id": "31661aae5fd34dec93b27281e47f630e64f252a43f71a8572aab477b47f5fde2",
+      "title": "wshobson / agents：AI 开发工具集",
+      "summary": "为 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 编写的插件、Agent、技能和命令，采用 Markdown 编写一次并可适配...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-17T03:03:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/wshobson/agents"
+    },
+    {
+      "id": "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96",
+      "title": "Opensky – OpenAI Skydive 的开源替代品",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50920909 原始网址：https://github.com/saadkamal/opensky 作者：alfanick 得分：444",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T15:19:06Z",
+      "time_type": "published",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "id": "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
+      "title": "Gemini Titanium：HN 讨论：https://news.ycombinator.com/item?id=50921547 原始网址：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-fr...",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50921547 原始网址：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-fr...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T16:03:28Z",
+      "time_type": "published",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
+      "title": "Allstate 遭受 AI 工具的持续攻击",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50921788 原始链接：https://www.allstate.com/serviceupdate 作者：deroe 评分：435",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T16:22:03Z",
+      "time_type": "published",
+      "url": "https://www.allstate.com/serviceupdate"
+    },
+    {
+      "id": "76b5e6c25a21ec2bba334e2021226afaa1257dfd4250c92d14a5ab17c5ea93c0",
+      "title": "AI 破坏了数十年来关于有效问题解决的研究",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50921804 原始链接：https://www.fast.ai/posts/2026-12-09-problem-finding/ 作者：eigenBasis 评分：387",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T16:23:17Z",
+      "time_type": "published",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+    },
+    {
+      "id": "75ff4be922ef894497f859d33194c8a4d03c8e5104aeff084139a2ffcb65d8dc",
+      "title": "Alpöge–Anon–Claude 抛弃的 41 个定理之外的更多定理",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50924467 原始链接：https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html 作者：throwway262515",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T19:15:05Z",
+      "time_type": "published",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+    },
+    {
+      "id": "82c960500bae17b2a702daf8d355269af7cef5e6c90e050ca8584641e8207424",
+      "title": "Gemini Live 1 和 Gemini Live Duplex 1",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50925298 原始链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T20:07:25Z",
+      "time_type": "published",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "id": "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2",
+      "title": "Muse Ember 1.1：HN 讨论帖：https://news.ycombinator.com/item?id=50925648 原始链接：https://dev.meta.ai/models/muse-ember 作者：nthypes 评分：133",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50925648 原始链接：https://dev.meta.ai/models/muse-ember 作者：nthypes 评分：133",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T20:31:53Z",
+      "time_type": "published",
+      "url": "https://dev.meta.ai/models/muse-ember"
+    },
+    {
+      "id": "c81a3d17ff63a6c8a387b6181ee3619ee0b442915fa23807f226bc9d4b5633ec",
+      "title": "Show HN：我 80 岁了，用 AI 建造了一个智慧游乐场",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50927560 原始链接：https://wisdomtable.ai/ 作者：pmandelstein 评分：138 嗨 HN，我 80 岁了，在漫长的一生中...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T23:02:25Z",
+      "time_type": "published",
+      "url": "https://wisdomtable.ai/"
+    },
+    {
+      "id": "32376f983eb9989b0095c45b4ef4b02a7144d75acdb801b24a3efeb60cf27259",
+      "title": "我才不想要你那该死的 Claude 输出",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50927814 作者：pupppet 评分：1039 天哪，有那么多的人用大段由 Claude 生成的文本来轰炸我...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T23:28:40Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+      "id": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
+      "title": "Tell HN：加拿大刚刚通过了破坏隐私的 C-22 法案，企业正在撤离",
+      "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50927980 作者：slopinthebag 评分：480 根据加拿大公民自由协会的数据，该法案允许...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-16T23:44:46Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "id": "a229dd46c464cc4a69e51bd77c9026074ae19f9f7aabc955387b65f138cbfbc1",
+      "title": "Product Hunt：Paradev Cloud — 在云工作空间中运行你的编程智能体",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/superset-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-16T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/E7JQDHGL5TAWIW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "49b586585fdae2d07650795273cedefb189cf2f5bb668ddf13e58e6276b2c31f",
+      "title": "Product Hunt：Solid Labs — 基于真实素材制作视频广告的 AI 创意引擎",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/solid-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-16T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/I54PGG4RQMMRCE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "828b7028824889fd81f9bf79ace13f35577f6509c1f93884f3587d2660914023",
+      "title": "Product Hunt：Sunflower — 一个为你提供有效帮助的平静收件箱",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/sunflower-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-16T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/K2DHW5OAQKPS5G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "66231ced0ca26ac986e3a42d426017b3efeeebd92379ce029814da0589305e05",
+      "title": "Product Hunt：viewtower.ai — 在你的团队和智能体之间管理与同步 AI Agent 技能",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/viewtower-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-16T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/6O4LH6QZ2Q2FR7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
