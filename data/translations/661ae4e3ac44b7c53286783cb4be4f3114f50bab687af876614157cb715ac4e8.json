@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/vllm-project/vllm-ascend",
+  "content_hash": "70afa9cb25b82fac75badd6b70d3d641f5e6d10f0fec133aa04e99643295df0b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4f07eea645524bc8e97f20900889bc54a3a235c33b57ef774705f104cdc6caaa",
+    "title": "vllm-project / vllm-ascend（华为昇腾硬件 vLLM 插件）",
+    "summary": "由社区维护的华为昇腾（Ascend）上 vLLM 的硬件插件 - 语言：Python - 今日获得 6 个星标"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+  "content_hash": "b417de196af60918dcc50b7aa64f14b036f1518ee2c0d70cb182a9be332c93db",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3c7778c1c260bd4cc414846594aab5abe681f2d03152dfc0affacdfa44f6a92c",
+    "title": "datasette-enrichments 0.7a0：发布：datasette-enrichments 0.7a0",
+    "summary": "发布：datasette-enrichments 0.7a0。Datasette Enrichments 提供了一个用于丰富 Datasette 中表格的平台——通过对每一行执行操作来实现。"
+  }
+}

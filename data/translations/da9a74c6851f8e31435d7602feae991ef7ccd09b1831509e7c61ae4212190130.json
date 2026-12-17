@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "content_hash": "6e40305718788caf2122f2e5ee6ef731858687034ae68b8755d7f86e0fd8f4c6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2d6ba8fc0269fd5257cd2d0d44455060493fcea59d62919064880983a68bf328",
+    "title": "anthropics / knowledge-work-plugins（Claude 知识工作插件仓库）",
+    "summary": "主要供知识工作者在 Claude Cowork 中使用的插件的开源代码库 - 语言：Python - 今日获得 196 个星标"
+  }
+}

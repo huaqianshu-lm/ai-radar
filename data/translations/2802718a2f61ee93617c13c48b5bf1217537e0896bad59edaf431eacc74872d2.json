@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/radar-2026-year-in-review",
+  "content_hash": "e93d3dc28dc11e8308b53f14b80d604ad2268215853ce9ce2f6988249e74f21a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5b5a97fd8aed472f4f9fbe1a98e6228bebe1a957355db6134a075d267a724e95",
+    "title": "以毫秒为单位的一年：2026 互联网雷达年度回顾",
+    "summary": "机器人占据了 HTML 请求的大多数，一场世界杯决赛转移了全球流量，Starlink 覆盖了地图的偏远角落，互联网变得更加安全。"
+  }
+}

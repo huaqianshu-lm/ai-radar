@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "content_hash": "4ca620a6e1dc790c68540e6fb13bc37e04b8020d15cfe21d8ae8b8c8019a3ceb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
+    "title": "tokenizers v1.0.0：更快、更准、无处不在",
+    "summary": "这篇文章在暗黑模式下外观最佳：请在页面底部切换主题。这是首个版本发布三个月后的更新。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/commaai/openpilot",
+  "content_hash": "e88a2e40d4174c565100a29d2a07eb3cc09e0ea138ebb2b443b401de8ea2f926",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "005bd9f29aff8832050b843a0d5451f4a91eae39424376761245670799a1450b",
+    "title": "commaai / openpilot（开源驾驶辅助系统）",
+    "summary": "openpilot 是一个机器人操作系统。目前，它为 300 多款支持的汽车升级了驾驶辅助系统 - 语言：Python - 今日获得 359 个星标"
+  }
+}

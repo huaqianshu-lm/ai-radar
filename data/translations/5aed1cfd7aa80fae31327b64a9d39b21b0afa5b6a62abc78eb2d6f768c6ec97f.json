@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "content_hash": "bb85e04add5fdb56b8e2c0c47df2c05daf00834158382c041a32dc92e3cbc2d6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cf141fdc12f8c7b19cbcf64507cfe5ff563ea38aa496005d2a8c26f92cba0a45",
+    "title": "Arm 与 Anthropic 共同推进模型硬件标准",
+    "summary": "在过去的一年里，Anthropic 和 HHMI Janelia Research Campus 一直与计算平台公司 Arm 合作，以推出模型硬件标准 (MHS)。"
+  }
+}

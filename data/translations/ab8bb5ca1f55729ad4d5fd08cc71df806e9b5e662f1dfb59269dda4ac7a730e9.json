@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/crawler-waste-freshness",
+  "content_hash": "da1a4587b2599f5e04fa9510e746207e39eec9d3ec0048fbff1abc4f74e6f69d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "02ad8e7066738cfb3523068e34e9b9bd8698b715b7dceb0cd3039ba0f54662f4",
+    "title": "大量网络爬虫请求被浪费，我们研究了如何使其更智能",
+    "summary": "大约三分之一的爬虫请求获取的内容是爬虫已经拥有的。以下是我们测得的数据、原因以及帮助爬虫回归的有效方法。"
+  }
+}

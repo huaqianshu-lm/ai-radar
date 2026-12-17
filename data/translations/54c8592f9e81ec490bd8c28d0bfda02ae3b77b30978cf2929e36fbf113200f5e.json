@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/wagtail/wagtail",
+  "content_hash": "59f54ef9c1a59fbf3a159dc8788c921acbba883b491065f603e3a8cd3e3fe432",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "34298abdfe8bab767ab1ae4cd7bd06bb1f55a8fbb435a2ba2325570b9992f4b0",
+    "title": "wagtail / wagtail（Django 内容管理系统）",
+    "summary": "一个专注于灵活性和用户体验的 Django 内容管理系统 - 语言：Python - 今日获得 9 个星标"
+  }
+}

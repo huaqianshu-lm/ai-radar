@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "content_hash": "52affaf3896678c3a4d3c760ba4a21c5b71287ab1ab9e448b5482660fad7840c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
+    "title": "Hugging Face 备忘录系列",
+    "summary": "鉴于政策和决策者、研究人员以及社区成员对热门政策话题的高度关注，我们正在推出……"
+  }
+}

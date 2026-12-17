@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+  "content_hash": "667b7632520c4a829c1d7fa02b670ce8fbd6dbc6b3675c4b5cea673e6104ecba",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "97b54fc9f57a337351bc82de7ac09440efcb5a714d82593288cf60bc93f580bc",
+    "title": "xkcd 3338：互联网朋友",
+    "summary": "今天的 xkcd 非常精彩，值得花时间阅读（篇幅较长）。通过 Lobste.rs 标签：internet-history, xkcd, ai。"
+  }
+}

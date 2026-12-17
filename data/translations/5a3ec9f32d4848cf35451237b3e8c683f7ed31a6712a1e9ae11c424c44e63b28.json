@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "content_hash": "0f40bc4c3b57b73cfc6992a3291729ff42da977fb43317c9bc37f6c942066f17",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
+    "title": "德国电信如何将对话转化为连接",
+    "summary": "了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译内置到电话中，从而打破语言障碍并加速创新。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.allstate.com/serviceupdate",
+  "content_hash": "e9a227d12a2db284ff18b619fd7f20d6253d1df724acafd66b8bbe98bad0e460",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
+    "title": "Allstate 遭受 AI 工具的持续攻击",
+    "summary": "HN 讨论帖：https://news.ycombinator.com/item?id=50921788 原始链接：https://www.allstate.com/serviceupdate 作者：deroe 评分：435"
+  }
+}

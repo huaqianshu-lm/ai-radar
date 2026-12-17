@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "content_hash": "c4d24d528b4f08e5edbeeba629725dbee6ace25a3ee1a3697ede05491739de5b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+    "title": "Brex 如何测试 Daybreak 以加速安全审查",
+    "summary": "Brex 正在应用安全领域测试 Daybreak。其信任负责人分享了工程师在早期审查期间关于对警报进行优先级排序的经验教训。"
+  }
+}
