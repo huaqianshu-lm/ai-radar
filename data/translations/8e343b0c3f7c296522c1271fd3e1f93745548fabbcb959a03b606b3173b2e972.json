@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/smolswarm",
+  "content_hash": "87356134974b5e802d590fe834bf9601b5cd6a76196f6020c4a1c79646fab049",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
+    "title": "SmolSwarm：通过自我蒸馏学习协作",
+    "summary": "# SmolSwarm：通过自我蒸馏学习协作 > *我们展示了一个简单的训练方法如何将开源模型转变为高效的队友，使其匹配..."
+  }
+}

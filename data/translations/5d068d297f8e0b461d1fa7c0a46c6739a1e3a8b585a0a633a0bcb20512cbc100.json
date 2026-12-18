@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+  "content_hash": "a92d802cc0561ceceb6ff9a9d9adf5944c68b18cb471679a0561511ab4a5d391",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2cab766c5d6e1464600fd6608f24e71c3cdbf4fbec6388b9113f8c3c70eea6cf",
+    "title": "re2-pyodide v1.1.20261208：发布：re2-pyodide v1.1.20261208 Google 的 re2 库提供了一个快速且安全的正则表达式实现，旨在处理来自...",
+    "summary": "发布：re2-pyodide v1.1.20261208 Google 的 re2 库提供了一个快速且安全的正则表达式实现，旨在处理来自..."
+  }
+}

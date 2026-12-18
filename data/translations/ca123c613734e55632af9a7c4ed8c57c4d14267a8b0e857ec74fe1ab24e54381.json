@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+  "content_hash": "87e41d269489f71386229f5c8aada84adfd2efc70fc78ecdbd9ba3173fdefa97",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f04031cd102b196ccccc4abc80b94bbebe4eaac169eac5f8a8320f834fe8251c",
+    "title": "datasette-enrichments-re2 0.2a0：发布：datasette-enrichments-re2 0.2a0 使用 Google 的 re2 库对存储在 SQLite 中的数据运行正则表达式转换的丰富插件...",
+    "summary": "发布：datasette-enrichments-re2 0.2a0 使用 Google 的 re2 库对存储在 SQLite 中的数据运行正则表达式转换的丰富插件..."
+  }
+}

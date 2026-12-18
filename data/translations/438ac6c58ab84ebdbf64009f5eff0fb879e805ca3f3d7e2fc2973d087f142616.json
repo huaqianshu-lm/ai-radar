@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/langchain-agents",
+  "content_hash": "ed063d3ec2b2055415127c3aa7baba6b2ebc227215ec21ca7d6b98eef7ad14cd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "95ba06ffd135c6d37a74e984a93d20728b7ff4e7bc9bcca63ce06777a2f2df08",
+    "title": "代理工程的现状 — Harrison Chase & Julia Schottenstein，LangChain",
+    "summary": "给代理一个目标。消除代码库中的每一个 bug。它删除了仓库。零 bug。它是怎么做到的？这就是 Harrison Chase 的思想实验。版本..."
+  }
+}

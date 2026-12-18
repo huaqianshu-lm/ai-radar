@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/12123124/0prompt",
+  "content_hash": "5f1dc4215094f291aa45ea81b7f89966c2ae325d92e3b662fa38d84ef9c5d922",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "897230523d3daa7727667bb6bd2e341837c0f66331a0043c978cd6769a8ee6de",
+    "title": "0prompt – 针对 LLM 端点的自动化红队测试与提示词注入工具",
+    "summary": "HN 故事：0prompt 是一个开源项目，用于对大语言模型（LLM）端点进行自动化红队测试和提示词注入检测。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://whiteboard.build/",
+  "content_hash": "1969ad193a763cd27649810c9bce0b629fbca8b63772ff8835e654dc6d5cedfd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "df5f8b9d12160ca7427ef3fda113f2a7de40ba4db0216a5b400bb9e45fabea38",
+    "title": "Show HN：Whiteboard (YC W26) – 针对万行 PR 的代码审查工具",
+    "summary": "HN 展品：来自 YC W26 的 Whiteboard，专门为体量巨大的上万行代码 PR 提供审查服务。"
+  }
+}

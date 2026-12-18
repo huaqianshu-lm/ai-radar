@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+  "content_hash": "a2b66b85085864085338ce01dbdf633f958175700e7aa7f3df91cc193dc36b9d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "fc91640e9e6e4ffc0772cf3adecbdac3414aa76eb61ea76b9e3a92947de1255a",
+    "title": "Datasette Paper，Datasette 内部的协作 markdown 文档（Datasette 降临日第 17 天）",
+    "summary": "Datasette Paper，Datasette 内部的协作 markdown 文档（Datasette 降临日第 17 天）今天的 Datasette 降临日视频是第一位特邀嘉宾呈现的..."
+  }
+}

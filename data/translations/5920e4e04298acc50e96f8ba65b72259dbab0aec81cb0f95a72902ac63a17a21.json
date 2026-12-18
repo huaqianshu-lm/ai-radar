@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50936177",
+  "content_hash": "760c497d1ab21a1dc45ca98e1dc45b49888dd0b14600f72d3b7ab4b8a6bf22cf",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2d5691fa8074f8568579dc713e3e8b6e37da57291a3471dee1adeeb8d6d73bc2",
+    "title": "向 HN 提问：Google 突然禁用了我公司的账单邮件",
+    "summary": "HN 讨论：作者表示长期潜水，遇到突发情况不知何去何从，求助 Google 突然禁用公司账单邮件的问题。"
+  }
+}

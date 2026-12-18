@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "content_hash": "67df37ef7b1792eb5865c2f07737634746c33b5052f9271eba7ac39109b93d71",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
+    "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向功能",
+    "summary": "# 为 Molmo 3 的 vLLM 添加分割和无文本指向功能 📄 技术报告 | 🤗 模型与数据 | 💻 vLLM 插件 几周前我们发布了 Molmo 3，这是一个更新..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://dotplane.ai/app",
+  "content_hash": "d62a5d9963e4fcca68dea61c8f300a06809efaeaeb5c62c00da8c98535916bb1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "40ecb7ce0e0cbcdf69deaef013e7e4639506b5e6da3608dd430329a005f57c63",
+    "title": "Show HN：Dotplane，内置数据分析功能的 SQL 编辑器",
+    "summary": "HN 展品：Dotplane 是一款集成了数据分析功能的现代 SQL 编辑器工具。"
+  }
+}

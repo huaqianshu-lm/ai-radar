@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "content_hash": "9e4efc4a25597894c827c6d7d3f036b42d59615b43371395248490a673fb950a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1",
+    "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+    "summary": "# Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 Granite Switch 项目为模型开发实现了模块化方法。在 10 月，我们..."
+  }
+}

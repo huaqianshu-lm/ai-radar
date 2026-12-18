@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://opencode.ai/changelog/v2.6.0",
+  "content_hash": "c7e1cd689ad879030fb4b00d49f345384449e6c028932e0860c15afc3be0b87f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
+    "title": "告别 Electron：在 Rune 上实现原生桌面端与网页端",
+    "summary": "HN 故事：Opencode 发布更新，介绍在 Rune 上实现原生桌面应用与网页端的方案，摆脱对 Electron 的依赖。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/global-post-election-report",
+  "content_hash": "80393ee04c8c8400e698a9e95b2ba52ac6561571a7bab26c7c2c6ffa0ff65146",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
+    "title": "全球选举后报告",
+    "summary": "OpenAI 回顾了 ChatGPT 如何在 2026 年帮助选民找到可靠的信息。该报告涵盖了遏制 AI 滥用和保护选举系统的努力。"
+  }
+}

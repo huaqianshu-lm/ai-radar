@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/apache/superset",
+  "content_hash": "e6e2ebd95bd6bf76f0dfec400b5815bcf7455cd1bedf79c29368e8788d8ab1da",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f088aee21acb435bf31724a957582e765545e4e964f0a41d7366b49251d98c67",
+    "title": "apache / superset：Apache Superset 是一个数据可视化和数据探索平台 - 语言：Python - 今日获得 33 个星标",
+    "summary": "Apache Superset 是一个数据可视化和数据探索平台 - 语言：Python - 今日获得 33 个星标"
+  }
+}

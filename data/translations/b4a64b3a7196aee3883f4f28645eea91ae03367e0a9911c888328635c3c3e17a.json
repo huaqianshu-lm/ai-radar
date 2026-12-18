@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/conjectures",
+  "content_hash": "db7be39a4b2f8771601b9168187e500a3c0f5adf3eb859e23addd2dff82383ac",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "699859a80f98f8df18d0871c03745804832c967d50ecf70d7d9160cebfca7a1b",
+    "title": "Claude 猜想",
+    "summary": "HN 故事：Anthropic 推出的关于 Claude 模型的猜想与相关探讨内容。"
+  }
+}

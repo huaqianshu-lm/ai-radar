@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/SYBVHI2HUVTEVR",
+  "content_hash": "e1637b9c4bf831e983b9eb97fc402a525af336063c4b41db9d8ac1e8c3348485",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1bd9f6ed99081523db0a3f607f8605c5c39cca175776a49a503a2a7d529fdb39",
+    "title": "Product Hunt：Bug Scouts — 智能代理映射每个用户旅程并搜寻隐藏 Bug",
+    "summary": "Product Hunt 页面：Bug Scouts 利用 AI 代理自动模拟并绘制用户操作路径，以寻找软件中隐藏的漏洞。"
+  }
+}

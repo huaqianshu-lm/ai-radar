@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/RQE36G2E46GO6Z",
+  "content_hash": "d8e6afb899e806fb533e6b064973b4906940863f84a4cca274da70af4943bb2d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "208a8ff3f7fd6e69235151abbc895b30d52190a3b95cba1316746646d2092d73",
+    "title": "Product Hunt：Vocci — 将日常对话转化为 Claude 或 Codex 任务的工具",
+    "summary": "Product Hunt 页面：Vocci 能够将对话内容自动转化为可执行任务，以接入 Claude 或 Codex。"
+  }
+}

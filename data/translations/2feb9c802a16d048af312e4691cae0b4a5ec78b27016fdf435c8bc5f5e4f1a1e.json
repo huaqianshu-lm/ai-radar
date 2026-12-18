@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openii.gs/",
+  "content_hash": "d5c3f0b210fadbee7215231f189eda60665784110fb3bb67b42a2b493b62c05a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8a58168d558a061ea93924105d130a03a867cd23365a7024929de2538316da4f",
+    "title": "Show HN：99% 兼容的 MIT 许可 Apple IIe ROM 清洁室实现",
+    "summary": "HN 展品：实现了 99% 兼容、采用 MIT 许可的 Apple IIe ROM 清洁室逆向实现项目。"
+  }
+}

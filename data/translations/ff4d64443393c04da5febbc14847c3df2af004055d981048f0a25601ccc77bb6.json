@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "content_hash": "ea70a469afe889b1ddaf8271d2a2b03d3c0dff06827a9bae4cf5d8c00acc2c69",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
+    "title": "微调 NVIDIA Nemotron 3.5 Decision 以在代理中实现模型交接",
+    "summary": "# 微调 NVIDIA Nemotron 3.5 Decision 以在代理中实现模型交接 ## 亮点 我们微调了 **Nemotron 3.5 Decision** 以预测编码代理何时可以..."
+  }
+}

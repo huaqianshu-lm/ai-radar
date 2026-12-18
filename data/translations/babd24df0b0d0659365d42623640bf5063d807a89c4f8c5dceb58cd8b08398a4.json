@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/mistral-5",
+  "content_hash": "07d61fc9b63f81c627ff652768dc9dd39cc80178b91b6fd9842eacad324d349a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa",
+    "title": "Mistral 5 Nano 和 Flash",
+    "summary": "HN 故事：Mistral AI 推出的全新 Mistral 5 Nano 和 Flash 模型相关发布信息。"
+  }
+}
