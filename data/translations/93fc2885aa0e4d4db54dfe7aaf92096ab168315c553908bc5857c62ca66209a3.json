@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "content_hash": "c9d317dfe57701426846b67f0263680cfa2b095c3265186109dbe1a322839843",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "54074e258ff9ea75eec31b18a4b428f876e06a20eb078cf5749b9d71e445e139",
+    "title": "支持全双工视频的 GPT‑Live‑1.2",
+    "summary": "OpenAI 推出了支持全双工视频功能的 GPT‑Live‑1.2。"
+  }
+}

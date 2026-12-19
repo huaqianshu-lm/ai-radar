@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "content_hash": "fded2b7719910711c6f75e8ef8c13416aba9ec513283f4360ed70e45e9e04cd3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
+    "title": "最优秀的 Qwen4 适配器：用于各个推理级别的高效 Agent 代码编写的单一 LoRA 适配器",
+    "summary": "以 `high` 的思维思考，以 `low` 的成本消费。在 SWE-ben..."
+  }
+}

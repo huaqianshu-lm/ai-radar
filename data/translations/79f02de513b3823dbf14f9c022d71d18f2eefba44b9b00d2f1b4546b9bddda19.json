@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/qodo",
+  "content_hash": "065fbce30d3bbdefacdd39e637c62e4ccd059b92e05a2ce836f91502f8ff6682",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84",
+    "title": "Qodo 以 1.5 倍的速度进行代码审查，并减少 50% 的 token 消耗",
+    "summary": "相比 GPT-5.5，GPT-5.6 加快了审查速度并减少了 token 使用，而 GPT-6 将用户采纳的 Bug 发现比例提高了 20%。"
+  }
+}

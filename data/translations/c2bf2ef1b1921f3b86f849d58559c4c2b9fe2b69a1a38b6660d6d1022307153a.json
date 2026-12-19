@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/anthropics/rattle",
+  "content_hash": "ace018e2db0911413a645a698e4bd1784417b874a6a0c6c9ada8c2702626c069",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95",
+    "title": "Anthropic 的 Rattle 语言",
+    "summary": "Hacker News 讨论的 Anthropic 推出的 Rattle 编程语言项目。"
+  }
+}

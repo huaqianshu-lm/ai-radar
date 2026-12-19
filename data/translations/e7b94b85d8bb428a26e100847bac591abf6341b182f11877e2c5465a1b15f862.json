@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+  "content_hash": "8ac5e586b3d771abf630f54ce979e3708cd62b41a044e3bf07c6bb73a35bc5a0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e80cb4a54bf6eb104d1006f8d72d0ac5fb0ba16ca00dcfe200acc6b7643afc4c",
+    "title": "引用 Hang Xu 的观点",
+    "summary": "与以往从简单 MVP 到构建大型复杂产品的构建方法不同，AI 设计工具首先会涉及广泛且复杂的内容，因此需要设计..."
+  }
+}

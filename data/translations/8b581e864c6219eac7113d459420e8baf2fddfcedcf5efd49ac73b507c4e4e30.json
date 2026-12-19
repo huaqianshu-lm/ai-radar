@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/anthropics/claude-plugins-official",
+  "content_hash": "28defca7648d1112cedee3e37039a2410d620b75e3938429a782ede96f9d0367",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "02eab667df4489976a499bf550e4fab233b0ccde136fd84ec95a0f9994fd83af",
+    "title": "anthropics / claude-plugins-official：这是 Anthropic 官方管理的优质 Claude Code 插件目录，使用 Python 开发",
+    "summary": "这是 Anthropic 官方管理的优质 Claude Code 插件目录，使用 Python 开发。"
+  }
+}

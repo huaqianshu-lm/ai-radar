@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "content_hash": "48efdfb2286daf2854efdebcf0cc9d756b752c5c31c92a99f84f3b49809231f8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
+    "title": "Anthropic 扩展 AI 研究安全保障措施",
+    "summary": "作者：Sam McCandlish，联合创始人兼负责任扩展官。概述：我们正在扩大 Claude 在 AI 研究中应用的安全保障措施，从我们的..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+  "content_hash": "93fd23bb729157a035039476db9677ec10a863bc8f8d8860de8ef7d7454bc3c6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a1d5156aea52d709ab04dd666ff95beae32b85e855756e08e7712ce9886347df",
+    "title": "datasette-unsafe-root-for-all 0.1a0 软件发布",
+    "summary": "发布：datasette-unsafe-root-for-all 0.1a0。一个非常简单的 Datasette 插件 - 这是完整的实现：from datasette import hookimpl @ hookimpl def ac..."
+  }
+}

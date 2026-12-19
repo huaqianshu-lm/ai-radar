@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "content_hash": "7dec5436b6412464250425c213ceb28355af5a33ae6d98be8e8daee4101ae82c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+    "title": "我们在 ChatGPT 中构建 Intelligent UI 的过程",
+    "summary": "了解 OpenAI 如何利用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器在 ChatGPT 中构建 Intelligent UI。"
+  }
+}

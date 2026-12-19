@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50953555",
+  "content_hash": "804a7ee0148d00ecc80371bcd1f2681934ab6aeb003d8f49bac4ad5a183b1fbf",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c4aaff5c71984c387c3e3b99cabf70d66a25c2b6594870c078ffe6851bd7ba6b",
+    "title": "HN 问答：HN 上出现故意拼写错误？",
+    "summary": "讨论 Hacker News 上奇怪拼写错误和技术俚语增多的现象。"
+  }
+}

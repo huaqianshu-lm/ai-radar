@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/VBQVGKCTMHSFBN",
+  "content_hash": "48f58cd1cff161f4f0b272d2e8157f29a3c6939c331b9645533a0e6ee68d170f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0641d997054aacd49ceebf58afc86f95ad3b466dfee38edd9bf27bac38949886",
+    "title": "ProductHunt: Inflow AI — 将 AI 引入所有文本框以生成上下文感知的内容输出",
+    "summary": "Product Hunt 页面：https://www.producthunt.com/products/meridian-16"
+  }
+}

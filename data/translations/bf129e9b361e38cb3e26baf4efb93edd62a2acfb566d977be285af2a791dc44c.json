@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/faster-inference-with-etched",
+  "content_hash": "ae74ef3a5d371ad614a838886c92f5d1c7f5acec71a1ba0ac47b5815e3f5690b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183",
+    "title": "使用 Etched 从更好的模型迈向更快的推理",
+    "summary": "OpenAI 模型在 Etched 芯片上加速了推理。在 28 小时内，他们构建并优化了一个 Kimi-K3 内核，达到了其估计性能上限的 97%。"
+  }
+}

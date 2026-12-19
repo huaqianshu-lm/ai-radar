@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50950472",
+  "content_hash": "d9b0d1cd3e59caa3f9e8fc6dd0306a840adedd638065c3185923608613409ca8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "742a545ebc32d344ed1663379a5f7e02f6e478a3593e7fc57a211faaf6b87e50",
+    "title": "HN 问答：HN 是否应该有自己的 /meet 页面？",
+    "summary": "由 meet.hn 创建者发起的关于 Hacker News 社区见面页面的讨论。"
+  }
+}

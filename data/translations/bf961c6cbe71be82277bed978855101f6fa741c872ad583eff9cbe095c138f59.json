@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://hamel.dev/blog/posts/benchmarks",
+  "content_hash": "27d53bff472b1cd2339e08f92ef41265bb5d131f0e02f0ee2943a801cc3e7ca9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
+    "title": "谎言、该死的谎言与 AI 基准测试",
+    "summary": "Hacker News 讨论的一篇关于 AI 基准测试的文章，由 matt_d 撰写，原发布于 hamel.dev。"
+  }
+}

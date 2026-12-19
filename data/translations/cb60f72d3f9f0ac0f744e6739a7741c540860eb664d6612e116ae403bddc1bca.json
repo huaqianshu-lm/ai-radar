@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "content_hash": "12e7b20128a5c5389e1f7550a5b143e6cab1f7a9721e3e57c28cd4e5ebd8c734",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349",
+    "title": "小型财富管理公司如何应用 ChatGPT、Codex 和 dots",
+    "summary": "Abundance Wealth Counselors 利用人工智能来自动化文书工作、构建自定义工具，并在问题变成故障之前捕捉问题。"
+  }
+}

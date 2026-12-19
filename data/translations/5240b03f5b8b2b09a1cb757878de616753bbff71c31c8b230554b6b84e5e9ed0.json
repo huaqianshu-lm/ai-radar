@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://dev.meta.ai/models/muse-glimmer",
+  "content_hash": "332378a9bb3b84c3de4362b306ff255d4fd2f71441dbf0f1298536ce586f4100",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
+    "title": "Muse Glimmer 1.5：Meta AI 推出的 Muse Glimmer 1.5 模型及相关开源资源",
+    "summary": "Meta AI 推出的 Muse Glimmer 1.5 模型及相关开源资源。"
+  }
+}

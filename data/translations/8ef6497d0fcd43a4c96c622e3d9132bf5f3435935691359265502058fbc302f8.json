@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/NVIDIA/physicsnemo",
+  "content_hash": "30671daeddeb8d83eedd474d56a91c8785e9c179324b545f0af2012b6027fdbd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0db5fdc0d09905b1c2a328443de9940f4209e8160f6504da4c7c63445d3ec6b1",
+    "title": "NVIDIA / physicsnemo：PhysicsNeMo 是一个用于研究、实现、训练和部署最先进 Physics-AI 模型的开源 Python 框架",
+    "summary": "PhysicsNeMo 是一个用于研究、实现、训练和部署最先进 Physics-AI 模型的开源 Python 框架。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "content_hash": "791d4f0392e12f7fdb62ddc993f31c50f99cf0d5e2b3cd567b765c9acdccd508",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99",
+    "title": "使用 NVIDIA Nemotron 3.5 Transcribe 进行阿拉伯语 ASR：为什么 Prompt 语言很重要",
+    "summary": "使用 NVIDIA Nemotron 3.5 Transcribe 进行阿拉伯语 ASR：为什么 Prompt 语言很重要。如果 Prompt 已经写了“仅使用阿拉伯字母”，那么它..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+  "content_hash": "c47491f7fc7bf8b24cb783d081b0eacf14b940164edf599eb72f22951e1cc7dd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d93f4de4d095be2dfddaf0f77ecb9c04db07acf53c0b7c3302feec511f430cce",
+    "title": "ijson-pyodide 3.6.0.post1 软件发布",
+    "summary": "发布：ijson-pyodide 3.6.0.post1。另请参见前几天的 re2-pyodide - ijson Python 流式 JSON 解析器库尚没有 WebAssembly/Pyodide wh..."
+  }
+}

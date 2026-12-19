@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/databricks-unity-ontology",
+  "content_hash": "b98bd12104fdb789c0857e3a9d29a792fd7af9c07ee01be8f99a8aefa9f79ac7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6f199a33904490438d30f5d0fcce5c075786b0687bb2e26af8e8c97dbfc117e3",
+    "title": "上下文层之争：为什么 Databricks 将 Unity Ontology 开源",
+    "summary": "Databricks 继续通过开源 Unity Ontology（其 Genie 企业级 Agent 的上下文层）来发展其“Data + AI”平台。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/human-oversight-of-ai-research",
+  "content_hash": "d50c989d9e217b75b2d91140d2dfb07fc4aeef4a0f77bc7831d56ec689c39004",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+    "title": "保持关注：衡量人类对 Agent 媒介 AI 研究的监督",
+    "summary": "OpenAI 衡量了 AI 研究中的人类监督，追踪 Codex 在设计实验时所做的决策以及研究人员能够识别这些决策的频率。"
+  }
+}

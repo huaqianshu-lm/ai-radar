@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/PALLKZRNTPJNV4",
+  "content_hash": "5fe5448d22af8cb1f61893246ed5dc69608db12c7c79c6c43fa4a8de5c28ae5e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "de2b336266904395bf7ce8b619b36670a61eda8d7ba7c02dd5bb47a696eed83d",
+    "title": "Product Hunt：Dex Orchestration — 以 AI 代理的速度将分析投入生产",
+    "summary": "Dex Orchestration 旨在以极高的 AI 代理速度将数据分析部署到生产环境中。"
+  }
+}

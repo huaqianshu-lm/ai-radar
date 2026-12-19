@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/SESIOY7RPOW24J",
+  "content_hash": "8520c545fbea17bdd66c4ddc7646132fa29ad7a0dfbe1de482cff3181fc54d14",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "76c683cae0ca530e469abeb1b2f2d8e0f1c43fa622b20f418e604008f6b74d81",
+    "title": "Product Hunt：Habit Spatial — 在 3D CAD 和真实物理环境中训练 AI 的强化学习环境",
+    "summary": "Habit Spatial 是一个基于强化学习的环境，用于在 3D CAD 和真实物理世界上训练 AI。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+  "content_hash": "24d80f864c345e4a4853de44a1916ad059ead01dc5fab584723b15065e2a447f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "33c5e0af4795b598ac8596803f05c6067b701df1455993f17f99b7e5fbfebd9f",
+    "title": "搜索开放数据门户并将数据导入 Datasette",
+    "summary": "Datasette Advent 活动第 18 天推出两款新插件，其中 datasette-import-from-url 提供了相关导入功能。"
+  }
+}

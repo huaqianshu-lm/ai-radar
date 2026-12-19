@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+  "content_hash": "055c9972f969fde2086bcb16394b9d467d92f26cd0a334f1be12b4d1208809d8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "dfed14ff9fe8d32fd88410bc3bbd37d973fc4f95c64862ccc0a3454dcbb25270",
+    "title": "datasette-open-data-search 0.1a0 软件发布",
+    "summary": "发布：datasette-open-data-search 0.1a0。今天降临日视频中展示的两个新插件之一。标签：datasette"
+  }
+}

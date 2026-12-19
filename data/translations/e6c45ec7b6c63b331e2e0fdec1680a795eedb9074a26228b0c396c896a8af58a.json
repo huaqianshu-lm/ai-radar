@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/HKUDS/Vibe-Trading",
+  "content_hash": "3aa5299a36493e15b325cb38c24e4fea61f507771ddfcab38375e6d67885f2e6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1b56cc9447a6475c09dfd2aa6b40c17cf1d2751dd6372dd209321bdcdc9a208a",
+    "title": "HKUDS / Vibe-Trading：Vibe-Trading: Your Personal Trading Agent 是一个使用 Python 开发的个人交易 Agent 项目",
+    "summary": "Vibe-Trading: Your Personal Trading Agent 是一个使用 Python 开发的个人交易 Agent 项目。"
+  }
+}

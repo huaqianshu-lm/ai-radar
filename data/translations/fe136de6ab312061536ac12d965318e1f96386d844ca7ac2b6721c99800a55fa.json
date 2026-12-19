@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-18",
+  "content_hash": "c2f2d5b60b3a3fdca5d4ee60d4c19a204f0cc7864f061fa32f3a2f565c72fa5c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4e1c6a315b1b4ae03dac6306d56da2b88679aec66a57c183e4cd8a091c0cf618",
+    "title": "Mistral 5 🚀、Inkling Interaction 👀、Perplexity for Engineering 3：如果你经常使用终端，Prompt 往往是耗时最长部分",
+    "summary": "如果你经常使用终端，Prompt 往往是耗时最长部分。你知道 Agent 需要什么：哪些文件、哪里出错了、什么不能动。把这些全打出来需要更长时间..."
+  }
+}

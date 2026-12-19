@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+  "content_hash": "e43082b7f573279f95519f23799de60c83c4d72bc456b140abd3a47e0b9e55bc",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b57b68ee5697aa9b19bb75e9d57b66f694d368d94a48b5ba387a4e9df308beb6",
+    "title": "Anthropic 经过验证的 Rattle 解析器中的三个 Bug",
+    "summary": "一篇分析 Anthropic 经验证的 Rattle 解析器中存在三个 Bug 的技术博客文章。"
+  }
+}

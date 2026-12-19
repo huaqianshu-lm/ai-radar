@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/timschneeb/awesome-shizuku",
+  "content_hash": "4233cfed3f851f1aa360d627f47fd886f08277fee13aa1c8c06accb08a441887",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cacc26863b31b8533f1055f563a3f22fed18a306be37ddd50a80821a8a8698c6",
+    "title": "timschneeb / awesome-shizuku：精选了大量使用 Shizuku 的优质 Android 应用列表，使用 Python 开发",
+    "summary": "精选了大量使用 Shizuku 的优质 Android 应用列表，使用 Python 开发。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+  "content_hash": "e71181947b155ba1c13fe50a01357044a13ae6b964bc334363dafa90bb220988",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b08a8c21b977119f13b6e3adeb2244fb3564cb9ad57e381b30767482971f1f0d",
+    "title": "llm-openai-via-codex 0.1a1 软件发布",
+    "summary": "发布：llm-openai-via-codex 0.1a1。我修复了此插件，以兼容最新的 LLM 版本。它使用你现有的 OpenAI Codex/ChatGPT 会话来提供..."
+  }
+}

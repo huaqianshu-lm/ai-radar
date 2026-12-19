@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/LPDUAT3FI4CX47",
+  "content_hash": "12f30dad19ba8207678bc2a32d942bdf8fc3589b4c8582ab2d2421c5970326a9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e90ad5ed4c1c4beab75186af7fc32878c6d9dd6b71d9b9708b92ff36d56019d2",
+    "title": "Product Hunt：Copostr — 通过一次 AI 采访安排大量内容",
+    "summary": "Copostr 允许用户通过单次 AI 采访来规划和安排大量的内容发布。"
+  }
+}

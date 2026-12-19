@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50954030",
+  "content_hash": "b05ea5e6ab4cee5b41ccc31cdfb880389dc9eec5a9747ae30bdde90e268ddd9f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ac559db927eedc16d213e62c782c1d9632dc1383332e511cb86059bf2fcc8b6f",
+    "title": "HN 问答：在 AI 时代开源许可证还有什么意义？",
+    "summary": "探讨当每个人都在使用 AI 且各大实验室都在使用代码时，开源许可证（LICENCE）的现实意义。"
+  }
+}
