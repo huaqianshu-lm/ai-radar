@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "5232879038119e5daf1cea5da747152ebf5fd117959d59aecaae6299dca923ae",
+      "title": "Anthropic 公告",
+      "summary": "Anthropic 发布公告介绍 Claude Conjectures，其科学家一直与 Claude 合作在公开科学数据中搜索值得关注的内容。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-20T01:43:09Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+      "id": "34e35f141d9f4f9599b0acd747bc24179f45bbe19807fb18d8aacb2f15bca4a8",
+      "title": "AINews：OpenAI、Google 与 Thinking Machines 推出实时交互模型",
+      "summary": "2026年12月18日消息，OpenAI、Google 和 Thinking Machines 在三天内发布了三个实时交互模型，成本极低，此外还包含 Atlassian CEO 的播客。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-19T06:17:33Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+      "id": "c67c8d9b0a496c7d00c29cc2e726c260e987957006dfe4409227251edb4e662b",
+      "title": "引用 Maciej Cegłowski 的观点",
+      "summary": "在工作中实际使用 AI 编程助手的人与仅在文本中与其交互的人之间，存在着明显的态度分歧。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-19T21:53:24Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    },
+    {
+      "id": "09f4f39bbaa4d32cc99b1aefd4c78053e4b84f53c859f410a2ad401456d47fd1",
+      "title": "datasette.io 构建原理揭秘",
+      "summary": "探讨 datasette.io 以及 Datasette 倒计时日历如何基于 Datasette 构建的幕后花絮（Advent Day 19）。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-19T23:56:01Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+    },
+    {
+      "id": "89a0e1bad7861b41c47b892491cc1750195748c8b7321858cdbbff2b8d185aaa",
+      "title": "FlashML-org / FreeToken：FreeToken 将数据中心规模的模型服务带到您的桌面，让您能够本地、快速且高效地运行海量模型",
+      "summary": "FreeToken 将数据中心规模的模型服务带到您的桌面，让您能够本地、快速且高效地运行海量模型。使用 Python 语言开发。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-20T01:43:09Z",
+      "time_type": "fetched",
+      "url": "https://github.com/FlashML-org/FreeToken"
+    },
+    {
+      "id": "fae31da6c227cfdebdce06bd613e3a45a6c86691d33e1e1f0796cc3d118c870d",
+      "title": "Shubhamsaboo / awesome-llm-apps：包含 100 多个 AI 智能体、智能体技能和 RAG 应用的免费开源项目",
+      "summary": "包含 100 多个 AI 智能体、智能体技能和 RAG 应用的免费开源项目。使用 Python 语言，今日新增 111 个星标。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-20T01:43:09Z",
+      "time_type": "fetched",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+    },
+    {
+      "id": "452fe1df5748e421299195f614952038b40a5bf93784ba0d2a5e1aa28e8c2a34",
+      "title": "google / GNM：一个参数化人体模型和感知堆栈的开源生态系统，从 GNM Head 开始",
+      "summary": "一个参数化人体模型和感知堆栈的开源生态系统，从 GNM Head 开始。使用 Python 语言开发。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-20T01:43:09Z",
+      "time_type": "fetched",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "id": "f3d50a9904828c4ff4c9fba89a53e6c985eaea9253e045df9210067156e1bd47",
+      "title": "openbq-org / OpenBB：面向分析师、量化投资人员和 AI 代理的开放数据平台",
+      "summary": "面向分析师、量化投资人员和 AI 代理的开放数据平台。使用 Python 语言开发。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-20T01:43:09Z",
+      "time_type": "fetched",
+      "url": "https://github.com/openbq-org/OpenBB"
+    },
+    {
+      "id": "e8a7d399fdede5110e41d8675cf8abf16fcd4bc1d0cc2521062834d6cf3f3936",
+      "title": "sickn33 / agentic-awesome-skills：为 Claude Code、Codex、Cursor 和 Gemini CLI 提供 3823+ 个可重用的 AI 代理技能",
+      "summary": "为 Claude Code、Codex、Cursor 和 Gemini CLI 提供 3823+ 个可重用的 AI 代理技能。AAS Core 增加了本地目录发现、代理自主选择和计划预览功能。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-20T01:43:09Z",
+      "time_type": "fetched",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "id": "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
+      "title": "Hacker News 问答：如何帮助改进开源模型？",
+      "summary": "作者 qwertyforce 在 Hacker News 发帖，在 Anthropic 对预训练研究实施限制之后，探讨如何为开源模型贡献力量。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T03:07:18Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=50960937"
+    },
+    {
+      "id": "5e63ddd64ea6a6dd7f0b0cce0c5fe1528e939dd0c5f16abce64695bad99ef745",
+      "title": "Anthropic 正在成为科学自由的最大威胁之一",
+      "summary": "Hacker News 上关于 Anthropic 相关政策与科学自由讨论的热门文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T14:06:24Z",
+      "time_type": "published",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+      "id": "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
+      "title": "MIT + NO CLAUDE 许可证 (MITNC-1.0)",
+      "summary": "Hacker News 上关于带有限制条款的开源许可证（MITNC-1.0）的讨论。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T16:14:51Z",
+      "time_type": "published",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "id": "c12de907679754cda6273853c0e8844d7e6006548c0f5f1ac6037e54686cdb53",
+      "title": "Manifold 开源 Chicane 以防御 AI 驱动的攻击",
+      "summary": "Manifold 安全团队开源了网页诱饵工具 Chicane，旨在帮助防御由 AI 驱动的网络攻击。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T17:41:33Z",
+      "time_type": "published",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+    },
+    {
+      "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+      "title": "Hacker News 告知：Opus 5.5 拒绝处理任何“生物学相关”代码",
+      "summary": "一名生物医学研究领域的博士后发帖称，其所在计算生物学研究小组使用的 Opus 5.5 模型拒绝处理生物学相关代码。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T18:29:30Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "id": "db679f147341e51785c741858a431839ab2321513faf114437b4d7ef404631fc",
+      "title": "Hacker News 告知：LinkedIn 正诉诸欺诈手段销售高级会员",
+      "summary": "一位提供服务的用户在 Hacker News 发帖，反映 LinkedIn 在推广其高级会员服务时存在欺诈行为。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T19:18:21Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=50968901"
+    },
+    {
+      "id": "edbf63b3fd038522fdde934e5e819d2b835d4815a8046cbc28e9b4906f5f45c2",
+      "title": "SSHush – 具备策略感知的 SSH 代理",
+      "summary": "介绍 SSHush 这一款支持策略感知的 SSH 代理工具。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T22:27:57Z",
+      "time_type": "published",
+      "url": "https://sshu.sh/"
+    },
+    {
+      "id": "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382",
+      "title": "不要支付昂贵的 Claude API 费用",
+      "summary": "Hacker News 上讨论如何避免支付高昂 Claude API 费用的文章与心得。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-19T22:47:07Z",
+      "time_type": "published",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+      "id": "f72147a67eb0728141af48c8ac0c2c0507d02b6bfb5e310935b7c3e3c3329995",
+      "title": "OpenAI 关于有理数域上椭圆曲线 BSD 猜想秩的证明",
+      "summary": "OpenAI 在 GitHub 上公开的关于有理数域上椭圆曲线 Birch and Swinnerton-Dyer 秩猜想的证明预印本。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-20T01:22:26Z",
+      "time_type": "published",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+    },
+    {
+      "id": "3dd6f941ec43ead41b4b6221a65d0d96bc39b14fecbe00625f0ab5ee604cf46c",
+      "title": "Product Hunt：Agentrail — 面向 AI 代理用户的分析、评估与网关平台",
+      "summary": "Agentrail 入选 Product Hunt，为 AI 代理用户提供分析、评估和网关服务。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RA7L5PIWUHNREN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "22e10afe7372dd57b0a74429578fee04c4b85c51d05dd6736bf86053f199e713",
+      "title": "Product Hunt：Botato — 将您的 AI 代理（如 Instinct、Hermes 等）带入会议",
+      "summary": "Botato 入选 Product Hunt，允许用户将 Instinct、Hermes 等各类 AI 代理带入会议中。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "feaf76fc6478f1d49ced4233ac086bb94617b323aa6a1d4f59d551e2662e8946",
+      "title": "Product Hunt：DeepSeek-V4.1-Flash-1214 — 支持并行工具执行的 1M 上下文开源权重模型",
+      "summary": "DeepSeek-V4.1-Flash-1214 入选 Product Hunt，这是一个拥有 1M 上下文窗口并支持并行工具执行的开源权重模型。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/S4H6PINQWWITQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "d94b0ce841307800912fc3a89746803229731b051534f7331732e951ca66e2f9",
+      "title": "Product Hunt: ElevenLabs Voice Changer v2 — 转换声音同时保留情感与节奏",
+      "summary": "ElevenLabs Voice Changer v2 Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/22PFL3SDBQIGZI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "6e2ff041f358c12142e9918a833fe8c86b73a00f960549479c4802c2a1ad6843",
+      "title": "ProductHunt: Helix GTM — 将每个 GTM 任务转化为 AI 工具",
+      "summary": "Helix GTM Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "1420f81bb6f2754ce5cc3c5eded310783147b3ad333dd2f3630a0cf6d2738da4",
+      "title": "Product Hunt: HeyGen Identity Vault — 保护您的肖像免受未经授权的 AI 头像创建",
+      "summary": "HeyGen Identity Vault Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/DVIZK6X4PWV55A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "41dcf73a69c0a7f89d8d15c1a59842b2c597d1385f2a088166e114feb0ee08da",
+      "title": "Product Hunt: Muse Realtime Voice — Meta 的实时语音模型，拥有 200 多个预设声音",
+      "summary": "Muse Realtime Voice Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/H2F5BFQBWOPGZ5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "4493d7032aac655f84ae62d9c69a90414ca204f4a1b7736e67f4afb9a0a7082d",
+      "title": "Product Hunt: Once UI 3.x — 供 AI agent 编写、检查和运行的设计系统",
+      "summary": "Once UI 3.x Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/3KBQHG74MYPXCS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "f8dfc4f6b568db796f800c721d405c7a418fb2e9abaf0dc8fa83fa953bfd7cb1",
+      "title": "Product Hunt: Perplexity for Engineering — 可在任务中途切换模型的编程 agent",
+      "summary": "Perplexity for Engineering Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/C6CLB5G33G6D5N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "ca51e61320c41921329476890034db69e8b1330aed44783ce45e6f37d78885e1",
+      "title": "Product Hunt: polystatus.dev — 几秒钟内为您的网站创建免费状态页",
+      "summary": "polystatus.dev Product Hunt 页面链接。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-19T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
