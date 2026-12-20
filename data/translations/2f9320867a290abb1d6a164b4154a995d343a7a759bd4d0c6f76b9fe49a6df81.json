@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+  "content_hash": "c71f0f254f4c75f5c0bf632272eecc674cc5c5c160c408ffe04229839211067e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "09f4f39bbaa4d32cc99b1aefd4c78053e4b84f53c859f410a2ad401456d47fd1",
+    "title": "datasette.io 构建原理揭秘",
+    "summary": "探讨 datasette.io 以及 Datasette 倒计时日历如何基于 Datasette 构建的幕后花絮（Advent Day 19）。"
+  }
+}

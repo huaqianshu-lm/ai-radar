@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/RA7L5PIWUHNREN",
+  "content_hash": "4d77e3ffa4f2b6ad0a67a30ebd7f7401b6e3d2b4845dd85c1aa00437f027d181",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3dd6f941ec43ead41b4b6221a65d0d96bc39b14fecbe00625f0ab5ee604cf46c",
+    "title": "Product Hunt：Agentrail — 面向 AI 代理用户的分析、评估与网关平台",
+    "summary": "Agentrail 入选 Product Hunt，为 AI 代理用户提供分析、评估和网关服务。"
+  }
+}

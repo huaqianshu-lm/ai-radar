@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/the-shop/mitnc",
+  "content_hash": "6484e6313a4e0fc8e0cb3d46aa08d72c9a2a70daddad898c404472581f074e67",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
+    "title": "MIT + NO CLAUDE 许可证 (MITNC-1.0)",
+    "summary": "Hacker News 上关于带有限制条款的开源许可证（MITNC-1.0）的讨论。"
+  }
+}

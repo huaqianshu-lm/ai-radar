@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57",
+  "content_hash": "1fadc26f497e33f652a95df42d8abdf6840bab2d8e4aa31749e04b06317426b6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "22e10afe7372dd57b0a74429578fee04c4b85c51d05dd6736bf86053f199e713",
+    "title": "Product Hunt：Botato — 将您的 AI 代理（如 Instinct、Hermes 等）带入会议",
+    "summary": "Botato 入选 Product Hunt，允许用户将 Instinct、Hermes 等各类 AI 代理带入会议中。"
+  }
+}

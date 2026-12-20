@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/ainews-gpt-live-1-2",
+  "content_hash": "4060c478960227c12cdcccf64d5b6510bd9a41207cf8ec0c60783682ea187eda",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "34e35f141d9f4f9599b0acd747bc24179f45bbe19807fb18d8aacb2f15bca4a8",
+    "title": "AINews：OpenAI、Google 与 Thinking Machines 推出实时交互模型",
+    "summary": "2026年12月18日消息，OpenAI、Google 和 Thinking Machines 在三天内发布了三个实时交互模型，成本极低，此外还包含 Atlassian CEO 的播客。"
+  }
+}

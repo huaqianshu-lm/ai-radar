@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50960937",
+  "content_hash": "75243111214900f74932c827f95a7736704d5f5a281bfbb8fe6ec39d900946e3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
+    "title": "Hacker News 问答：如何帮助改进开源模型？",
+    "summary": "作者 qwertyforce 在 Hacker News 发帖，在 Anthropic 对预训练研究实施限制之后，探讨如何为开源模型贡献力量。"
+  }
+}

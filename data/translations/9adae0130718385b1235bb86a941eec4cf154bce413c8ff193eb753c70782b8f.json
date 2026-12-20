@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+  "content_hash": "7e185ce14c0172b25f91c2bdc6fa50580fd74ad5091ab81edee3babb53bae5d0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f72147a67eb0728141af48c8ac0c2c0507d02b6bfb5e310935b7c3e3c3329995",
+    "title": "OpenAI 关于有理数域上椭圆曲线 BSD 猜想秩的证明",
+    "summary": "OpenAI 在 GitHub 上公开的关于有理数域上椭圆曲线 Birch and Swinnerton-Dyer 秩猜想的证明预印本。"
+  }
+}

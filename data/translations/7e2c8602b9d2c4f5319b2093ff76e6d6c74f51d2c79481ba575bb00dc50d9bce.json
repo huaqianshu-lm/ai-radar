@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50968901",
+  "content_hash": "c5ac51ddc05425a12847b141742d02db86af84d2023dedb06d68ff97d86350cb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "db679f147341e51785c741858a431839ab2321513faf114437b4d7ef404631fc",
+    "title": "Hacker News 告知：LinkedIn 正诉诸欺诈手段销售高级会员",
+    "summary": "一位提供服务的用户在 Hacker News 发帖，反映 LinkedIn 在推广其高级会员服务时存在欺诈行为。"
+  }
+}

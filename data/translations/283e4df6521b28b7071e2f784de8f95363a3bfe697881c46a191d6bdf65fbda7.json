@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+  "content_hash": "adfc3b46e04db6a69660f562ec20ea9259d6da234f4efffff01785f74f612e07",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c12de907679754cda6273853c0e8844d7e6006548c0f5f1ac6037e54686cdb53",
+    "title": "Manifold 开源 Chicane 以防御 AI 驱动的攻击",
+    "summary": "Manifold 安全团队开源了网页诱饵工具 Chicane，旨在帮助防御由 AI 驱动的网络攻击。"
+  }
+}

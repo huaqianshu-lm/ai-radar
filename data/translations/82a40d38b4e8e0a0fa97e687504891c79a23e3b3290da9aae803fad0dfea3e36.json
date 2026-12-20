@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openbq-org/OpenBB",
+  "content_hash": "055f79033b02a1a93f1cbaeca96beaa0ab0af65955d0609fef93cdc9a3cecd84",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f3d50a9904828c4ff4c9fba89a53e6c985eaea9253e045df9210067156e1bd47",
+    "title": "openbq-org / OpenBB：面向分析师、量化投资人员和 AI 代理的开放数据平台",
+    "summary": "面向分析师、量化投资人员和 AI 代理的开放数据平台。使用 Python 语言开发。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/S4H6PINQWWITQP",
+  "content_hash": "f7db43738a061d372b9ac21d6972b472c4552ef3d50d00b5b7d64aaed49d4403",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "feaf76fc6478f1d49ced4233ac086bb94617b323aa6a1d4f59d551e2662e8946",
+    "title": "Product Hunt：DeepSeek-V4.1-Flash-1214 — 支持并行工具执行的 1M 上下文开源权重模型",
+    "summary": "DeepSeek-V4.1-Flash-1214 入选 Product Hunt，这是一个拥有 1M 上下文窗口并支持并行工具执行的开源权重模型。"
+  }
+}

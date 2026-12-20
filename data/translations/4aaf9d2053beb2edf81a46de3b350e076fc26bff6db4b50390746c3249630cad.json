@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=50968353",
+  "content_hash": "715bdfcca3e23c13cee581dce11e208f52adf4d2dc880d2ac61bed07c51af60f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+    "title": "Hacker News 告知：Opus 5.5 拒绝处理任何“生物学相关”代码",
+    "summary": "一名生物医学研究领域的博士后发帖称，其所在计算生物学研究小组使用的 Opus 5.5 模型拒绝处理生物学相关代码。"
+  }
+}

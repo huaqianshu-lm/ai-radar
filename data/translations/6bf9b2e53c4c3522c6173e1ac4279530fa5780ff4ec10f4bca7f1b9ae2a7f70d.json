@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/announcements",
+  "content_hash": "58eb7507cf52460a49059d664061af3db3b887f6ed6f7b8c46139a57054ccb75",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5232879038119e5daf1cea5da747152ebf5fd117959d59aecaae6299dca923ae",
+    "title": "Anthropic 公告",
+    "summary": "Anthropic 发布公告介绍 Claude Conjectures，其科学家一直与 Claude 合作在公开科学数据中搜索值得关注的内容。"
+  }
+}

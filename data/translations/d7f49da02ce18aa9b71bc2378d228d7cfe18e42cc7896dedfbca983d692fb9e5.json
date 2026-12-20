@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+  "content_hash": "4380148c92cf040e504db5c2dae6e2f8c45c586de9addb8e0ea3add48566655c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c67c8d9b0a496c7d00c29cc2e726c260e987957006dfe4409227251edb4e662b",
+    "title": "引用 Maciej Cegłowski 的观点",
+    "summary": "在工作中实际使用 AI 编程助手的人与仅在文本中与其交互的人之间，存在着明显的态度分歧。"
+  }
+}

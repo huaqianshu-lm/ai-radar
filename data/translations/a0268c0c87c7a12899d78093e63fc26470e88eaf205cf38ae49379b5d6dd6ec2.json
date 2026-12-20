@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/sickn33/agentic-awesome-skills",
+  "content_hash": "e2aac28ed4c6b41ddd7f538c9e4021d566d391dd6c93a867bcf142daca2d19e6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e8a7d399fdede5110e41d8675cf8abf16fcd4bc1d0cc2521062834d6cf3f3936",
+    "title": "sickn33 / agentic-awesome-skills：为 Claude Code、Codex、Cursor 和 Gemini CLI 提供 3823+ 个可重用的 AI 代理技能",
+    "summary": "为 Claude Code、Codex、Cursor 和 Gemini CLI 提供 3823+ 个可重用的 AI 代理技能。AAS Core 增加了本地目录发现、代理自主选择和计划预览功能。"
+  }
+}

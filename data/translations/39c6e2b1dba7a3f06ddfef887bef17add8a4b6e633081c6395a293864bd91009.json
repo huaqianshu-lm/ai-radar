@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/google/GNM",
+  "content_hash": "bcf241e7bbe983f294de4e4d0f85bd9479f9525f862ece526757aba8d3a87710",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "452fe1df5748e421299195f614952038b40a5bf93784ba0d2a5e1aa28e8c2a34",
+    "title": "google / GNM：一个参数化人体模型和感知堆栈的开源生态系统，从 GNM Head 开始",
+    "summary": "一个参数化人体模型和感知堆栈的开源生态系统，从 GNM Head 开始。使用 Python 语言开发。"
+  }
+}

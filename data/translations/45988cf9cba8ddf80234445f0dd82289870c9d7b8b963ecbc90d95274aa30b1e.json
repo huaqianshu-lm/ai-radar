@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "content_hash": "dcd6352d646cbd6bbc19e0869b0b110b4d0d1eaf2bc43fa584172c449a0c7b0a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382",
+    "title": "不要支付昂贵的 Claude API 费用",
+    "summary": "Hacker News 上讨论如何避免支付高昂 Claude API 费用的文章与心得。"
+  }
+}
