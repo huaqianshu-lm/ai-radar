@@ -1,285 +1,275 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "id": "5232879038119e5daf1cea5da747152ebf5fd117959d59aecaae6299dca923ae",
-      "title": "Anthropic 公告",
-      "summary": "Anthropic 发布公告介绍 Claude Conjectures，其科学家一直与 Claude 合作在公开科学数据中搜索值得关注的内容。",
+      "id": "5bd02a39074589ea287cbb3366029f6e2bf7736e86fb59723fcd5e861472d65a",
+      "title": "在 Mistral Studio 中构建企业级 Agent、工作流与应用",
+      "summary": "Studio # Le Chonk 提供核心智能。Studio 将其投入实际应用。Mistral Large 4 (Le Chonk) 摘要增强了企业级 AI 的高级编码与网络安全能力...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-12-21T01:52:54Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/build-with-studio"
+    },
+    {
+      "id": "71c778fc837a506c9836bf32924bf0ed0f9274d66ad7a553f4d7959ac5c03868",
+      "title": "Anthropic 功能特性",
+      "summary": "新闻特性 3 篇文章 最新的标题 描述 日期 形势报告：一种罕见的埃博拉病毒株正在刚果民主共和国传播，目前尚无确定的疫苗。全球...",
       "source": "Anthropic News",
       "source_type": "official",
-      "display_time": "2026-12-20T01:43:09Z",
+      "display_time": "2026-12-21T01:52:54Z",
       "time_type": "fetched",
-      "url": "https://www.anthropic.com/news/announcements"
+      "url": "https://www.anthropic.com/news/features"
     },
     {
-      "id": "34e35f141d9f4f9599b0acd747bc24179f45bbe19807fb18d8aacb2f15bca4a8",
-      "title": "AINews：OpenAI、Google 与 Thinking Machines 推出实时交互模型",
-      "summary": "2026年12月18日消息，OpenAI、Google 和 Thinking Machines 在三天内发布了三个实时交互模型，成本极低，此外还包含 Atlassian CEO 的播客。",
-      "source": "Latent Space",
-      "source_type": "developer",
-      "display_time": "2026-12-19T06:17:33Z",
-      "time_type": "published",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+      "id": "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
+      "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+      "summary": "在最近几个月测试未发布模型期间，Anthropic 和 OpenAI 的研究人员分别发现了一些保护...的密码学技术的弱点。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-21T01:52:54Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "id": "c67c8d9b0a496c7d00c29cc2e726c260e987957006dfe4409227251edb4e662b",
-      "title": "引用 Maciej Cegłowski 的观点",
-      "summary": "在工作中实际使用 AI 编程助手的人与仅在文本中与其交互的人之间，存在着明显的态度分歧。",
+      "id": "e006ff0f05c8082c611505f414fd8aa5dd7b72efb69fa01459b8ae15a4985ae7",
+      "title": "<datasette-lite> Web 组件 (Datasette Advent 第 20 天)",
+      "summary": "<datasette-lite> Web 组件使用 Pyodide 和 WebAssembly 在浏览器中完全运行 Datasette — 详情参见...",
       "source": "Simon Willison",
       "source_type": "developer",
-      "display_time": "2026-12-19T21:53:24Z",
+      "display_time": "2026-12-20T22:50:17Z",
       "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
     },
     {
-      "id": "09f4f39bbaa4d32cc99b1aefd4c78053e4b84f53c859f410a2ad401456d47fd1",
-      "title": "datasette.io 构建原理揭秘",
-      "summary": "探讨 datasette.io 以及 Datasette 倒计时日历如何基于 Datasette 构建的幕后花絮（Advent Day 19）。",
-      "source": "Simon Willison",
-      "source_type": "developer",
-      "display_time": "2026-12-19T23:56:01Z",
-      "time_type": "published",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
-    },
-    {
-      "id": "89a0e1bad7861b41c47b892491cc1750195748c8b7321858cdbbff2b8d185aaa",
-      "title": "FlashML-org / FreeToken：FreeToken 将数据中心规模的模型服务带到您的桌面，让您能够本地、快速且高效地运行海量模型",
-      "summary": "FreeToken 将数据中心规模的模型服务带到您的桌面，让您能够本地、快速且高效地运行海量模型。使用 Python 语言开发。",
+      "id": "260a41dc64951ed41f62ad025cf810c6a11a8818cef0279faa533aa52dff3091",
+      "title": "SnailSploit / Claude-Red：claude-red 是一个为 Claude 技能系统设计的精选红蓝对抗（攻击性安全）技能库",
+      "summary": "claude-red 是一个为 Claude 技能系统设计的精选红蓝对抗（攻击性安全）技能库。每个技能都是一个结构化的 SKILL.md 文件，用于引导 Claude...",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-20T01:43:09Z",
+      "display_time": "2026-12-21T01:52:54Z",
       "time_type": "fetched",
-      "url": "https://github.com/FlashML-org/FreeToken"
+      "url": "https://github.com/SnailSploit/Claude-Red"
     },
     {
-      "id": "fae31da6c227cfdebdce06bd613e3a45a6c86691d33e1e1f0796cc3d118c870d",
-      "title": "Shubhamsaboo / awesome-llm-apps：包含 100 多个 AI 智能体、智能体技能和 RAG 应用的免费开源项目",
-      "summary": "包含 100 多个 AI 智能体、智能体技能和 RAG 应用的免费开源项目。使用 Python 语言，今日新增 111 个星标。",
+      "id": "da8ac24508773f981b8dc46415d547291f5f262d66f4b472b8efbe0f9668e211",
+      "title": "debpalash / VoiceStudio：VoiceStudio 是一个开源、完全本地化的 ElevenLabs 替代方案——集成了声音克隆、声音设计、视频配音、听写、转录和有声书创作等功能...",
+      "summary": "VoiceStudio 是一个开源、完全本地化的 ElevenLabs 替代方案——集成了声音克隆、声音设计、视频配音、听写、转录和有声书创作等功能...",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-20T01:43:09Z",
+      "display_time": "2026-12-21T01:52:54Z",
       "time_type": "fetched",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+      "url": "https://github.com/debpalash/VoiceStudio"
     },
     {
-      "id": "452fe1df5748e421299195f614952038b40a5bf93784ba0d2a5e1aa28e8c2a34",
-      "title": "google / GNM：一个参数化人体模型和感知堆栈的开源生态系统，从 GNM Head 开始",
-      "summary": "一个参数化人体模型和感知堆栈的开源生态系统，从 GNM Head 开始。使用 Python 语言开发。",
+      "id": "7c297d14c8b362d966500316e58ce34f6ab8db7efc053c6626c54feb5ba5548c",
+      "title": "kalil0321 / reverse-api-engineer：将任意网站逆向工程为类型化的 API 客户端",
+      "summary": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。- 语言：Python - 今日获得 277 星标",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-20T01:43:09Z",
+      "display_time": "2026-12-21T01:52:54Z",
       "time_type": "fetched",
-      "url": "https://github.com/google/GNM"
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
-      "id": "f3d50a9904828c4ff4c9fba89a53e6c985eaea9253e045df9210067156e1bd47",
-      "title": "openbq-org / OpenBB：面向分析师、量化投资人员和 AI 代理的开放数据平台",
-      "summary": "面向分析师、量化投资人员和 AI 代理的开放数据平台。使用 Python 语言开发。",
+      "id": "f45867b00b73112257bf8c35a743d36edf902eea144cc6c82073c1fe223e2b97",
+      "title": "livekit / agents：用于构建实时语音 AI Agent 的框架 🤖🎙️📹 - 语言：Python - 今日获得 81 星标",
+      "summary": "用于构建实时语音 AI Agent 的框架 🤖🎙️📹 - 语言：Python - 今日获得 81 星标",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-20T01:43:09Z",
+      "display_time": "2026-12-21T01:52:54Z",
       "time_type": "fetched",
-      "url": "https://github.com/openbq-org/OpenBB"
+      "url": "https://github.com/livekit/agents"
     },
     {
-      "id": "e8a7d399fdede5110e41d8675cf8abf16fcd4bc1d0cc2521062834d6cf3f3936",
-      "title": "sickn33 / agentic-awesome-skills：为 Claude Code、Codex、Cursor 和 Gemini CLI 提供 3823+ 个可重用的 AI 代理技能",
-      "summary": "为 Claude Code、Codex、Cursor 和 Gemini CLI 提供 3823+ 个可重用的 AI 代理技能。AAS Core 增加了本地目录发现、代理自主选择和计划预览功能。",
+      "id": "bf36fcc7f588336b6775d05fbbd49a4c2989c0f58bae6341d3bebd996232aeb3",
+      "title": "pytest-dev / pytest：pytest 框架使编写小型测试变得容易，同时可扩展以支持复杂的集成测试 - 语言：Python - 今日获得 28 星标",
+      "summary": "pytest 框架使编写小型测试变得容易，同时可扩展以支持复杂的集成测试 - 语言：Python - 今日获得 28 星标",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-20T01:43:09Z",
+      "display_time": "2026-12-21T01:52:54Z",
       "time_type": "fetched",
-      "url": "https://github.com/sickn33/agentic-awesome-skills"
+      "url": "https://github.com/pytest-dev/pytest"
     },
     {
-      "id": "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
-      "title": "Hacker News 问答：如何帮助改进开源模型？",
-      "summary": "作者 qwertyforce 在 Hacker News 发帖，在 Anthropic 对预训练研究实施限制之后，探讨如何为开源模型贡献力量。",
+      "id": "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8",
+      "title": "关于有理数域上椭圆曲线的 Birch 和 Swinnerton-Dyer 秩猜想",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50972208 原文链接：https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture 作者：aghuan...",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T03:07:18Z",
+      "display_time": "2026-12-20T00:59:15Z",
       "time_type": "published",
-      "url": "https://news.ycombinator.com/item?id=50960937"
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
     },
     {
-      "id": "5e63ddd64ea6a6dd7f0b0cce0c5fe1528e939dd0c5f16abce64695bad99ef745",
-      "title": "Anthropic 正在成为科学自由的最大威胁之一",
-      "summary": "Hacker News 上关于 Anthropic 相关政策与科学自由讨论的热门文章。",
+      "id": "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
+      "title": "从你的网站中屏蔽 Anthropic 流量",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50976255 原文链接：https://github.com/LEXUGE/robotic 作者：ashbreaker 得分：1396",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T14:06:24Z",
+      "display_time": "2026-12-20T12:37:23Z",
       "time_type": "published",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+      "url": "https://github.com/LEXUGE/robotic"
     },
     {
-      "id": "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
-      "title": "MIT + NO CLAUDE 许可证 (MITNC-1.0)",
-      "summary": "Hacker News 上关于带有限制条款的开源许可证（MITNC-1.0）的讨论。",
+      "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
+      "title": "3FS: 高性能分布式文件系统",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50979897 原文链接：https://github.com/deepseek-ai/3fs 作者：anigbrowl 得分：254",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T16:14:51Z",
+      "display_time": "2026-12-20T18:22:56Z",
       "time_type": "published",
-      "url": "https://github.com/the-shop/mitnc"
+      "url": "https://github.com/deepseek-ai/3fs"
     },
     {
-      "id": "c12de907679754cda6273853c0e8844d7e6006548c0f5f1ac6037e54686cdb53",
-      "title": "Manifold 开源 Chicane 以防御 AI 驱动的攻击",
-      "summary": "Manifold 安全团队开源了网页诱饵工具 Chicane，旨在帮助防御由 AI 驱动的网络攻击。",
+      "id": "cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13",
+      "title": "我获取了所有人 Gemini 聊天标题的实时动态",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50980867 原文链接：https://paul.koeck.dev/writeups/gemini-chat-titles 作者：sdko 得分：472",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T17:41:33Z",
+      "display_time": "2026-12-20T19:52:05Z",
       "time_type": "published",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
     },
     {
-      "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
-      "title": "Hacker News 告知：Opus 5.5 拒绝处理任何“生物学相关”代码",
-      "summary": "一名生物医学研究领域的博士后发帖称，其所在计算生物学研究小组使用的 Opus 5.5 模型拒绝处理生物学相关代码。",
+      "id": "8401b13b8df0d5761109ef91908e15b88d082312147dfc9438862321d8ae8cba",
+      "title": "大厨获胜：为什么 AI 让通才成为工程领域的赢家",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50981622 原文链接：https://tangenteffect.com/posts/the-chefs-won/ 作者：sumbry 得分：17",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T18:29:30Z",
+      "display_time": "2026-12-20T20:59:09Z",
       "time_type": "published",
-      "url": "https://news.ycombinator.com/item?id=50968353"
+      "url": "https://tangenteffect.com/posts/the-chefs-won/"
     },
     {
-      "id": "db679f147341e51785c741858a431839ab2321513faf114437b4d7ef404631fc",
-      "title": "Hacker News 告知：LinkedIn 正诉诸欺诈手段销售高级会员",
-      "summary": "一位提供服务的用户在 Hacker News 发帖，反映 LinkedIn 在推广其高级会员服务时存在欺诈行为。",
+      "id": "039676d6b71956bbbba0f9259b088d5f8969650988f434cc9ffa0eba43193d6d",
+      "title": "再见，Anthropic",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50983207 原文链接：https://verne.sh/goodbye-anthropic/ 作者：v_e_r_n_e 得分：14",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T19:18:21Z",
+      "display_time": "2026-12-20T23:50:36Z",
       "time_type": "published",
-      "url": "https://news.ycombinator.com/item?id=50968901"
+      "url": "https://verne.sh/goodbye-anthropic/"
     },
     {
-      "id": "edbf63b3fd038522fdde934e5e819d2b835d4815a8046cbc28e9b4906f5f45c2",
-      "title": "SSHush – 具备策略感知的 SSH 代理",
-      "summary": "介绍 SSHush 这一款支持策略感知的 SSH 代理工具。",
+      "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
+      "title": "Anthropic 的终局：由法律强制执行、经密码学验证的 AI 护栏",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50983657 原文链接：https://danclark.org/blog/anthropic-verified-ai-guardrails 作者：zanek 得分：5",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T22:27:57Z",
+      "display_time": "2026-12-21T00:41:17Z",
       "time_type": "published",
-      "url": "https://sshu.sh/"
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
     },
     {
-      "id": "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382",
-      "title": "不要支付昂贵的 Claude API 费用",
-      "summary": "Hacker News 上讨论如何避免支付高昂 Claude API 费用的文章与心得。",
+      "id": "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408",
+      "title": "Anthropic 引发的开发者强烈反对已正式打破 GitHub 纪录",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50983734 原文链接：https://twitter.com/hanoverr56/status/2134663585133412667 作者：g42gregory 得分：76",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-19T22:47:07Z",
+      "display_time": "2026-12-21T00:50:08Z",
       "time_type": "published",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
     },
     {
-      "id": "f72147a67eb0728141af48c8ac0c2c0507d02b6bfb5e310935b7c3e3c3329995",
-      "title": "OpenAI 关于有理数域上椭圆曲线 BSD 猜想秩的证明",
-      "summary": "OpenAI 在 GitHub 上公开的关于有理数域上椭圆曲线 Birch and Swinnerton-Dyer 秩猜想的证明预印本。",
+      "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
+      "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
+      "summary": "HN 讨论：https://news.ycombinator.com/item?id=50984048 原文链接：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html 作者：pcvarmint 得分：8",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-20T01:22:26Z",
+      "display_time": "2026-12-21T01:30:52Z",
       "time_type": "published",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
     },
     {
-      "id": "3dd6f941ec43ead41b4b6221a65d0d96bc39b14fecbe00625f0ab5ee604cf46c",
-      "title": "Product Hunt：Agentrail — 面向 AI 代理用户的分析、评估与网关平台",
-      "summary": "Agentrail 入选 Product Hunt，为 AI 代理用户提供分析、评估和网关服务。",
+      "id": "11cf621346719757515653d59760a616510564c2c32d3cb6327494d7e5294423",
+      "title": "Product Hunt：Aureum — 与卫星对话，追踪地球上正在发生的真实情况",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/aureum-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/RA7L5PIWUHNREN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/X74QLX244GOPXW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "22e10afe7372dd57b0a74429578fee04c4b85c51d05dd6736bf86053f199e713",
-      "title": "Product Hunt：Botato — 将您的 AI 代理（如 Instinct、Hermes 等）带入会议",
-      "summary": "Botato 入选 Product Hunt，允许用户将 Instinct、Hermes 等各类 AI 代理带入会议中。",
+      "id": "d1c55d69ac54874c6e5f0baa6538b3755b5714a9b45bf170f3aa3ec5b06db3ee",
+      "title": "Product Hunt：Codetik — 为宏大创意打造的小巧应用",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/codetik?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/BWSFYHNG72XXSU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "feaf76fc6478f1d49ced4233ac086bb94617b323aa6a1d4f59d551e2662e8946",
-      "title": "Product Hunt：DeepSeek-V4.1-Flash-1214 — 支持并行工具执行的 1M 上下文开源权重模型",
-      "summary": "DeepSeek-V4.1-Flash-1214 入选 Product Hunt，这是一个拥有 1M 上下文窗口并支持并行工具执行的开源权重模型。",
+      "id": "8da27b2695e8efd10305a0166c2a3eefac4765c41de99dd86bce0231240eac8a",
+      "title": "Product Hunt：Fish Audio Realtime1-Mini — 开放权重、全双工语音 Agent，延迟仅 77 毫秒",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/fish-speech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/S4H6PINQWWITQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/F7WQLDOVQM6IDQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "d94b0ce841307800912fc3a89746803229731b051534f7331732e951ca66e2f9",
-      "title": "Product Hunt: ElevenLabs Voice Changer v2 — 转换声音同时保留情感与节奏",
-      "summary": "ElevenLabs Voice Changer v2 Product Hunt 页面链接。",
+      "id": "dc617d3cc0ab463c2676c6d1219332d87b6e9f1aa50f22566eadabc08d7e2225",
+      "title": "Product Hunt：Helmo — 在 MacBook 刘海处运行你的编程 Agent",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/helmo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/22PFL3SDBQIGZI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/QLKVK5733UWKMG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "6e2ff041f358c12142e9918a833fe8c86b73a00f960549479c4802c2a1ad6843",
-      "title": "ProductHunt: Helix GTM — 将每个 GTM 任务转化为 AI 工具",
-      "summary": "Helix GTM Product Hunt 页面链接。",
+      "id": "1e6033ebbe1a35521e96175a72bd3d1411100b146b95d6fe224a8d936fff0097",
+      "title": "Product Hunt：Hue — 在模拟的 Gmail、Slack 等环境中测试你的 AI Agent",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/hue-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/U6KHICDJCWX734?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "1420f81bb6f2754ce5cc3c5eded310783147b3ad333dd2f3630a0cf6d2738da4",
-      "title": "Product Hunt: HeyGen Identity Vault — 保护您的肖像免受未经授权的 AI 头像创建",
-      "summary": "HeyGen Identity Vault Product Hunt 页面链接。",
+      "id": "031880ade90f138107cee0d49519b2a757a4a39b5cd5c3677e64d52a4c8a9836",
+      "title": "Product Hunt：Morgen MCP — 通过向 Claude 或 ChatGPT 提问来规划你的日程",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/DVIZK6X4PWV55A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/3YNG5BKDXI2QEB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "41dcf73a69c0a7f89d8d15c1a59842b2c597d1385f2a088166e114feb0ee08da",
-      "title": "Product Hunt: Muse Realtime Voice — Meta 的实时语音模型，拥有 200 多个预设声音",
-      "summary": "Muse Realtime Voice Product Hunt 页面链接。",
+      "id": "072bd6b5dd312eb4c97442c93d2410304178276aad6fad1d7706fdf24d23d7af",
+      "title": "Product Hunt: Perch — Mac 刘海屏中的 AI 编程 Agent",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/perch-15?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/H2F5BFQBWOPGZ5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/MFEAXO3VIF355W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "4493d7032aac655f84ae62d9c69a90414ca204f4a1b7736e67f4afb9a0a7082d",
-      "title": "Product Hunt: Once UI 3.x — 供 AI agent 编写、检查和运行的设计系统",
-      "summary": "Once UI 3.x Product Hunt 页面链接。",
+      "id": "eab6ba39fd673b04385262b7b0c68d0b6a07f5fd8b84e651b4ad9064d52f9ad6",
+      "title": "Product Hunt: Tarry - 在您的个人电脑上运行AI的个人助手",
+      "summary": "Product Hunt页面：https://www.producthunt.com/products/tarry?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/3KBQHG74MYPXCS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/S7MAVGF7JVTG3T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "f8dfc4f6b568db796f800c721d405c7a418fb2e9abaf0dc8fa83fa953bfd7cb1",
-      "title": "Product Hunt: Perplexity for Engineering — 可在任务中途切换模型的编程 agent",
-      "summary": "Perplexity for Engineering Product Hunt 页面链接。",
+      "id": "789f4aa3ecdefb448066102109f49cb04b36feebc209add149f90779630611ca",
+      "title": "Product Hunt: ZizkaDB — 面向 AI 智能体的开源合规数据库",
+      "summary": "Product Hunt 页面链接，展示了 ZizkaDB 相关产品信息。",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
+      "display_time": "2026-12-20T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/C6CLB5G33G6D5N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
-    },
-    {
-      "id": "ca51e61320c41921329476890034db69e8b1330aed44783ce45e6f37d78885e1",
-      "title": "Product Hunt: polystatus.dev — 几秒钟内为您的网站创建免费状态页",
-      "summary": "polystatus.dev Product Hunt 页面链接。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-19T08:01:00Z",
-      "time_type": "published",
-      "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/UN5GEBSJDW2TUE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     }
   ]
 }
