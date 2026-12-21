@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "content_hash": "3530307cd7c267a9eba2c8cd44ec50986016eaaee9c9372054fc8f2aa210f2a2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8",
+    "title": "关于有理数域上椭圆曲线的 Birch 和 Swinnerton-Dyer 秩猜想",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50972208 原文链接：https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture 作者：aghuan..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/kalil0321/reverse-api-engineer",
+  "content_hash": "314e31a77d5382b1b896481d76d100e9f49fb86523ab6befb1003af4a2f9b3e6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7c297d14c8b362d966500316e58ce34f6ab8db7efc053c6626c54feb5ba5548c",
+    "title": "kalil0321 / reverse-api-engineer：将任意网站逆向工程为类型化的 API 客户端",
+    "summary": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。- 语言：Python - 今日获得 277 星标"
+  }
+}

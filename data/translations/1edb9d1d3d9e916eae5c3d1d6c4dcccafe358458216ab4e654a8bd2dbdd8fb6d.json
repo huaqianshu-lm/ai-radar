@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+  "content_hash": "b4eda5735a4038e2a22fff4e1fc0e51df2435ac3abc0bfa3a8c3cac165b54213",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e006ff0f05c8082c611505f414fd8aa5dd7b72efb69fa01459b8ae15a4985ae7",
+    "title": "<datasette-lite> Web 组件 (Datasette Advent 第 20 天)",
+    "summary": "<datasette-lite> Web 组件使用 Pyodide 和 WebAssembly 在浏览器中完全运行 Datasette — 详情参见..."
+  }
+}

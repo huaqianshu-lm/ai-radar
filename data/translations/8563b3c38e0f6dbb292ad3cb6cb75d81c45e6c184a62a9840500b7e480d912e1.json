@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/deepseek-ai/3fs",
+  "content_hash": "03527de035d027b3dcd08f83cf7b2dd31ff9e5f46e35f7f6674673594f903bed",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
+    "title": "3FS: 高性能分布式文件系统",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50979897 原文链接：https://github.com/deepseek-ai/3fs 作者：anigbrowl 得分：254"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/pytest-dev/pytest",
+  "content_hash": "9b8bf85dc1f7e02420904c241665fc25b6c1ca9ceed345785abd416fdf782cc7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bf36fcc7f588336b6775d05fbbd49a4c2989c0f58bae6341d3bebd996232aeb3",
+    "title": "pytest-dev / pytest：pytest 框架使编写小型测试变得容易，同时可扩展以支持复杂的集成测试 - 语言：Python - 今日获得 28 星标",
+    "summary": "pytest 框架使编写小型测试变得容易，同时可扩展以支持复杂的集成测试 - 语言：Python - 今日获得 28 星标"
+  }
+}

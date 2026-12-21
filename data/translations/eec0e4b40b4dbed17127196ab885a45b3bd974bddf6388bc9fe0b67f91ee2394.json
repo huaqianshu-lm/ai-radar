@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "content_hash": "1608995799d8d2652f9d31544bcc20263d70efa4c1021ca4a54483ed0a70e61b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
+    "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50984048 原文链接：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html 作者：pcvarmint 得分：8"
+  }
+}

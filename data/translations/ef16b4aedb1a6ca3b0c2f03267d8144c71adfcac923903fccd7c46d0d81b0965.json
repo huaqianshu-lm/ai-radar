@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/LEXUGE/robotic",
+  "content_hash": "1ef735a7c17f06d45a26a891330c02bc153d4598756a3b13d06ab91a91b2f75f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
+    "title": "从你的网站中屏蔽 Anthropic 流量",
+    "summary": "HN 讨论：https://news.ycombinator.com/item?id=50976255 原文链接：https://github.com/LEXUGE/robotic 作者：ashbreaker 得分：1396"
+  }
+}
