@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+  "content_hash": "355782bfd448e17ad5c84dcc7a77c60e886195a2355a101c6946f14610e38152",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3dfe39ce7564497d90c84ff7dc356b6be3d0ebc05bc0885a000f5c53f319dfce",
+    "title": "Datasette Files (Datasette Advent Day 21)：Datasette Files (Datasette Advent Day 21) datasette-files 是一个为 Datasette 添加文件存储和管理功能的插件",
+    "summary": "Datasette Files (Datasette Advent Day 21) datasette-files 是一个为 Datasette 添加文件存储和管理功能的插件。文件内容存储在 BLOB 表中..."
+  }
+}

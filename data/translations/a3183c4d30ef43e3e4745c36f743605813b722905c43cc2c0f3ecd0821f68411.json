@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "content_hash": "426759fa06b808db8d53159d79bdfc96c9ce1d9375e71c0bee1e2914243b37f4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf",
+    "title": "介绍 Daybreak 中的 GPT-6.2 Cyber 与网络安全关键模型",
+    "summary": "认识 GPT-6.2 Cyber，这是 OpenAI 最新推出的用于漏洞研究和二进制逆向工程的网络安全模型，现已通过 Daybreak Red 提供早期访问。"
+  }
+}

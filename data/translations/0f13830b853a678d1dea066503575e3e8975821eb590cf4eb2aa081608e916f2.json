@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "content_hash": "d780d23df60d59e92bf62f7b2449160540cac7f74498e5c3860c29a0340bd8ef",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5",
+    "title": "使用 DFlash2 drafters 在笔记本电脑和手机上实现最高 4.5 倍提速的 LFM3",
+    "summary": "今天我们发布了 LFM3-DFlash2 drafter 家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL，可在笔记本电脑和手机上实现最高 4.5 倍的 LFM3 运行速度提升。"
+  }
+}

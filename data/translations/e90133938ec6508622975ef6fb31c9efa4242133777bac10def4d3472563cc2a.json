@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "content_hash": "f936969f7d06e07340efa24b4309007980a2acd1ea06d8c485601420c888cd8c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "324818f1b837d9e5ce3cb6a5ebb6b9d45698aa5f359c7cefc6a459466fbb4c33",
+    "title": "Anthropic 更新 Claude 的宪章",
+    "summary": "Anthropic 发布了 Claude 宪章的更新版本，该宪章描述了在训练 Claude 时所追求的性格和行为规范。"
+  }
+}

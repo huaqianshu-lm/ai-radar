@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "content_hash": "100bb8a392150e7ff09b4658ed84d7fdc7d5358f7e72c7e9a33deb1998cd910a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
+    "title": "从提示词到行动：在 Isaac Sim 和 Jetson Orin Nano 上实现 Microduck 的智能体控制",
+    "summary": "介绍了如何结合 Isaac Sim 和 Jetson Orin Nano，通过提示词实现对 Microduck 的 Agentic 控制的博客文章。"
+  }
+}

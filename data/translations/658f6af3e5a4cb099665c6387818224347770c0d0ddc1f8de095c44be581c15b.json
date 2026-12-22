@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/next-generation-game-development",
+  "content_hash": "b048e64a63da78b4cf7260bdc37d59ca3c01faaca9e6fcdbd97d6e03f1b8ca40",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
+    "title": "下一代游戏开发",
+    "summary": "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏。我们与电影制作者合作改造了 CRITTERZ，并从零开始构建了 Bite Size Town。"
+  }
+}

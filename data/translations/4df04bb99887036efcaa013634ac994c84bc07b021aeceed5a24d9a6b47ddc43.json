@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "content_hash": "31b77f3c3caf8010f0a8ac086c0f20bab1a05a5adbff183d1dc8579a94aec8b6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
+    "title": "Hebbia 使用 GPT-6.3 以减少 40% 的步骤获取正确答案",
+    "summary": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队减少了拼凑数字的时间，从而有更多时间权衡数字的含义。"
+  }
+}

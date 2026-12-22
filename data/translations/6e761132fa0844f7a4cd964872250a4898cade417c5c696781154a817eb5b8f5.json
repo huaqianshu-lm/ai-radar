@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openai.com/index/gpt-ada-physics",
+  "content_hash": "4b170d223103a11b1c89f4d0193632ef27bd3c0ea4f254ffaabef4d1231c8071",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+    "title": "GPT-Ada 帮助物理学家推进数十年难题的研究",
+    "summary": "在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们对加速宇宙进行建模，并向实时模拟标准模型（Standard Model）迈出了更近的一步。"
+  }
+}

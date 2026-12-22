@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/63MY6JFOLBG5J6",
+  "content_hash": "30bffb5276464b8725ba95c91c7f8cf9ee28c50db057fe428bdbdf34baaad236",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e143e39f33bb247d257498e67483905515b7c10e82d1bd84dc8681d1c7150081",
+    "title": "Product Hunt: AgentWeb — 面向已登录网页中 Agent 的操作层",
+    "summary": "Product Hunt 页面：https://www.producthunt.com/products/agentweb-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29..."
+  }
+}

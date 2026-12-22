@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/lcy362/agnes-video-generator",
+  "content_hash": "4ef78b1eadb0cbeef42f03d4c24d04311e9b6b057edf42d01ede7ee46e69e21f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5ccff3efd4732feb06953cee8d47ce6a0224a0b53f23ee7374a25de0688b72d9",
+    "title": "lcy362 / agnes-video-generator：开源免费的 AI 视频生成工具",
+    "summary": "这是一个开源且支持自托管的免费 AI 视频生成器。支持通过文本或图片生成 4 到 12 秒的 720P 剪辑以及多镜头故事，并附带免费的 TTS 语音旁白和字幕功能，无需订阅。"
+  }
+}

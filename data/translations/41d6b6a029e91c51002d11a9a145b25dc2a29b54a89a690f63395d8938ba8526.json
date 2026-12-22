@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+  "content_hash": "e7b5336287d37a6e39a5507c6b267169b40b6e0ae71b5f5f62ea9bc1da5e8197",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "75d5d63c041b7053bfa96b02b42d757cb17c13e32b511674b87751714aa25120",
+    "title": "skills.sh 上的 4000 个恶意 Agent 技能传播 Windows 信息窃取木马",
+    "summary": "研究发现，skills.sh 平台上存在约 4000 个恶意 Agent 技能，会向用户交付 Windows 信息窃取木马。"
+  }
+}

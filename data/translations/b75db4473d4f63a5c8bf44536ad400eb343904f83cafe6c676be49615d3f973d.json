@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+  "content_hash": "25da72414b40b342fefcf98d7ce855fc07ac81396c518516284ff7c76281eaa9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4e7cd1a29a9b238991fe5df3f3d416a94d2a8a0d415afb21d2df5af384384f21",
+    "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：在 #DeClaude 争议中实现 SOTA 级大模型性能并使智能成本降低 10 倍",
+    "summary": "2026年12月21日 — 在开发者对 Anthropic 的预训练安全防护机制表示抵制的背景下，Opus 在智能水平和成本效益方面处于领先地位。"
+  }
+}

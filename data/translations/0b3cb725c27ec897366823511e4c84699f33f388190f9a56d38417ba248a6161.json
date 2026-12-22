@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "content_hash": "50f34df87e16ac2acdc45a6fcee0147410c311a88493bd9ea2d65f0df84241a3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "dddb47cfb9befdde06702ce4ca9dd16ad3a727ac51014fa7eb412c01686af059",
+    "title": "Anthropic 试点对 AI 自我迭代设定“限速”",
+    "summary": "11月30日，Anthropic 宣布在利用 AI 构建更先进 AI 的过程中迈出设立“限速”的一小步，作为试点，将采用 14 天的等待期..."
+  }
+}
