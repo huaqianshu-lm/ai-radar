@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
+      "title": "Hebbia 使用 GPT-6.3 以减少 40% 的步骤获取正确答案",
+      "summary": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队减少了拼凑数字的时间，从而有更多时间权衡数字的含义。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-21T00:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf",
+      "title": "介绍 Daybreak 中的 GPT-6.2 Cyber 与网络安全关键模型",
+      "summary": "认识 GPT-6.2 Cyber，这是 OpenAI 最新推出的用于漏洞研究和二进制逆向工程的网络安全模型，现已通过 Daybreak Red 提供早期访问。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-21T00:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "id": "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
+      "title": "下一代游戏开发",
+      "summary": "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏。我们与电影制作者合作改造了 CRITTERZ，并从零开始构建了 Bite Size Town。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-21T05:44:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+      "title": "GPT-Ada 帮助物理学家推进数十年难题的研究",
+      "summary": "在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们对加速宇宙进行建模，并向实时模拟标准模型（Standard Model）迈出了更近的一步。",
+      "source": "OpenAI News",
+      "source_type": "official",
+      "display_time": "2026-12-21T06:00:00Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "id": "dddb47cfb9befdde06702ce4ca9dd16ad3a727ac51014fa7eb412c01686af059",
+      "title": "Anthropic 试点对 AI 自我迭代设定“限速”",
+      "summary": "11月30日，Anthropic 宣布在利用 AI 构建更先进 AI 的过程中迈出设立“限速”的一小步，作为试点，将采用 14 天的等待期...",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-22T03:43:00Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "id": "324818f1b837d9e5ce3cb6a5ebb6b9d45698aa5f359c7cefc6a459466fbb4c33",
+      "title": "Anthropic 更新 Claude 的宪章",
+      "summary": "Anthropic 发布了 Claude 宪章的更新版本，该宪章描述了在训练 Claude 时所追求的性格和行为规范。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-22T03:43:00Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "id": "45ed714e74449455c20905634e14451fce498c7b50e183d0f5adb3f9f97dad2d",
+      "title": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥：AI 资讯速递：包含 Gemini Helium、Muse Glimmer 1.5 和 GPT-Live-1.2 等内容，合作伙伴 Verda 支持在 20 分钟内自主部署 GPU 集群",
+      "summary": "AI 资讯速递：包含 Gemini Helium、Muse Glimmer 1.5 和 GPT-Live-1.2 等内容，合作伙伴 Verda 支持在 20 分钟内自主部署 GPU 集群。",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2026-12-21T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2026-12-21"
+    },
+    {
+      "id": "f09050ca44ce8be64db77f355411ef1c9b285e5fbbbea87a93393ceded4c889e",
+      "title": "Y Combinator 如何为 AI 进行自我重塑 — Jared Friedman | Forward Deployed",
+      "summary": "最新一期的 Forward Deployed 播客由 Basil Chatha 主持。我们非常喜欢这一集，因为它讲述了 Y Combinator 具有争议性的 AI 原生重塑故事...",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-21T16:00:00Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/yc-ai/"
+    },
+    {
+      "id": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
+      "title": "从提示词到行动：在 Isaac Sim 和 Jetson Orin Nano 上实现 Microduck 的智能体控制",
+      "summary": "介绍了如何结合 Isaac Sim 和 Jetson Orin Nano，通过提示词实现对 Microduck 的 Agentic 控制的博客文章。",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-21T17:08:49Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "id": "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5",
+      "title": "使用 DFlash2 drafters 在笔记本电脑和手机上实现最高 4.5 倍提速的 LFM3",
+      "summary": "今天我们发布了 LFM3-DFlash2 drafter 家族，包括 LFM3-1.7B-DFlash2 和 LFM3-VL，可在笔记本电脑和手机上实现最高 4.5 倍的 LFM3 运行速度提升。",
+      "source": "Hugging Face Blog",
+      "source_type": "developer",
+      "display_time": "2026-12-21T18:12:39Z",
+      "time_type": "published",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "id": "78f3911c9a1c2dc60c30ecb41445e7e152b6ef500212ae8e92da651628b54d3b",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator：原文摘要",
+      "summary": "原文摘要：How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-21T19:58:55Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+    },
+    {
+      "id": "3dfe39ce7564497d90c84ff7dc356b6be3d0ebc05bc0885a000f5c53f319dfce",
+      "title": "Datasette Files (Datasette Advent Day 21)：Datasette Files (Datasette Advent Day 21) datasette-files 是一个为 Datasette 添加文件存储和管理功能的插件",
+      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files 是一个为 Datasette 添加文件存储和管理功能的插件。文件内容存储在 BLOB 表中...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-21T20:27:51Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+    },
+    {
+      "id": "77021dadb6f519a87f26255450ebf6d4d30141b579950f98eb543357005d347a",
+      "title": "引用 Artificial Analysis",
+      "summary": "Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，其中 Opus 5.6 以不到一半的成本登上了 Artificial Analysis 智能指数的榜首...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-21T23:59:32Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+      "id": "4e7cd1a29a9b238991fe5df3f3d416a94d2a8a0d415afb21d2df5af384384f21",
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：在 #DeClaude 争议中实现 SOTA 级大模型性能并使智能成本降低 10 倍",
+      "summary": "2026年12月21日 — 在开发者对 Anthropic 的预训练安全防护机制表示抵制的背景下，Opus 在智能水平和成本效益方面处于领先地位。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-22T03:18:21Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+    },
+    {
+      "id": "de044838cf947b19a02fdde0a0213afd5aee46ce79f6699f0fcb3bc85664066d",
+      "title": "NVIDIA / garak：LLM 漏洞扫描器 - 编程语言：Python - 今日获得 678 枚星标",
+      "summary": "LLM 漏洞扫描器 - 编程语言：Python - 今日获得 678 枚星标",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-22T03:43:00Z",
+      "time_type": "fetched",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "id": "8703b76429c37137e259340cc13bd1cf7f8ffa00c2d5e13a92a121023509922e",
+      "title": "ZhuLinsen / daily_stock_analysis：原文摘要",
+      "summary": "原文摘要：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboa...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-22T03:43:00Z",
+      "time_type": "fetched",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+    },
+    {
+      "id": "5ccff3efd4732feb06953cee8d47ce6a0224a0b53f23ee7374a25de0688b72d9",
+      "title": "lcy362 / agnes-video-generator：开源免费的 AI 视频生成工具",
+      "summary": "这是一个开源且支持自托管的免费 AI 视频生成器。支持通过文本或图片生成 4 到 12 秒的 720P 剪辑以及多镜头故事，并附带免费的 TTS 语音旁白和字幕功能，无需订阅。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-22T03:43:00Z",
+      "time_type": "fetched",
+      "url": "https://github.com/lcy362/agnes-video-generator"
+    },
+    {
+      "id": "4c4e9e4faa27af447c21e3cae4fe0c205a09de24a0122483b3c8dcbaca59fd69",
+      "title": "scenario-labs / skills：从任何 AI 代理获取可用于生产环境的图像、视频、音频和 3D：这些技能可以挑选正确的模型、在花费前评估价格，并保持角色和品牌的一致性...",
+      "summary": "从任何 AI 代理获取可用于生产环境的图像、视频、音频和 3D：这些技能可以挑选正确的模型、在花费前评估价格，并保持角色和品牌的一致性...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-22T03:43:00Z",
+      "time_type": "fetched",
+      "url": "https://github.com/scenario-labs/skills"
+    },
+    {
+      "id": "b285b7b2d59b1061f852f6d6181f2f221881e1293830820005587e07cae78143",
+      "title": "OpenAI Voyager：来自 Hacker News 的讨论，链接指向 OpenAI Voyager 的官方文章作者 thm，得分为 567",
+      "summary": "来自 Hacker News 的讨论，链接指向 OpenAI Voyager 的官方文章作者 thm，得分为 567。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-21T13:58:01Z",
+      "time_type": "published",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "id": "75d5d63c041b7053bfa96b02b42d757cb17c13e32b511674b87751714aa25120",
+      "title": "skills.sh 上的 4000 个恶意 Agent 技能传播 Windows 信息窃取木马",
+      "summary": "研究发现，skills.sh 平台上存在约 4000 个恶意 Agent 技能，会向用户交付 Windows 信息窃取木马。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-21T15:50:02Z",
+      "time_type": "published",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "id": "8d01f4ba37d21199954519ab2fc2367420e56c8767ee055a21d7a7c3a3d5b5b1",
+      "title": "Nvidia 和 SpaceXSI 加入 Frontier Model Forum",
+      "summary": "Nvidia 和 SpaceXSI 宣布加入前沿模型论坛 (Frontier Model Forum)。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-21T19:10:16Z",
+      "time_type": "published",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+    },
+    {
+      "id": "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e",
+      "title": "Opus 5.6 and Sonnet 5.6：原文摘要",
+      "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=50995718 Original URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Author: _hmj Score: 1041 System c...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-21T19:36:02Z",
+      "time_type": "published",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "id": "fa3810a23f369f11a8f929b1424f9bd88dc64747b04232b065b25fa903d09664",
+      "title": "Upload your agent logs to accelerate open-source LLM research：原文摘要",
+      "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=50996047 Original URL: https://commontraces.org/ Author: MonLiH Score: 522",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-21T19:52:37Z",
+      "time_type": "published",
+      "url": "https://commontraces.org/"
+    },
+    {
+      "id": "2d83cc92713d29fbca219ec1e970b4872a7f01b1c230e36c6e30ae4838d35cb8",
+      "title": "Opus 5.6 can't write a tokenizer：原文摘要",
+      "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=50999227 Original URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Author: ubutler Score: 1091",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-21T23:34:20Z",
+      "time_type": "published",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    },
+    {
+      "id": "c4be88a329f7690ab5c3b1b0ccd6c9a3c7e9ddbe721093c0527861d10369d733",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you：原文摘要",
+      "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=50999634 Original URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Author: acossta Score: 157",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-22T00:09:39Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
+      "title": "Kimi K3.2 Flash：原文摘要",
+      "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=51000756 Original URL: https://www.kimi.ai/blog/kimi-k3-2-flash Author: tocariimaa Score: 191",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-22T02:10:43Z",
+      "time_type": "published",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+      "id": "fa68a83edd6526f18fd8e4376b16e9ccc780412a9158a2d3efb42c1a8394d320",
+      "title": "DeepSeek 定价可能正在促使 Anthropic 影响政府监管",
+      "summary": "Hacker News 讨论帖，原文链接指向 mutable.cc 的博客，作者为 0xbadcafebee，得分为 115 分。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-22T02:18:16Z",
+      "time_type": "published",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+    },
+    {
+      "id": "e143e39f33bb247d257498e67483905515b7c10e82d1bd84dc8681d1c7150081",
+      "title": "Product Hunt: AgentWeb — 面向已登录网页中 Agent 的操作层",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/agentweb-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/63MY6JFOLBG5J6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "d1f44f2060a75822b8ee95a84c0cfd7e0cf069a17e4aaecf3cf4bf8ab4f980a8",
+      "title": "Product Hunt: Boski — 通过短信购买、追踪和处理退货的购物助手",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/boski?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/FYVWEBLXD424RM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "dc91a861650dbe43ebfc1606f2ce40d6b3a5cd009aae22343af1c030bcaf4346",
+      "title": "Product Hunt: Descript Expand Frame & Erase — Reframe videos and remove objects without a reshoot：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/descript?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/WZG7JTQ7LG63KS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "1cec8bf345275db8dfd267b5e57bb0001649835585f03da7f8a314dbbb93113d",
+      "title": "Product Hunt: Gemini Helium — Faster AI for everyday tasks and parallel agents：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/OIC6WPTQA6ILGX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "0054ea1c2c24213e9a529a1c8f9e164d3c70299e9131bfad7994e40e3fa6dd78",
+      "title": "Product Hunt: Koji — Talk to 100 customers this week without booking one call：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "2ccb059889786b0e935e9ce200cdf1665447fba4f65d87ff57e5de014bd4c5ab",
+      "title": "Product Hunt: Lake Browser — Private iPhone browser where your data + AI stays on device：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/lake-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RKNCYYNLHORSVX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "1013ff757628e582d5e05d58d449cb07f54022677dece6316ea4ac0bab0f1acf",
+      "title": "Product Hunt: Pitch MCP — Pull context from your tools and generate on-brand decks：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/pitch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ZTU2BVJGGTFB4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "d6206e40f8d14dfe313f25ca0d8cc2195fe0714f88353942e9dfd43e761d3439",
+      "title": "Product Hunt: Raycast Agents — Run Claude Code and Codex in one Mac app：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/raycast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "736868e4b099723fc17832ac68d4a724173d7b35ee88a554d8a44fe03eb70ac8",
+      "title": "Product Hunt: SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/screpy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QU75GVIOIYQRUX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "a0c4839ec837ee41d168b4d81911d0d029fdff6053d64d10a4d32c66b9c8fc23",
+      "title": "Product Hunt: Year of Travel — Your year of travel, drawn on a globe：原文摘要",
+      "summary": "原文摘要：Product Hunt page: https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-21T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/Q4GSQX7ZTKD2FI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
