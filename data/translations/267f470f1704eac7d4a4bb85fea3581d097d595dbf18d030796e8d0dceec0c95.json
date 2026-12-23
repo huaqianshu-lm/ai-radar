@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/NVIDIA/NOCA",
+  "content_hash": "e7cd00488ba65aaaca85b7db69d9ec210102ba57c66972af9f6f7362a06e7cb7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a8aa4545248117296c1bb6332ee89c0ea252df37923e4cf350c12aac1fd18e56",
+    "title": "NVIDIA / NOCA - NVIDIA Open Computer Agent：NVIDIA Open Computer Agent (NOCA) 是一个计算机操作智能体以及命令行工具（CLI），用于在隔离的目标机器上执行桌面、浏览器和终端工作流",
+    "summary": "NVIDIA Open Computer Agent (NOCA) 是一个计算机操作智能体以及命令行工具（CLI），用于在隔离的目标机器上执行桌面、浏览器和终端工作流。使用 Python 语言开发。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "content_hash": "44c065874d1e1160a9f573ad9958635f183e88acbcdbff3220247f9313a82e04",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
+    "title": "Google DeepMind：为自主 AI 代理提供实时安全监管",
+    "summary": "为 AI 代理引入实时安全监管。通过结合 AI 推理、经典安全规则以及 Google 安全生态系统工具来保障代理操作的安全。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://openrouter.ai/blog/announcements/verified-zdr",
+  "content_hash": "c437e8fccc0b03913896be86707d00554ee24eb18f9a4afcf176f9b31560d153",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0f2bafe3b2d017afed39bd071087bcce012e816c58b368b1d3ba9c0e41dadc2a",
+    "title": "OpenRouter 推出 \"Verified ZDR\"",
+    "summary": "OpenRouter 推出了 \"Verified ZDR\" 功能，相关讨论和原文链接可参见 Hacker News。"
+  }
+}

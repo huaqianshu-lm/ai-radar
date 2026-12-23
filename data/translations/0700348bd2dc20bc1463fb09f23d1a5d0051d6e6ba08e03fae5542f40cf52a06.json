@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+  "content_hash": "132324b8af36cb71fe93072f02d4dd8c22a200b6b9cab7288f93afdaf7c5e07f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "92c366383e30cea8a0e936b7ddcacb910e800f0080d5db13e5daa8cacb11addb",
+    "title": "在 Datasette 中使用 OpenTelemetry Traces 修复慢速 SQL（Datasette Advent 第 22 天）",
+    "summary": "Alex Garcia 今年早些时候为 Datasette 添加了 OpenTelemetry 支持。本文介绍了在今日内容中如何使用相关功能来修复慢速 SQL。"
+  }
+}

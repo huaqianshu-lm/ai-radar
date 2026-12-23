@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+  "content_hash": "c78477ce677497ad119be443bc3861109d66cfb543acb2b83ee1b6a555c0d5dc",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f4b33855187dd6d112ab23e6bfa528213a08e9dc8dcbea1a50716424c05b7270",
+    "title": "asgi-gzip 0.4 发布",
+    "summary": "发布：asgi-gzip 0.4。我的 asgi-gzip 库通过抓取技术模仿了 Starlette 的 gzip 压缩支持，以便在 Starlette 库发生更改时提醒我。"
+  }
+}

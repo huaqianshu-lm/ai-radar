@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+  "content_hash": "04ae2e2f612cd6ce43a3e3e4f1af80e6c53689093d25826a7289059b5718ff61",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9a919a35cbf83acc3cf489dcd6d0ec3bf3a48ea8ef0bc4986f14cf231f57e0de",
+    "title": "llm-anthropic 0.32 版本更新",
+    "summary": "发布了 llm-anthropic 0.32 版本，新增了 claude-opus-5.6 和 claude-sonnet-5.6 模型。"
+  }
+}

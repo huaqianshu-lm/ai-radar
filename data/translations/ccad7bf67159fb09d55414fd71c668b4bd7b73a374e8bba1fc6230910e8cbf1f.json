@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+  "content_hash": "063d9ba7ca04e355da277d2ff12bf0ce7adafee5477e1d27d7f8bbfc94942dbb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "eb850db32ab8532e835acb7c3b17a8521f03184e767e7246397e6bcf93cbeae0",
+    "title": "datasette-export-database 0.3a3 发布",
+    "summary": "发布 datasette-export-database 0.3a3 版本。修复了一个漏洞：使用带有恶意文件名的数据库进行导出时可能会触发代码执行。该问题由 Claude Opu... 发现。"
+  }
+}

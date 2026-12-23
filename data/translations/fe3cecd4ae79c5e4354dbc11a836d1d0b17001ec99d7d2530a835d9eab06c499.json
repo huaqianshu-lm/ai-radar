@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51016411",
+  "content_hash": "765e3a7bc9c6137b63842d48ac4a5231e0dd771a7f2376f4526ea2f68e4e20c3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4a827bcadd8a6edf0138e8daa9c3928e6ce049d5a568097a2102860bf3643211",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data：原文摘要",
+    "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=51016411 Author: brushfoot Score: 188 On December 8, the page said: > What sets us apart is we do not train large..."
+  }
+}

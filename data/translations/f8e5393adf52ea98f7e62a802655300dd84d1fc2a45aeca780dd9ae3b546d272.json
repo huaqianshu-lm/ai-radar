@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/hacksider/Deep-Live-Cam",
+  "content_hash": "aca64775869f20b9842dfae13c42b5aed195978266e71d00b73bb4cb6ffb5c8a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ec2a1fb5129b99e970c4810d55a7c4fe650e7f80b5916c1d201d6b3879147a96",
+    "title": "hacksider / Deep-Live-Cam 实时人脸替换工具",
+    "summary": "只需一张图片即可实现实时人脸替换和一键视频深度伪造。使用 Python 语言开发，今日获得 417 枚 Star。"
+  }
+}

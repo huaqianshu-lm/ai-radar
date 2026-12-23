@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/autonomous-waf",
+  "content_hash": "ac677021827e6a9b8063e95124bc41a2cd5e5b9610f9a6568fb56c01364dce9d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e12c09c1f45ab13319efb91e135f4c51488a6ad9691d622e6f64f2edd40928fa",
+    "title": "Autonomous WAF 简介：攻击藏在模式中",
+    "summary": "AI 代理通过单个看起来无害的请求来探测应用程序。Autonomous WAF 能够观察区域流量在几分钟内的行为表现，并发现攻击营地..."
+  }
+}

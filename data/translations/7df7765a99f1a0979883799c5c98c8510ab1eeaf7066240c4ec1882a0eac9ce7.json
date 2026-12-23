@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+  "content_hash": "719944af13f9cd56b5ddb9c552990034b1f4ab26b72eeda243f9fb0602147cd0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4d01301b1d80e278d57ac51e5f693c26c000c3c954dbb4f6a36d1a0ea2801593",
+    "title": "前线经验：防御基于 AI 的网络攻击",
+    "summary": "自 12 月 1 日以来，随着攻击者针对非生产站点、API 和被盗令牌部署 agentic 框架，事件响应呼叫激增了 3,000%。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "content_hash": "36f2c2beb2d29bdec37d1bb0b98d66ad9f2f7fbdedfe78730b1a26b04524d80f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3dfee51dbd73b060c5cb76ee6a88dcbf544381f74db7ee72cf2d16b56a0942bb",
+    "title": "Google 让 Gemini 重返前沿",
+    "summary": "HN 讨论及 Google DeepMind 关于 Gemini 后训练的相关文章链接。"
+  }
+}
