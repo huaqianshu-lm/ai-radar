@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/NH72Y3JJNMJAMS",
+  "content_hash": "4dd95f84948d492dd7be2928dacb0ffb041e52b75f8e0facc9f25f69cd851490",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7b27838625cfeb9683483520a652075c202d77727558e30b9616c10ff84bc8d0",
+    "title": "Product Hunt: Mistral 5 — 针对代理和编码工作负载的开源权重前沿模型",
+    "summary": "Product Hunt 页面: https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29..."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+  "content_hash": "2f6018ef1edabf6e4d496aac2f8b72a71c3e25780e2674cdc8f0d4f1f652b37b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ec8ad015e6b152f18776fdcc8f9f8c8b2032218e39bf67f771977b7913f8308f",
+    "title": "Show HN: 追踪 Hacker News 上关于 AI 实验室及其模型的舆论倾向",
+    "summary": "Hacker News 讨论追踪页面，用于了解社区对各大 AI 实验室及其模型的舆论情绪。"
+  }
+}

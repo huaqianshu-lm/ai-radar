@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51027707",
+  "content_hash": "0ccfbce43a27e08a3c98c2c1570a540eb0e0a5c59cb8a6e833328201d35c679f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "177aeaf039abe794f0eebca42e16aa744ba08d4e516d35ee5744afbb2d6612eb",
+    "title": "Tell HN：OpenAI 也在削弱其模型性能",
+    "summary": "作者 stackghost 分享了在进行圣诞主题 mini CTF 时发现 OpenAI 的模型性能似乎被削弱了，相关讨论在 Hacker News 获得 466 分。"
+  }
+}

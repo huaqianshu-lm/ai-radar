@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+  "content_hash": "d9f1f2b1f46409cf38340ca198929abae9a4181a87fd389480340dd7e2e514b4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "772401b2d9abb155e7913c980e1cb3f3d4ac061fb13c66bb319bd35873e5c536",
+    "title": "引述 Boris Cherny 的观点",
+    "summary": "当 Claude Code 在 2025 年 2 月推出时，Claude 编写的代码仅占 Anthropic 合并代码的极低个位数百分比。十五个月后，这一比例超过了..."
+  }
+}

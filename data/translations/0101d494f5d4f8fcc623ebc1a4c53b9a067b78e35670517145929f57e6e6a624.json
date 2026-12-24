@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/openai-agentic-modes",
+  "content_hash": "81194eb280bb6d1b5668d6a17ccb1a679a111a131ae6c47b847a4ec5c6157d7a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "11948973777a4f3bea18562338cefcdee4e0503f109c23939d143d91b42fb9f6",
+    "title": "OpenAI 关于 Persistent Mode、Skydive 和 Dots 的最佳实践",
+    "summary": "我们与 OpenAI 开发者体验主管 Vaibhav “VB” Srivastav 探讨了智能体编程中的 3 种新交互模式。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/pydantic/pydantic",
+  "content_hash": "3da18d9994fc493af1c4d79c9c07a0fb569cd84097dc9c6278d58c28526ef1ef",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6249314697cb9c14a95832d55cf35a31d0374d7d934ea903a3b2963582a11952",
+    "title": "pydantic / pydantic: 使用 Python 类型提示进行数据验证",
+    "summary": "使用 Python 类型提示进行数据验证 - 编程语言: Python - 今日新增 34 星标"
+  }
+}

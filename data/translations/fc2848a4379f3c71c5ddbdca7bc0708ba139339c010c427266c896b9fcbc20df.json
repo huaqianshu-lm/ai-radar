@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+  "content_hash": "28bb54c2aeed74fd78d6bfa256ddd8f6457bcb35f725b25d039f421e8ed7a377",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1fd3e9e09515d2a0bb10e29855a4ef97bd696083d5e259cd2bb5549e920ca493",
+    "title": "Datasette Edit (Datasette Advent Day 23)：Datasette Edit (at edit.datasette.io) 提供了一种使用 Datasette 的新方式，旨在帮助创建、修改和处理相关内容",
+    "summary": "Datasette Edit (at edit.datasette.io) 提供了一种使用 Datasette 的新方式，旨在帮助创建、修改和处理相关内容。"
+  }
+}

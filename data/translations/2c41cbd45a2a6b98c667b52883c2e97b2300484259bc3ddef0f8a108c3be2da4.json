@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/mlflow/mlflow",
+  "content_hash": "2e6f46e87b931a3ed5c6ca9ab4806c818f63f5d242a4198009dc7d67d2c8ff7b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "569f39c39ba7dbe70b06acaf68a812dc21c4632534bfb2265df1af60f3340972",
+    "title": "mlflow / mlflow开源AI工程平台",
+    "summary": "面向智能体、大语言模型和机器学习模型的开源AI工程平台。MLflow赋能各种规模的团队，用于生产环境中的调试、评估、监控和优化等工作。"
+  }
+}

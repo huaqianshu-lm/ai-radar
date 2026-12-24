@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "content_hash": "280c2e382910e60b499b34537946047a7aa5d10610008487c4be848fa33c3f38",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "af2e248fe0dadfbff2cdc823cbce5f81e9cde1b84ab35dcf63fab62d22e1441d",
+    "title": "Firecracker 与 gVisor 在 AI Agent 沙箱中的对比",
+    "summary": "讨论了 Firecracker 和 gVisor 在用于 AI Agent 沙箱时的对比与选择。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/vllm-project/vllm",
+  "content_hash": "2f999ed95805b0c98997ff715858c7ff4f2a24bdd8c6595ebdf65ddbad2bf86a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e8ba7172314e48e96a3e9a885705e1f753008632feef22736a817007ef8782f7",
+    "title": "vllm-project / vllm: 大语言模型推理与服务引擎",
+    "summary": "一个高吞吐量且内存高效的大语言模型（LLM）推理与服务引擎，主要使用 Python 语言开发。"
+  }
+}

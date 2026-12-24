@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://devin.ai/blog/neon-vs-opus",
+  "content_hash": "b74b09382a2ca08112aea5ad28cf43ba79adab15f2eeaed737febd68af977da7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you：原文摘要",
+    "summary": "原文摘要：HN story: https://news.ycombinator.com/item?id=51030851 Original URL: https://devin.ai/blog/neon-vs-opus Author: gmays Score: 126"
+  }
+}

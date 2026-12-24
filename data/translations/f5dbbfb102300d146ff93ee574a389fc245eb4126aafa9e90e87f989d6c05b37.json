@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/streamlit/streamlit",
+  "content_hash": "0950971f35a8f18348268d7265227d7ac47449167245ea095fb90c6692e305b5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9874efc4c925cc500bc30f44937295c533f94fe6c79d90b69d35f7eb7c1bffe9",
+    "title": "streamlit / streamlit (数据应用和仪表板框架)",
+    "summary": "Streamlit 是一个面向数据应用和仪表板的 Agent 原生框架。主要使用 Python 语言，今日新增 29 个 Star。"
+  }
+}

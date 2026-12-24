@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.cloudflare.com/tepd-disaggregation",
+  "content_hash": "38cf39417bacf7e12589024ede49384c40e67d28bc8a9570713b993d375640ba",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4c94ebec3870de97cbe53bc143a2c64f1fb6562c16a158e43857488724146daa",
+    "title": "超越预填充-解码：使用 TEPD 解耦扩展开源多模态 LLM",
+    "summary": "标准的预填充-解码解耦在规模化部署多模态 LLM 时存在不足。以下是我们如何解耦分词器和视觉编码器以实现..."
+  }
+}
