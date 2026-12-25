@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/ZU5BKLD22ZDXMI",
+  "content_hash": "68704d29f0269d504d0d217a622577436b9f49e76d9ce36f9a59123795dea20d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a9af0ddca6b4e74097e098a5cba70e4d683a74a855ea80d9fc3a49b1242793dc",
+    "title": "Product Hunt: ChatGPT Dot for Meetings — 能够执行后续行动的 AI 会议助手",
+    "summary": "一款能够根据会议内容跟进并执行后续行动步骤的 AI 会议助手。"
+  }
+}

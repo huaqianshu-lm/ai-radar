@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/anthropics/skills",
+  "content_hash": "c298e5552b6c6dc18f59e3867df6a55bbc9f7e6e15fe19e3cc1d6be1ce5de889",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "82a901da1b9bedec6f38670bb587455ddbcbae1f72df25bcb5a6b8c95709a39b",
+    "title": "anthropics / skills：Agent Skills 的公共代码库，基于 Python 开发",
+    "summary": "Agent Skills 的公共代码库，基于 Python 开发。"
+  }
+}

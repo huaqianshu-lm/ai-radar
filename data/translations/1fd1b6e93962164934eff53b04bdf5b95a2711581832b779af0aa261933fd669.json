@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-24",
+  "content_hash": "5cf12713f35398a8b78d07976982713b839da2e0bb326c7c47a667421bdffe81",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "65d644e6d21e491f01fd5147d700624c2b64d6b3f1115eee7e5c56cb49771ebe",
+    "title": "OpenAI 声音生成、世界动画化与奖励机制优化",
+    "summary": "简述了 OpenAI 的声音生成技术、Animating Worlds（如 GPT-Ada 编写代码和运行）以及奖励寻优的控制方法。"
+  }
+}

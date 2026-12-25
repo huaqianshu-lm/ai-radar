@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+  "content_hash": "be834cfa9fc909e3dd850c7cd52e97280ec4c29f2b2472e92e362297a32f9879",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4cbfdd8eeca26412e90b622d34c8688b0b1dc60507dfccb218f21d62debb043b",
+    "title": "在 dbshare.town 上与他人共享 SQLite 数据库",
+    "summary": "dbshare.town 是 Alex Garcia 的项目，支持使用 Datasette 发布 SQLite 数据库。"
+  }
+}

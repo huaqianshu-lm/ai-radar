@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/x119/OpenIHU",
+  "content_hash": "ba81338d629859057f1c9d17e3d20f906d15a89a83c487ccdee4c5821e35c6b8",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e94298b6e2b3e93ece0e9885915042ad6e325dfe176a1eeb06d3dd9db17e733a",
+    "title": "x119 / OpenIHU：一个用于控制沃尔沃汽车的 Python 项目",
+    "summary": "一个用于控制沃尔沃汽车的 Python 项目。"
+  }
+}

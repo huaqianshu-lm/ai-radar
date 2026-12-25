@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/rss",
+  "content_hash": "1d158cf9bddb6ec889324f523105591e7c82508ae87c7e13e2ad37ee2ad1da03",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6c99bcc6780c370d7ea29bb011fd4438d9cf23ffebf09517509823747d11088b",
+    "title": "Mistral 博客动态",
+    "summary": "Mistral 发布的最新新闻与更新，包含 Mistral Discovery 相关前沿 AI 内容。"
+  }
+}

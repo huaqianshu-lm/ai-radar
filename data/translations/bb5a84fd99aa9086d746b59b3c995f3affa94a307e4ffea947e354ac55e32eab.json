@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://wikimile.com/",
+  "content_hash": "7e929c7e9f9a1f706862f49c53b6c7a674197137cf14a1ae850f0a5e32ca8f89",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "87bfcd60a0ae4630acd22905dbf20df93280b94b1cc8e3ebca08c46f5fef75d9",
+    "title": "Wikimile：维基百科版的宝可梦 GO",
+    "summary": "一个将地理位置与维基百科结合的趣味项目。"
+  }
+}

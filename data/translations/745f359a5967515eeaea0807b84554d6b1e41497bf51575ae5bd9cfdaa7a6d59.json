@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/greptile",
+  "content_hash": "37c4d675ead9dd270eace03210d12c5b954589c4956788cb4c31ee22d7efcfad",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2b51e2467cd0b50b00fab0a29a029f93e8dbcad96cb1d5f11ed9708a60e06620",
+    "title": "人类代码审查的终结？— Greptile CEO Daksh Gupta",
+    "summary": "Greptile 客户允许该机器人直接合并 Pull Request，其开发者深知该工具可能出错的各种方式。"
+  }
+}

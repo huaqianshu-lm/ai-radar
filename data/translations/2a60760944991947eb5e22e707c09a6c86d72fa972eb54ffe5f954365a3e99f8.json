@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/DI2R5CRRQVNSXD",
+  "content_hash": "383df45d8f14db6353737da04e113c0bf729be51ce177e2e673e8486b49a6247",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3c76030b9bff2db865a8d2969dcf656f8a3f6c3d1563b30bcadfaf039cb6bf2e",
+    "title": "Product Hunt: n8n Werk — 在统一的开源工作区中运行编码 Agent 和 Bot",
+    "summary": "一个允许在同一个开源工作区中运行各类编码 Agent 和机器人的平台。"
+  }
+}

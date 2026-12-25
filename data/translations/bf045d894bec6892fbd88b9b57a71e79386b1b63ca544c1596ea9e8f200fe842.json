@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openai/codex/issues/70477",
+  "content_hash": "23f936de74e2018aecc05df12144ff867e18e636d69ac14c26e27f82d766479f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "99c1cc26f3ee8195d0b32cc09e04e35d83eb049c5e169e37672902c49697509e",
+    "title": "OpenAI Codex 拒绝通过 MIDI、乐谱和代码创作原创音乐",
+    "summary": "OpenAI Codex 现已拒绝通过 MIDI、乐谱以及代码形式创作原创音乐。"
+  }
+}

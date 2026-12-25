@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/Thysrael/Horizon",
+  "content_hash": "d33941ef92d5aa9b35cc7b031cc362ba32a4b9d1264b704660f8a38a0fb4107b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "eeed1c410282f5ab07353b6de9ee87984bc9f776689ba9f5e65dcaafb533f89e",
+    "title": "Thysrael / Horizon：一个用 AI 构建的专属新闻雷达，支持生成中英文每日简报，基于 Python 开发",
+    "summary": "一个用 AI 构建的专属新闻雷达，支持生成中英文每日简报，基于 Python 开发。"
+  }
+}

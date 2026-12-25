@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/PIV2M27CX4LS5Y",
+  "content_hash": "e198ae6762d0bf31277402d5439ca86d666ef939bb406bbbad7fedcc04cf98bb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d1ed37c1093465800bab161849d160e45d88b126a27885afeed1c6c15560820f",
+    "title": "Product Hunt: 21st — 为你的编码 Agent 注入设计品味",
+    "summary": "一个面向设计工程师的 npm 类工具，帮助教导编码 Agent 你的设计风格。"
+  }
+}

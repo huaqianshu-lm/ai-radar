@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/ainews-agent-oversight",
+  "content_hash": "dfaecd567cce845601da05b59c2a4fc83ab70c5570259bb02dcd15c91f7de9f1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "596f56aa1ad51f9894d06dc94534d12d4ddb9e7a922678295b9c49b05017e42a",
+    "title": "OpenAI (EIM-1)、Anthropic 与 Thinking Machines 的 Agent 监督机制",
+    "summary": "探讨了三家 AI 实验室如何监督用于辅助构建下一代模型的 Agent。"
+  }
+}
