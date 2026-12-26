@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/italianconcerto/roguelm",
+  "content_hash": "364cb7c6ebc944f11c0d4ff42963316e8236a34c7562cbcc2d69b0d0356bd6fe",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cb652fa7356336f93f919e6b140a5ee890f17cf35df4f48e1b702fe287c588ab",
+    "title": "Show HN：Rogue – 在不使用拒绝向量的情况下编辑开放权重语言模型",
+    "summary": "介绍了一款用于编辑开放权重语言模型的开源工具及相关讨论。"
+  }
+}

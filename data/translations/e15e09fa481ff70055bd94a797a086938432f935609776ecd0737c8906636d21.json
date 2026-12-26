@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+  "content_hash": "f868e3619bf70cf7b30b8acd7a55ee355c73264e41f3e40298605953a8a0e0a4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "44c2a97e0d115e5499ee1db2b1223e229cbf7292d8860df21cf177526d5d919b",
+    "title": "Google 如何借助 ADK 和 MCP 构建数据中心供应链 AI 平台",
+    "summary": "介绍了 Google 构建数据中心供应链 AI 平台的实践经验。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/nv-tlabs/kimodo",
+  "content_hash": "01773180341e3c649a86b16d8f28937b4cc9b2140223e7e75d7b1e3bc1c6c5d5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "50a1e5f99028e1dd8efd83c31a9d1b8459b8c3506d081c42d0fc882b6cdbee97",
+    "title": "nv-tlabs / kimodo 运动生成模型",
+    "summary": "Kimodo 的官方实现，这是一个用于生成高质量人类（或类人）运动的运动学运动扩散模型，使用 Python 编写。"
+  }
+}

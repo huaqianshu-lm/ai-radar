@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://typesafe.ai/blog/jev-1-16",
+  "content_hash": "314de1aac85bbb489cf4fdcad50321ebcf4c91a0c7fa78ce574026679e962552",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0633cc0096e4c15b7052f96c21e4c7f70dd0afeb5e8d7b03b1fc99811d9d4dea",
+    "title": "Jev 1.16 发布",
+    "summary": "发布了 Jev 1.16 版本的相关博客文章与更新内容。"
+  }
+}

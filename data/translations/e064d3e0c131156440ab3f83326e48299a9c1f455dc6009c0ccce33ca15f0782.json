@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-25",
+  "content_hash": "f44751e46a458764668b8dfd0125c4137d9929f208771abbf5f4858e7c6ba8c5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a03b7109fe6f632e5c93d281e094e8735d250c9323a71da745f98dbc35810a05",
+    "title": "Grok 1.8 详情、Anthropic 生物领域合作以及 Pangram 4.2",
+    "summary": "AI 快讯总结：介绍了 Grok 1.8 的细节、Anthropic 的生物学合作项目以及 Pangram 4.2。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://ytimesy.com/blog/bash-only",
+  "content_hash": "c514a9d57784b94e4fc8911bdbd43c038f2ef9b3e5c3eddf55ec0771ecc37653",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "581a940e6abd641077ca99abb53c86421134c66746284ed3ec168ce4d2a6c713",
+    "title": "Bash 是编码智能体所需的唯一工具",
+    "summary": "探讨了在编码智能体开发中，Bash 终端作为核心工具的重要性和实用性。"
+  }
+}

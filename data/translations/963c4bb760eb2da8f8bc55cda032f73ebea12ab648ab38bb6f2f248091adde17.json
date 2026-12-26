@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+  "content_hash": "2dcac62ec006ec1ecd89b0b103ca2e2e661f199678b5c24e0ee8ab8ee34ae1c4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4bb83deed9165c198c072e0fdf9df41c442acbd234426637327e918ee0fdfaeb",
+    "title": "我如何构建和发布 Datasette 插件",
+    "summary": "分享了使用 datasette-plugin 构建和发布全新 Datasette 插件的完整流程。"
+  }
+}

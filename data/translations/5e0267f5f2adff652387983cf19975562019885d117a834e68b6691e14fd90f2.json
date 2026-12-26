@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51050528",
+  "content_hash": "64be4c41203ca3f3c7e6d27ab53da5ebe4659c7b07014b8fcc21fbfcfdacf3f6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+    "title": "HN 问答：Anthropic 是否使用用户选择退出的 Claude 轨迹来构建 RL 环境？",
+    "summary": "根据 Anthropic 的隐私政策引发的关于训练强化学习环境数据的讨论。"
+  }
+}

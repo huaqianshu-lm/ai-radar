@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/scipy/scipy",
+  "content_hash": "8539dce9bfbe857133b9514954ab895054691e06eb5f2970c91329198cb618b7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "23469e505384aa4620ba9fd426ac3c84100544235c33d91e98cb550012dd0c63",
+    "title": "scipy / scipy 科学计算库主仓库",
+    "summary": "SciPy 库的主仓库源码。"
+  }
+}

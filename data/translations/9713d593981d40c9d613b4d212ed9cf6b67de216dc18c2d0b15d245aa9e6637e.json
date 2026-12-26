@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/QT7CRN54UBFVM6",
+  "content_hash": "4f9eeff9ba45b02585666cc9266bda87597122c09757a721a886e1a508027eeb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0368b88fa2976649b59d6a023f08a9ae4eef65993d929bc029e2b071e6b8ed34",
+    "title": "Product Hunt：Diffkind — 捕获损坏的 API 调用并在 API 更改时获取 Pull Request 草稿",
+    "summary": "介绍 Diffkind 产品，用于自动捕获损坏的 API 调用并在其发生变更时生成 Pull Request 草稿。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/ErikHellman/kiri",
+  "content_hash": "934f891fc5b720e78723b78174eccf98612bfff4815121b2f2a38b709355b9b3",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "861d097975702c6e47069fd6e6eae3b79ff48a78e3ac9572f7210d0f7470d001",
+    "title": "Show HN：Kiri – 支持 SSH、大文件和实时 Markdown 预览的 macOS 文本编辑器",
+    "summary": "作者开发 Kiri 的初衷是为了满足自己对特定功能 macOS 文本编辑器的需求。"
+  }
+}

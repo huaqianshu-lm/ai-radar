@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/googlecolab/google-colab-cli",
+  "content_hash": "7b69d8f967912b9b16523523a0f64905d1c478e2023855660d256fc1cf06770e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bc4abca6ef318699c381a333dafe8efc7dd521cefc7a191275e76190f339f54d",
+    "title": "googlecolab / google-colab-cli 命令行工具",
+    "summary": "一个用于与 Google Colab 运行时进行交互的 Python 命令行工具。"
+  }
+}

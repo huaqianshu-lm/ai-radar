@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+  "content_hash": "e2cccaad9ffeb16b14bdfcc2e46085a0b2e85ad1a56b3ab29e32557bc7a06e9d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "249103414a4ff87be26938e479c94f88a54a90fdd72c51db0be973916ff9208e",
+    "title": "鹈鹕铜管乐队演奏圣诞颂歌",
+    "summary": "在圣诞节当天，作者让 Claude (Opus 5.6) 创建了一个动画场景，展示了一支鹈鹕铜管乐队向观众演奏经典圣诞颂歌。"
+  }
+}

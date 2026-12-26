@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/7CKJYL7INTPGT2",
+  "content_hash": "ab979ea416f34c016c20db52005bc46e9845b231e9cb108d6ee22ce33c44ea62",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "722e35d19b10f1aa766373f8d8201c31d195c8b244091b8e62fb71a3c54992da",
+    "title": "Product Hunt：Fixa 2.0 — 像队友一样分配工作，并收回 Pull Request",
+    "summary": "介绍 Fixa 2.0 软件，允许用户像对待队友一样为其分配工作并直接产出 Pull Request。"
+  }
+}
