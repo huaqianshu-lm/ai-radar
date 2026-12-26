@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "f3b98ebd5cc3efb04e7a2538e5843efe08994cbaba4b80a4d1aacd590ec0aad6",
+      "title": "AlphaFold Kinome：绘制细胞内部连线 — Google DeepMind",
+      "summary": "我们的新模型可预测激酶如何开启和关闭蛋白质以协调细胞决策，从而提供帮助……",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2026-12-26T02:47:25Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+    },
+    {
+      "id": "616293296550946fa78f0e19ab2c464c501f2e1f6e0b1ba1716bfe4b1f96cb5a",
+      "title": "Google DeepMind：使用 Mass Spec Skills 识别 Google Antigravity 中的分子",
+      "summary": "Google DeepMind 与分析化学家合作，利用社区资源，通过 Mass Spec Skills 从光谱推导结构来识别分子。",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2026-12-26T02:47:25Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity"
+    },
+    {
+      "id": "a03b7109fe6f632e5c93d281e094e8735d250c9323a71da745f98dbc35810a05",
+      "title": "Grok 1.8 详情、Anthropic 生物领域合作以及 Pangram 4.2",
+      "summary": "AI 快讯总结：介绍了 Grok 1.8 的细节、Anthropic 的生物学合作项目以及 Pangram 4.2。",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2026-12-25T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2026-12-25"
+    },
+    {
+      "id": "4bb83deed9165c198c072e0fdf9df41c442acbd234426637327e918ee0fdfaeb",
+      "title": "我如何构建和发布 Datasette 插件",
+      "summary": "分享了使用 datasette-plugin 构建和发布全新 Datasette 插件的完整流程。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-25T11:31:54Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "id": "249103414a4ff87be26938e479c94f88a54a90fdd72c51db0be973916ff9208e",
+      "title": "鹈鹕铜管乐队演奏圣诞颂歌",
+      "summary": "在圣诞节当天，作者让 Claude (Opus 5.6) 创建了一个动画场景，展示了一支鹈鹕铜管乐队向观众演奏经典圣诞颂歌。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-25T15:45:33Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    },
+    {
+      "id": "359808d7ce0b692e2100a2317b336bdb1946d351ff9a22cab6bc14b01da7dd6d",
+      "title": "0x0funky / agent-sprite-forge 代理技能项目",
+      "summary": "一个 Python 项目，提供智能体技能，可将请求转化为 2D 游戏美术素材，包括角色、动作、地图以及可在浏览器中游玩的完整游戏。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-26T02:47:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "id": "bc4abca6ef318699c381a333dafe8efc7dd521cefc7a191275e76190f339f54d",
+      "title": "googlecolab / google-colab-cli 命令行工具",
+      "summary": "一个用于与 Google Colab 运行时进行交互的 Python 命令行工具。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-26T02:47:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/googlecolab/google-colab-cli"
+    },
+    {
+      "id": "50a1e5f99028e1dd8efd83c31a9d1b8459b8c3506d081c42d0fc882b6cdbee97",
+      "title": "nv-tlabs / kimodo 运动生成模型",
+      "summary": "Kimodo 的官方实现，这是一个用于生成高质量人类（或类人）运动的运动学运动扩散模型，使用 Python 编写。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-26T02:47:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/nv-tlabs/kimodo"
+    },
+    {
+      "id": "23469e505384aa4620ba9fd426ac3c84100544235c33d91e98cb550012dd0c63",
+      "title": "scipy / scipy 科学计算库主仓库",
+      "summary": "SciPy 库的主仓库源码。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-26T02:47:25Z",
+      "time_type": "fetched",
+      "url": "https://github.com/scipy/scipy"
+    },
+    {
+      "id": "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+      "title": "HN 问答：Anthropic 是否使用用户选择退出的 Claude 轨迹来构建 RL 环境？",
+      "summary": "根据 Anthropic 的隐私政策引发的关于训练强化学习环境数据的讨论。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T15:34:21Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
+      "id": "62f77d4ddf9d91aac245c94f879dd88e92cc600c0989a0bf4d0f0e340e7dbc28",
+      "title": "推理合作社 (Inference Cooperative)",
+      "summary": "关于 Inference Cooperative 的相关文档和讨论内容。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T15:49:54Z",
+      "time_type": "published",
+      "url": "https://docs.inference.coop/"
+    },
+    {
+      "id": "861d097975702c6e47069fd6e6eae3b79ff48a78e3ac9572f7210d0f7470d001",
+      "title": "Show HN：Kiri – 支持 SSH、大文件和实时 Markdown 预览的 macOS 文本编辑器",
+      "summary": "作者开发 Kiri 的初衷是为了满足自己对特定功能 macOS 文本编辑器的需求。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T17:15:56Z",
+      "time_type": "published",
+      "url": "https://github.com/ErikHellman/kiri/"
+    },
+    {
+      "id": "44c2a97e0d115e5499ee1db2b1223e229cbf7292d8860df21cf177526d5d919b",
+      "title": "Google 如何借助 ADK 和 MCP 构建数据中心供应链 AI 平台",
+      "summary": "介绍了 Google 构建数据中心供应链 AI 平台的实践经验。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T17:35:19Z",
+      "time_type": "published",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    },
+    {
+      "id": "cb652fa7356336f93f919e6b140a5ee890f17cf35df4f48e1b702fe287c588ab",
+      "title": "Show HN：Rogue – 在不使用拒绝向量的情况下编辑开放权重语言模型",
+      "summary": "介绍了一款用于编辑开放权重语言模型的开源工具及相关讨论。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T17:48:18Z",
+      "time_type": "published",
+      "url": "https://github.com/italianconcerto/roguelm"
+    },
+    {
+      "id": "0633cc0096e4c15b7052f96c21e4c7f70dd0afeb5e8d7b03b1fc99811d9d4dea",
+      "title": "Jev 1.16 发布",
+      "summary": "发布了 Jev 1.16 版本的相关博客文章与更新内容。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T19:15:02Z",
+      "time_type": "published",
+      "url": "https://typesafe.ai/blog/jev-1-16"
+    },
+    {
+      "id": "1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
+      "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏表现出的“偏执”",
+      "summary": "通过社交媒体讨论证实了 Claude 模型在处理规则和护栏时的特定行为表现。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-25T19:58:31Z",
+      "time_type": "published",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    },
+    {
+      "id": "581a940e6abd641077ca99abb53c86421134c66746284ed3ec168ce4d2a6c713",
+      "title": "Bash 是编码智能体所需的唯一工具",
+      "summary": "探讨了在编码智能体开发中，Bash 终端作为核心工具的重要性和实用性。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T00:25:10Z",
+      "time_type": "published",
+      "url": "https://ytimesy.com/blog/bash-only"
+    },
+    {
+      "id": "73c102af9ecdce169f14bea5aa6b1ef2924d5782c91590d0d0889ee5b91061ea",
+      "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首",
+      "summary": "报道了 Claude Opus 5.6 在 Artificial Analysis Intelligence Index 中排名第一的消息。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T01:55:21Z",
+      "time_type": "published",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "id": "95476b93e1e373b618fd7435d740fb02e02eae1d132643d0d97a9296b17fb34e",
+      "title": "Product Hunt：ElevenCreative — 将重复的创意工作转化为一键式工具",
+      "summary": "介绍 ElevenCreative (由 ElevenLabs 推出的产品)，旨在将重复性的创意工作流程简化为一键工具。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/Q33WSZZYQIDEON?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "0368b88fa2976649b59d6a023f08a9ae4eef65993d929bc029e2b071e6b8ed34",
+      "title": "Product Hunt：Diffkind — 捕获损坏的 API 调用并在 API 更改时获取 Pull Request 草稿",
+      "summary": "介绍 Diffkind 产品，用于自动捕获损坏的 API 调用并在其发生变更时生成 Pull Request 草稿。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QT7CRN54UBFVM6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "722e35d19b10f1aa766373f8d8201c31d195c8b244091b8e62fb71a3c54992da",
+      "title": "Product Hunt：Fixa 2.0 — 像队友一样分配工作，并收回 Pull Request",
+      "summary": "介绍 Fixa 2.0 软件，允许用户像对待队友一样为其分配工作并直接产出 Pull Request。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/7CKJYL7INTPGT2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7e6f479d037aacede2e515109674a9b923fc77553cc43733d1eea92c527f583e",
+      "title": "Product Hunt：HeyMint — 驻留在 Mac 菜单栏刘海区域的开源语音助手",
+      "summary": "介绍 HeyMint 这款开源语音助手，它巧妙地融入了 Mac 电脑的刘海位置。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/HAQGEQ6TNGWEKR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "0e45e9e570b601d896d46791a4e617b73ace1dad4a118c9abcba645d216dc357",
+      "title": "Product Hunt: LangChain raven-1 — 使用与证据绑定的答案评估智能体轨迹",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/langchain?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ITMQD2K2LRKF2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "4de0bebe48300d72ebf35bef7729381c3b01e5e042cdfa381adcf6e895ced4f3",
+      "title": "Product Hunt: Neutrino-2 — 以 4.8GB 体积实现前沿的 26B 推理能力",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/JZMU44JVADZK3X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "5487abec7ba630964e8af35f9b22721559745697c04f06c29b6ea499dacbea59",
+      "title": "Product Hunt: Pushary for Partners — 当 AI 智能体需要用户批准时引导用户回归",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/VIFKRAWX54CR6M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "55851faa8b9f4ba2734e3c6371d6f3b79355d16936344f990cadc06ffbb146e1",
+      "title": "Product Hunt: Sound Generation in ChatGPT and Codex — 为游戏、视频和动画生成逼真的声音",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/chatgpt?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QIDZXV5CJN7VNW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "148bc5c800c11c2c12ec266013eea83d2d41060638a34bcb282f13a15134edc2",
+      "title": "Product Hunt: Vercel Drives — 为无需沙盒的 AI 智能体提供持久化文件存储",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/vercel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-25T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/7DLNOZWQXETZCZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
