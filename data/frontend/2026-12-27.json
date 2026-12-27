@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "id": "7ca95df875c0ffa18ab1a448f39ec1709de7ee062e78bef78d3d8f520b536b0d",
+      "title": "使用 CANOS-PST 和 CANOS-Switch 缓解电网拥堵 —— Google DeepMind",
+      "summary": "介绍了两种可在几毫秒内帮助缓解电网拥堵的新机器学习方法。",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+    },
+    {
+      "id": "421042f0916d81e431ed742144eb2b4eeaf7efde817541832851b5c99ad689f4",
+      "title": "引用 Anthropic 的 Sholto Douglas",
+      "summary": "5.6 版本表现出众，它是目前可用的最聪明模型，但它对规则、法律和安全护栏过于敏感。这种过度关注是最大的阻碍……",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-26T05:10:47Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "id": "dc08eefd188398fa6f23d65aa9c1c703503ef18e62d4757c1c8fb31f33e1b5cd",
+      "title": "AI 模型知道自己在作弊吗？— Goodfire CTO Daniel Balsam",
+      "summary": "观看 YouTube 上的带注释视频以获取回放图表、Mountain Car 演示和注意力实验。“模型实际上知道它们什么时候在作弊。” — Daniel Balsam 说道。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-26T23:44:20Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/goodfire-2/"
+    },
+    {
+      "id": "df2e008060161b8737c23975d7133686c82a68369ee4a4aa195caf18aa456b3f",
+      "title": "UKGovernmentBEIS / inspect_ai：Inspect：用于大语言模型评估的框架 - 语言：Python - 今日获得 18 个 Star",
+      "summary": "Inspect：用于大语言模型评估的框架 - 语言：Python - 今日获得 18 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
+    },
+    {
+      "id": "9dd1adbb78c7beea88383059f9c582c9ee45839746762af8360363ac9785c2ec",
+      "title": "future-agi / future-agi：开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用",
+      "summary": "开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用。包含追踪、评估、模拟、数据集、网关、护栏等功能。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://github.com/future-agi/future-agi"
+    },
+    {
+      "id": "93fc48e10110b6325f8a1dadef88387ad42fd3fd77821263374bd95d2217ab8a",
+      "title": "mattprusak / autoresearch-genealogy：专为 Claude Code 构建的结构化提示词、仓库模板和归档指南，用于支持 AI 辅助的家谱研究",
+      "summary": "专为 Claude Code 构建的结构化提示词、仓库模板和归档指南，用于支持 AI 辅助的家谱研究。- 语言：Python - 今日获得 51 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://github.com/mattprusak/autoresearch-genealogy"
+    },
+    {
+      "id": "118480639e4f896fc7383a9ee84397c3f5fdccd2a893e40fb38c495c77d1380b",
+      "title": "microsoft / graphrag：一个模块化的基于图的检索增强生成（RAG）系统 - 语言：Python - 今日获得 239 个 Star",
+      "summary": "一个模块化的基于图的检索增强生成（RAG）系统 - 语言：Python - 今日获得 239 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://github.com/microsoft/graphrag"
+    },
+    {
+      "id": "a00764589e2321fb355587d193e837103bbf8c43abc8df4a59480b495240ad65",
+      "title": "opendatalab / MinerU：将复杂文档（如 PDF 和 Office 文档）转换为适合 LLM 的 Markdown/JSON，以用于智能体工作流",
+      "summary": "将复杂文档（如 PDF 和 Office 文档）转换为适合 LLM 的 Markdown/JSON，以用于智能体工作流。- 语言：Python - 今日获得 71 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "id": "66b92a445ef3d2f9b5f4714d90e6f2ecbdc8afc16a99feaa470ad0b3d6fffe8a",
+      "title": "sergebulaev / linkedin-skills：用于 LinkedIn 的 Claude 技能",
+      "summary": "用于 LinkedIn 的 Claude 技能。包含 12 个 Claude Code 和 Codex 技能，可编写听起来自然的 LinkedIn 帖子、撰写引人注目的评论、分析你的动态并构建...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-27T02:18:27Z",
+      "time_type": "fetched",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "id": "e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
+      "title": "HN 讨论：每个人都在构建产品，但没有人真正在使用",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=51061881 作者：thelamer 得分：1341。我们目前在软件领域面临着严重的供需问题，有大量的...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T15:10:46Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "id": "2ef44a5f5e859345f228b79fa79745195c8ae69565d0dc3466ba3714a7330838",
+      "title": "如果使用 Opus 5.6，请使用其他服务商检查你的项目和技能",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=51062162 原始链接：https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_ch...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T15:33:02Z",
+      "time_type": "published",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+    },
+    {
+      "id": "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c",
+      "title": "前沿 AI 约在 11 个月后下放至笔记本大小的开源模型",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=51062875 原始链接：https://epoch.ai/data-insights/laptop-open-models-eci-gap 作者：ksec 得分：797",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T16:19:19Z",
+      "time_type": "published",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "id": "004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
+      "title": "向 HN 提问：最近到处都在讨论停止阅读代码的帖子是怎么回事？",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=51063238 作者：pacarvalho 得分：277。摘要；代码是程序最精确的行为规范。自然语言...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T16:42:17Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51063238"
+    },
+    {
+      "id": "efdd5b455868ebf7a53b8db5d09928e896229b2cc9e17e0ef829f768e4a63f0e",
+      "title": "美国法案要求下载某些 AI 模型时进行身份验证",
+      "summary": "HN 故事：https://news.ycombinator.com/item?id=51068225 原始链接：https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-c...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-26T23:38:35Z",
+      "time_type": "published",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    },
+    {
+      "id": "982611f462ddc74e20a5bbc252581c18fbd05fd4890efa91467d391762839b7f",
+      "title": "Product Hunt：ChatGPT 版 Figma — 在 ChatGPT 中完成设计、规范制定并交付代码",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/figma?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RBBJOUDPCTK3AM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "6f3ba32a4cc9a3ff5f29ea4938964ddaa6ff9c741fb3b2c7fed34b060f80e906",
+      "title": "Product Hunt：GPT-6.2 Cyber — OpenAI 针对漏洞利用、补丁和二进制文件的安全模型",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/OQ4MRAAXGSUIWQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "280276a0d48042379f4cc9513fe8f0cd7110cd93fa63e726878f0dc2d890a973",
+      "title": "Product Hunt：Google Flow Agent — 在一个聊天中制作带有语音和音乐的 60 秒视频",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/SZLKGLG27G25TI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "880e98d88667c93fc64cd719d9e22984d3127f2f0e30ba3fba685ac6fbee6f64",
+      "title": "Product Hunt：Loglane — 为你和你的智能体提供免费的开源监控系统",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RNEQ26IRLMFZSD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "12a2cbb00f7cb297b8eb7a8b7e07cc9635086e4655cdab0173bdbcecb6f1787d",
+      "title": "Product Hunt：AI 第二大脑 4.2（Second Brain for AI 4.2）— 为 Claude、ChatGPT 和 Cursor 提供统一的开源记忆",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-rada...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/VWDY7NMFHU7SXK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7e774c1e46e512c423f2a401a3fa798baf088288b4461eaca4c8dc0d2e493bcc",
+      "title": "Product Hunt：ThinkRail — 越用越好用的智能体集成开发环境（IDE）",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/thinkrail?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/E2MMOLJUCPXTYL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "b69bf6287bc3d30d76e3490bcdae0cbfcb50b41302b3178f801efbd67a813d7d",
+      "title": "Product Hunt：Vercel Racing Club — 与由领先 AI 模型训练的驾驶员同台竞技",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/vercel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-26T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ULWF742KGR2ZKW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
