@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51063238",
+  "content_hash": "fb192fabe4e12b528ee239184e38c1c29a00b20a0efbd96d0af4386111089aaa",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
+    "title": "向 HN 提问：最近到处都在讨论停止阅读代码的帖子是怎么回事？",
+    "summary": "HN 故事：https://news.ycombinator.com/item?id=51063238 作者：pacarvalho 得分：277。摘要；代码是程序最精确的行为规范。自然语言..."
+  }
+}

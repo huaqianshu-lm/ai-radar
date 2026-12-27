@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/sergebulaev/linkedin-skills",
+  "content_hash": "bd2ef0ce8b7338c7fb39c7d3c3371d729ad25129c9293ba8def909a88e80d6b1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "66b92a445ef3d2f9b5f4714d90e6f2ecbdc8afc16a99feaa470ad0b3d6fffe8a",
+    "title": "sergebulaev / linkedin-skills：用于 LinkedIn 的 Claude 技能",
+    "summary": "用于 LinkedIn 的 Claude 技能。包含 12 个 Claude Code 和 Codex 技能，可编写听起来自然的 LinkedIn 帖子、撰写引人注目的评论、分析你的动态并构建..."
+  }
+}

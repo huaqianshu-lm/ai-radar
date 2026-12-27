@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/mattprusak/autoresearch-genealogy",
+  "content_hash": "92d1ac555f97b4b084a9a1dcd5d59b92848126267e11be6bf3130e3949dbf505",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "93fc48e10110b6325f8a1dadef88387ad42fd3fd77821263374bd95d2217ab8a",
+    "title": "mattprusak / autoresearch-genealogy：专为 Claude Code 构建的结构化提示词、仓库模板和归档指南，用于支持 AI 辅助的家谱研究",
+    "summary": "专为 Claude Code 构建的结构化提示词、仓库模板和归档指南，用于支持 AI 辅助的家谱研究。- 语言：Python - 今日获得 51 个 Star"
+  }
+}

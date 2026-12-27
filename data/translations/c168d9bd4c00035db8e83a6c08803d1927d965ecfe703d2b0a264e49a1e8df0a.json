@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/future-agi/future-agi",
+  "content_hash": "1e4495301f375543b818e2501fe6f5567514a9c18f01bb7738d1139f6397ec85",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9dd1adbb78c7beea88383059f9c582c9ee45839746762af8360363ac9785c2ec",
+    "title": "future-agi / future-agi：开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用",
+    "summary": "开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用。包含追踪、评估、模拟、数据集、网关、护栏等功能。"
+  }
+}

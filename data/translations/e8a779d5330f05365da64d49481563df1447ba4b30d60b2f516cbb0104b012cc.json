@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+  "content_hash": "cca5e31afdb6dc01d0e58a40f5dda0d96d93c25e7e3847562fb5c9cd76e8117b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "421042f0916d81e431ed742144eb2b4eeaf7efde817541832851b5c99ad689f4",
+    "title": "引用 Anthropic 的 Sholto Douglas",
+    "summary": "5.6 版本表现出众，它是目前可用的最聪明模型，但它对规则、法律和安全护栏过于敏感。这种过度关注是最大的阻碍……"
+  }
+}

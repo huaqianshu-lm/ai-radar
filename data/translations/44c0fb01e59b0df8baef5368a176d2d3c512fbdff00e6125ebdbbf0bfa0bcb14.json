@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/opendatalab/MinerU",
+  "content_hash": "e4e93eacd5aee6cb69bc04598edf5affb6fc387155d6c75fe3af89fa3cabf495",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a00764589e2321fb355587d193e837103bbf8c43abc8df4a59480b495240ad65",
+    "title": "opendatalab / MinerU：将复杂文档（如 PDF 和 Office 文档）转换为适合 LLM 的 Markdown/JSON，以用于智能体工作流",
+    "summary": "将复杂文档（如 PDF 和 Office 文档）转换为适合 LLM 的 Markdown/JSON，以用于智能体工作流。- 语言：Python - 今日获得 71 个 Star"
+  }
+}
