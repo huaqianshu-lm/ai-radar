@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/SI54LLQYJG2FOM",
+  "content_hash": "fb36828df774df6665f45baecd3b6c1a7b6ffeb8fc5bdcd58400786e1e090148",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d708a583e72751d054e2dfe5304aa25c2d4cdecbfe2a86992f482db68452efa7",
+    "title": "Tower of HN — 浏览 Hacker News 并大声朗读评论",
+    "summary": "Product Hunt 页面介绍：进入 Hacker News 并大声听取评论内容。"
+  }
+}

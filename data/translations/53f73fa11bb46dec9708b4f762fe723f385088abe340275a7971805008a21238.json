@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+  "content_hash": "7e4206a7ff9627be7c00bd2fcb754752f091454c1ee8d4653ac68edefcaff490",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "5233420ebe3f11ceed25f80130593653bd0522001cbd09588fcf906f6dd846ea",
+    "title": "Intel GPU D270：为不断演进的 AI 模型准备的软件",
+    "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51070459 原始链接：https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-fro..."
+  }
+}

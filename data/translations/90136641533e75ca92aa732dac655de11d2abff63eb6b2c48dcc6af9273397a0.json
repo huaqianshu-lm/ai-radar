@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+  "content_hash": "2a3bf38e1a79469e7a513507d6cfebf273005e4f8a81f821f7089ad25b373107",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "c67cbc5133a91a64857b8c0bb93d04a931a9d89a3c873108fa7b8346e0ddadb4",
+    "title": "在单张 GB10 上优化 DeepSeek-v4.1-Flash-1214 推理",
+    "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51079145 原始链接：https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb..."
+  }
+}

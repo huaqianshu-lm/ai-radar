@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/openai/whisper",
+  "content_hash": "b4c73ca4bc3519b5c42d0cb0005c00d317ec0848fa55c69e67a15b968e3e2965",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "24d2ebb24ff35b75f31b1ebea440e9a7ede373c9794c62b2d92a1b95f87d8255",
+    "title": "openai / whisper：通过大规模弱监督实现的鲁棒语音识别",
+    "summary": "通过大规模弱监督实现的鲁棒语音识别。语言：Python —— 今日获得 204 个 Star"
+  }
+}

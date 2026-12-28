@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+  "content_hash": "062735e5a268e8b8484483a8735fbb3df3bd14d50514195aa52e2de0a7b14a89",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0a8fe079a7b55dc6bffacd89eced856be7f8c5a637dd254e828746cccb42a767",
+    "title": "终结与开始",
+    "summary": "Armin Ronacher 关于 Agent 工程现状及未来发展方向的年终回顾，其中有很多值得思考的内容..."
+  }
+}

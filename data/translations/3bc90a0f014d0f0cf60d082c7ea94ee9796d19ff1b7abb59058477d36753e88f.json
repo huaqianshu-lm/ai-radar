@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/yushui2022/Moltskin-Browser",
+  "content_hash": "20fbcb78ed30e1a1e601f387dbee64efcd3739f0314d0ea5f2ae8d8370d8a39a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "24298949f1e6504f24b67ca44b93103baf8e951e524af64010f0b31fd9cb8980",
+    "title": "yushui2022 / Moltskin-Browser：基于修补版 Chromium 构建的开源反检测指纹浏览器 —— 为 AI Agent（如 Claude、GPT/Codex、Antigravity 等）提供隔离配置文件、代理和本地运行时",
+    "summary": "基于修补版 Chromium 构建的开源反检测指纹浏览器 —— 为 AI Agent（如 Claude、GPT/Codex、Antigravity 等）提供隔离配置文件、代理和本地运行时"
+  }
+}

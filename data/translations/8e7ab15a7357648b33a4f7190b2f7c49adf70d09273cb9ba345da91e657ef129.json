@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+  "content_hash": "646b2b7b4f699fa3f8a47ce282f49ddf5258d8a20748038d603d504bc6f333b4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "58cf9baac8631fedf298285166e5715072b45f69550212929d5ff95f11cd273b",
+    "title": "使用静态站点生成器发布 Git 仓库",
+    "summary": "Alex Chan 的精彩工作，他们将公共项目从 GitHub 迁移到了自己的静态托管服务..."
+  }
+}

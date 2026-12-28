@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "content_hash": "a75ffcd550dbb69027d2961935f9f1979abf7f9882b2c0fa8a3af95f61f85e2b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "626a9cf1fa76876d35b8ec4fccc917817e5db7dedb391111c7b33855eeee7e7f",
+    "title": "Gemini 的专用密码分析安全防护 — Google DeepMind",
+    "summary": "防止 Gemini 被用于破解广泛使用的密码学方案。现代密码学支撑着..."
+  }
+}

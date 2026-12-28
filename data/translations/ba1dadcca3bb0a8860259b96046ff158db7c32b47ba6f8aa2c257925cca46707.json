@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/NVIDIA/warp",
+  "content_hash": "4ce8489f7b9de1a375701b2cdcd4d24eed9169ad2d7360b6764b34173f63c6bd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bec68bd795809b5ef51f8b5385259484239ef1c7538187730675e93e968f7037",
+    "title": "NVIDIA / warp：用于 GPU 加速仿真、机器人技术和机器学习的 Python 框架",
+    "summary": "用于 GPU 加速仿真、机器人技术和机器学习的 Python 框架。语言：Python —— 今日获得 230 个 Star"
+  }
+}

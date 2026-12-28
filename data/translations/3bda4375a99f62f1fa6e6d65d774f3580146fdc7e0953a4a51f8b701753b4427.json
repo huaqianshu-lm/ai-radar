@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "content_hash": "2c4ab6316efa550ea9bf921e9078a00eec7a4a94dca9368984cb3cfe53b968c6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+    "title": "Nvidia 的 AI 芯片消耗了全球 6–9% 的 EUV 产能，高于 2023 年的 1%",
+    "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51073598 原始链接：https://epoch.ai/data-insights/nvidia-euv-capacity-share 作者：acossta 得分：361"
+  }
+}

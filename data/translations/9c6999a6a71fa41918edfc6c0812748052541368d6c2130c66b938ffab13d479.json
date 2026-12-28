@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/QDJFKM7SDECVJ7",
+  "content_hash": "f714aff2b7cb08af9b48d2fee1a9043cc8f8c17e3671e7677d89ea51c4b673a9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ed92b179f6312e85a24352f2ee7b8dd6a229cb13fb903d8a1a573c572a606820",
+    "title": "Reverse API Engineer — 将网站转化为强类型 API 客户端的工具",
+    "summary": "Product Hunt 页面介绍：将网站转化为强类型 API 客户端。"
+  }
+}
