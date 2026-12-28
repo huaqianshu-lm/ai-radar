@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "626a9cf1fa76876d35b8ec4fccc917817e5db7dedb391111c7b33855eeee7e7f",
+      "title": "Gemini 的专用密码分析安全防护 — Google DeepMind",
+      "summary": "防止 Gemini 被用于破解广泛使用的密码学方案。现代密码学支撑着...",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2026-12-28T02:42:03Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    },
+    {
+      "id": "447b87e5e785ae3e965bd87c3d3c6fb670e8860c1ba69891b834c56572faee39",
+      "title": "你无法强迫人们去修复问题：对 Colin Percival 的访谈",
+      "summary": "我对“你无法强迫人们去修复问题：对 Colin Percival 的访谈”的评论 —— Hacker News。自从我开始深入使用编码 Agent 以来，我注意到...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-27T10:05:56Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
+    {
+      "id": "0a8fe079a7b55dc6bffacd89eced856be7f8c5a637dd254e828746cccb42a767",
+      "title": "终结与开始",
+      "summary": "Armin Ronacher 关于 Agent 工程现状及未来发展方向的年终回顾，其中有很多值得思考的内容...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-27T11:54:04Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "id": "58cf9baac8631fedf298285166e5715072b45f69550212929d5ff95f11cd273b",
+      "title": "使用静态站点生成器发布 Git 仓库",
+      "summary": "Alex Chan 的精彩工作，他们将公共项目从 GitHub 迁移到了自己的静态托管服务...",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-27T12:25:25Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    },
+    {
+      "id": "bec68bd795809b5ef51f8b5385259484239ef1c7538187730675e93e968f7037",
+      "title": "NVIDIA / warp：用于 GPU 加速仿真、机器人技术和机器学习的 Python 框架",
+      "summary": "用于 GPU 加速仿真、机器人技术和机器学习的 Python 框架。语言：Python —— 今日获得 230 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-28T02:42:03Z",
+      "time_type": "fetched",
+      "url": "https://github.com/NVIDIA/warp"
+    },
+    {
+      "id": "b6bb9341088f095442de1a74399cf3b7f18543efbdba973ae61774083f821ac5",
+      "title": "Panniantong / Agent-Reach：赋予你的 AI 智能体观察整个互联网的眼睛",
+      "summary": "赋予你的 AI 智能体观察整个互联网的眼睛。阅读并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用 - 编程语言未知。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-28T02:42:03Z",
+      "time_type": "fetched",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "id": "24d2ebb24ff35b75f31b1ebea440e9a7ede373c9794c62b2d92a1b95f87d8255",
+      "title": "openai / whisper：通过大规模弱监督实现的鲁棒语音识别",
+      "summary": "通过大规模弱监督实现的鲁棒语音识别。语言：Python —— 今日获得 204 个 Star",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-28T02:42:03Z",
+      "time_type": "fetched",
+      "url": "https://github.com/openai/whisper"
+    },
+    {
+      "id": "24298949f1e6504f24b67ca44b93103baf8e951e524af64010f0b31fd9cb8980",
+      "title": "yushui2022 / Moltskin-Browser：基于修补版 Chromium 构建的开源反检测指纹浏览器 —— 为 AI Agent（如 Claude、GPT/Codex、Antigravity 等）提供隔离配置文件、代理和本地运行时",
+      "summary": "基于修补版 Chromium 构建的开源反检测指纹浏览器 —— 为 AI Agent（如 Claude、GPT/Codex、Antigravity 等）提供隔离配置文件、代理和本地运行时",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-28T02:42:03Z",
+      "time_type": "fetched",
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    {
+      "id": "5233420ebe3f11ceed25f80130593653bd0522001cbd09588fcf906f6dd846ea",
+      "title": "Intel GPU D270：为不断演进的 AI 模型准备的软件",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51070459 原始链接：https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-fro...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-27T04:46:00Z",
+      "time_type": "published",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    },
+    {
+      "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
+      "title": "日本年度热词是“gyurareru”，指因 AI 失去工作",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51072023 原始链接：https://www.nippon.com/en/articles/-/58275 作者：DeepLogin 得分：523",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-27T09:16:39Z",
+      "time_type": "published",
+      "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+      "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+      "title": "Nvidia 的 AI 芯片消耗了全球 6–9% 的 EUV 产能，高于 2023 年的 1%",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51073598 原始链接：https://epoch.ai/data-insights/nvidia-euv-capacity-share 作者：acossta 得分：361",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-27T13:29:24Z",
+      "time_type": "published",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "id": "00cb2bc15e54cf8681f1293298331a477327caebf6d0c16e2952a2988dd10f1c",
+      "title": "Model_Citizens：第 40 届混沌通信大会",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51074580 原始链接：https://events.ccc.de/congress/2026/infos/startpage.html 作者：sebastian_z 得分：225",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-27T15:05:27Z",
+      "time_type": "published",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
+    },
+    {
+      "id": "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
+      "title": "AI 债务保险成本飙升至历史最高水平",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51077249 原始链接：https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de 作者：cs702 得分：189",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-27T19:28:49Z",
+      "time_type": "published",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "id": "c67cbc5133a91a64857b8c0bb93d04a931a9d89a3c873108fa7b8346e0ddadb4",
+      "title": "在单张 GB10 上优化 DeepSeek-v4.1-Flash-1214 推理",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51079145 原始链接：https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-27T22:55:25Z",
+      "time_type": "published",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
+    },
+    {
+      "id": "7bba698e06b332624e024e4245eea457e2b129400c3be6ed5ab5381f26ddd8ca",
+      "title": "Anthropic 工程师主张 Claude 应该拥有有条件的致命决策权",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51079731 原始链接：https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-sho...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-28T00:07:54Z",
+      "time_type": "published",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+    },
+    {
+      "id": "c63d1329a0bba52a680215ba307c26190ea08ffa09257ad36a403e2830b879f8",
+      "title": "2050 年的 AI：三个执念与一个乌托邦",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51079804 原始链接：https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ 作者...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-28T00:19:36Z",
+      "time_type": "published",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+    },
+    {
+      "id": "5985dd2823f835e19976be7206e98359c0ef9fa8f20127b78988a590e4f77834",
+      "title": "Anthropic 试图在 HN 上隐藏关于 Claude 致命决策权的提交内容",
+      "summary": "HN 讨论故事：https://news.ycombinator.com/item?id=51080871 作者：frontierlabs 得分：32 已被标记...",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-28T02:37:09Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51080871"
+    },
+    {
+      "id": "c30225a7f27302cbbd51279e4a5e4aabec0fa5b8f82f741e90351a1e9b0503fa",
+      "title": "Product Hunt：Canva Dream Lab — Canva 重新构建的用于图像、视频和音频的 AI 工作室",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/U5AM7JUGCRXBIT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "a06b7e47b63953ae10234f95067c3a9fbe71fa449adbdec94991ba30e68f2ce3",
+      "title": "Product Hunt：ElevenLabs Voice Design v4 — 通过简单的文本描述创建逼真的 AI 声音",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "fdcaca4790c8b8a8eca4b76ca56e03be09bde436a751b7650ae1852f2eeeb450",
+      "title": "Product Hunt：Hy4.1-flash — 腾讯推出的高性价比 220B 模型，支持 1M 上下文及视觉功能",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/GEVTL52NNR32FN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "4be023d905920a7fc6c29bf04045bee37ea2786a2ef1671b8f8b3652a91e8f06",
+      "title": "Product Hunt：KineForge Walker — 观看小型机器人在浏览器中实时学习走路",
+      "summary": "Product Hunt 页面：https://www.producthunt.com/products/kineforge-walker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RB32PK4EZKJZAF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "82b05ee1dc0822aa32429250b012514c54afebc3ce4f9318e250c9db513d978b",
+      "title": "Learning Loop Lab — 带有动态图表的 AI 学习工具",
+      "summary": "Product Hunt 页面介绍：包含带有动态图表的 AI 相关产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/M2H7HNZPVUL2A5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "ed92b179f6312e85a24352f2ee7b8dd6a229cb13fb903d8a1a573c572a606820",
+      "title": "Reverse API Engineer — 将网站转化为强类型 API 客户端的工具",
+      "summary": "Product Hunt 页面介绍：将网站转化为强类型 API 客户端。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/QDJFKM7SDECVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "9cfc1f0d31784a17e9602ff79809f298edbc03c922fab631c9a9789c01122906",
+      "title": "T3 Code v0.1.18 — 从一个开源应用运行所有编码 Agent",
+      "summary": "Product Hunt 页面介绍：通过一个开源应用统一运行所有的编程 Agent。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/BW6VSP3I3T7YZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "d708a583e72751d054e2dfe5304aa25c2d4cdecbfe2a86992f482db68452efa7",
+      "title": "Tower of HN — 浏览 Hacker News 并大声朗读评论",
+      "summary": "Product Hunt 页面介绍：进入 Hacker News 并大声听取评论内容。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-27T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/SI54LLQYJG2FOM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
