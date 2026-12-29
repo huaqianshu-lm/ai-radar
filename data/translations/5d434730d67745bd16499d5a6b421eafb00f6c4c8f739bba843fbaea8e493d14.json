@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/goldmansachs/gs-quant",
+  "content_hash": "0c00502847359f9831a714806da061197e896d95f40c5a42f65c7e446482b423",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6e0b739bf1a71bd8f6e079875123dc9e37fec043bce8c69667213f99d6dfd5ae",
+    "title": "goldmansachs / gs-quant：用于量化金融的 Python 工具包，采用 Python 编写，今日获得 52 个星标",
+    "summary": "用于量化金融的 Python 工具包，采用 Python 编写，今日获得 52 个星标。"
+  }
+}

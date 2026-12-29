@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-28",
+  "content_hash": "8fc79c805ddfd016669d6103dfa96d12170b55b20bf4085a30ed42db833ffc38",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d33684fae381c63a44a79c2ac68c386790583f11bd354d7c83128eca02c52d23",
+    "title": "Elon 透露 Grok 机密 🤖，SSI 筹备发布 🚀，Opus 5.6 存在过度谨慎倾向 ⚠️",
+    "summary": "关于 Grok 4.8 决定采用 1.8T 循环模型的相关讨论与动态。"
+  }
+}

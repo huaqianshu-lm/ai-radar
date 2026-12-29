@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+  "content_hash": "fa7aa8d27fdfb9486a24daabfb40ac21c8c4bfe1390ef6aaddab87ecb80b86d0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "333a219052df1982295a423e9b9716da917a166690cba7c3d930448dab5e7c0c",
+    "title": "Jakeschincariol / youtube-agent-skill：包含 11 个用于运营 YouTube 频道的 Claude 技能，支持基于 21 种钩子公式生成脚本、对标题和缩略图进行联合校验等功能",
+    "summary": "包含 11 个用于运营 YouTube 频道的 Claude 技能，支持基于 21 种钩子公式生成脚本、对标题和缩略图进行联合校验等功能。"
+  }
+}

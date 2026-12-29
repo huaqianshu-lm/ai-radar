@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/HR5UPAH62A437N",
+  "content_hash": "8472b97a6a90f3c6c34c3883c2b3f07a66d9151cb350191734a1e7a67cd284be",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "bd48314056209dd9d23c06e83807972c64d4bb7ae2f62d1b6fbc4f7997a14ff6",
+    "title": "Product Hunt：World Model for Agentic Commerce — 在上线前使用 AI Agent 对商店结账进行压力测试",
+    "summary": "Product Hunt 产品介绍页，利用世界模型和 AI Agent 在产品发布前测试电商结账流程。"
+  }
+}

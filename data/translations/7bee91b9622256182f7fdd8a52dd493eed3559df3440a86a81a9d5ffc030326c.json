@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/BitterSecurity/Decepticon",
+  "content_hash": "a599251141c186c3b382669c8e3f61bbe1091308a721052a8cfb1ee60c86d37b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "3aa32745f514d339e8cbe0d1c130f319d2a973e06099e00b5fc5a4f71a6679ec",
+    "title": "BitterSecurity / Decepticon：用于红队测试的自主黑客 Agent，采用 Python 编写，今日获得 1,546 个星标",
+    "summary": "用于红队测试的自主黑客 Agent，采用 Python 编写，今日获得 1,546 个星标。"
+  }
+}

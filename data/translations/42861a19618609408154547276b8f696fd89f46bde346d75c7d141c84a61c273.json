@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "content_hash": "27a0ca8f2e26c0c133fc61ba6f91ca5f90f89dc7f45d226d4f48b20767705a07",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06",
+    "title": "从 Claude 中移除防欺诈测试",
+    "summary": "来源于 Hacker News 的讨论，探讨了从 Claude 中移除防欺诈测试的相关官方文档或说明。"
+  }
+}

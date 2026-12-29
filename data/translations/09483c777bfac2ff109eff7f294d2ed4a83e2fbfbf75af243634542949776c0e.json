@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "content_hash": "e00129c06718d72e0c622d8ed8facb3c5fd459edb96eefb9c323cffcb3c9f007",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
+    "title": "检查 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过",
+    "summary": "来源于 Hacker News 的讨论，介绍了一个用于检查电脑上是否运行过 Claude Desktop 隐藏设备检查的开源项目。"
+  }
+}

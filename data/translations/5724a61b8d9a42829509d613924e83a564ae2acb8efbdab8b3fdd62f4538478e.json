@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/facebookresearch/stem-fission",
+  "content_hash": "699056de753b679f62c8f57f165da91e73383b8413d6c7f603d4b8eab748a59e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6e755fa45f57c6a2bcfb70553a0c2cca559dc8d8cd5e776f73bf5e644f81e6e5",
+    "title": "Show HN: Stem Fission，一款新的音乐音源分离模型",
+    "summary": "来自 Hacker News 的分享，介绍由 Facebook Research 推出的全新音乐音源分离模型开源项目。"
+  }
+}

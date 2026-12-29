@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://edison-land.github.io/fraude?lang=en",
+  "content_hash": "ec43e8fccc87fc97b5501fe1996f35ef434e1b8e972d2448f79000f5dcbcae2c",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7454ec2c90fa615f1dd0929dfc9ac5c1125bd02f08c3089c9faa464bedc3390a",
+    "title": "Fraude – Anthropic 耻辱墙",
+    "summary": "来源于 Hacker News 的讨论与网页项目，记录了关于 Anthropic 的相关争议内容。"
+  }
+}

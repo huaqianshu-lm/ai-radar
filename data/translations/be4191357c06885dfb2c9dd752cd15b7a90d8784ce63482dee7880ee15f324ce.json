@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/IKDPB44LTGOUG4",
+  "content_hash": "e41d59b6acda34196cbc4369e1b2e42a7c5f9220192ab3bea33b40ad8bbbf9bd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4a3549b83bb1020e616f9e3f60122dfabccf194395028c67db7e84d49c62b130",
+    "title": "ProductHunt：Claude Cross-Project Messaging — 让你的 Claude 项目相互对话",
+    "summary": "Product Hunt 产品介绍页，允许不同的 Claude 项目之间实现跨项目消息互通。"
+  }
+}
