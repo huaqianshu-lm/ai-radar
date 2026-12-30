@@ -1,205 +1,325 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "d33684fae381c63a44a79c2ac68c386790583f11bd354d7c83128eca02c52d23",
-      "title": "Elon 透露 Grok 机密 🤖，SSI 筹备发布 🚀，Opus 5.6 存在过度谨慎倾向 ⚠️",
-      "summary": "关于 Grok 4.8 决定采用 1.8T 循环模型的相关讨论与动态。",
+      "id": "80d62a7998561b5336f21f1fa5b3bff5604fbfb8ab4952040095a9f520537ff3",
+      "title": "DeepSeek 开发反思、Opus 5.6 困境与 Learner 1",
+      "summary": "AI 2026-12-29 简报：探讨了 DeepSeek 开发反思、Opus 5.6 的问题以及 Learner 1，并关注如何在中间环节优化所有内容。",
       "source": "TLDR AI",
       "source_type": "curated",
-      "display_time": "2026-12-28T00:00:00Z",
+      "display_time": "2026-12-29T00:00:00Z",
       "time_type": "published",
-      "url": "https://tldr.tech/ai/2026-12-28"
+      "url": "https://tldr.tech/ai/2026-12-29"
     },
     {
-      "id": "fff727cedf625ce603ee631aca7df6ed02e0ac09cc63e3a05afb8210f40780d1",
-      "title": "2026 年的 AI 媒体：AI 娱乐与互动世界的崛起",
-      "summary": "在 2026 年，AI 歌曲广泛流传，AI 微短剧占据观看排行榜榜首，同时视频模型能够生成可供实时探索的世界。",
+      "id": "dad9b0993898ee2e66062c390af6066c2b7075e488b1d5e7aa9d664c1ad47725",
+      "title": "[AINews] #DeClaude — 开发者对 Anthropic 的情绪降至新低，同时 $ANT 市值突破 2 万亿美元",
+      "summary": "2026年12月28日，Gergely Orosz 卸载了 Claude Desktop。Hacker News 上排名前四的热门话题中有三个与 Anthropic 相关。",
       "source": "Latent Space",
       "source_type": "developer",
-      "display_time": "2026-12-28T15:00:00Z",
+      "display_time": "2026-12-29T06:27:20Z",
       "time_type": "published",
-      "url": "https://latent.space/p/ai-media-2026/"
+      "url": "https://latent.space/p/ainews-declaude/"
     },
     {
-      "id": "3aa32745f514d339e8cbe0d1c130f319d2a973e06099e00b5fc5a4f71a6679ec",
-      "title": "BitterSecurity / Decepticon：用于红队测试的自主黑客 Agent，采用 Python 编写，今日获得 1,546 个星标",
-      "summary": "用于红队测试的自主黑客 Agent，采用 Python 编写，今日获得 1,546 个星标。",
+      "id": "b52f3959d2476ee58b2044f9c248293a83693010871644012278d6e6096feb0f",
+      "title": "Datasette 视频降临日历回顾",
+      "summary": "从 12 月 1 日到 25 日，作者每天发布一个短视频，演示 Datasette 工具生态系统在过去一段时间内新增的功能之一。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-29T20:24:35Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "id": "58d7e626d571d4ded29a1315b62f0c1b4bea7e6270362098ed3149b114316eea",
+      "title": "计算的未来是一场对话 — Kwindla Hultman Kramer, Deepgram",
+      "summary": "通过向会议礼宾询问下一步该参加哪场演讲，它能为你找到合适的场次并给出正确的房间号，展现了对话式交互的便捷。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-29T21:57:06Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/dailygram/"
+    },
+    {
+      "id": "dbb425f7bc49801447e45e22c6c7ce5241448726512b96ac3c6d0f5de64ce693",
+      "title": "引用 Amos Wenger 的观点",
+      "summary": "作者表示自己曾喜欢手写代码，就像二十多岁时喜欢争论基于零的索引与基于一的索引的优劣一样，不过具体感受因人而异。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-30T01:19:23Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    },
+    {
+      "id": "59c1b16195d77b684e3cffbd1a8c5d9722f58639417fa101fa54e20278ead094",
+      "title": "Jarvis — 语音控制 3D 建模工具",
+      "summary": "使用 OpenAI 的 Skydive 在 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 对象，它就能完成建模并发送到打印机。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-30T01:28:11Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "id": "9d67ce648f6a891927c40000a0c553d9941ecabd9e2fd694c6dc165955049364",
+      "title": "Alishahryar1 / free-claude-code 开源仓库",
+      "summary": "在终端、应用、IDE 或手机中免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 种封装工具），并获得 13 亿以上的免费 Token。",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-29T04:34:31Z",
+      "display_time": "2026-12-30T03:16:43Z",
       "time_type": "fetched",
-      "url": "https://github.com/BitterSecurity/Decepticon"
+      "url": "https://github.com/Alishahryar1/free-claude-code"
     },
     {
-      "id": "333a219052df1982295a423e9b9716da917a166690cba7c3d930448dab5e7c0c",
-      "title": "Jakeschincariol / youtube-agent-skill：包含 11 个用于运营 YouTube 频道的 Claude 技能，支持基于 21 种钩子公式生成脚本、对标题和缩略图进行联合校验等功能",
-      "summary": "包含 11 个用于运营 YouTube 频道的 Claude 技能，支持基于 21 种钩子公式生成脚本、对标题和缩略图进行联合校验等功能。",
+      "id": "ec2b8bd43eefd65f9cb1366e04d6d7239d69726ae6ef27da804d5b01341f9890",
+      "title": "NousResearch / hermes-agent：一个与你共同成长的 AI 智能体，使用 Python 编写，今日新增 390 个 Star",
+      "summary": "一个与你共同成长的 AI 智能体，使用 Python 编写，今日新增 390 个 Star。",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-29T04:34:31Z",
+      "display_time": "2026-12-30T03:16:43Z",
       "time_type": "fetched",
-      "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+      "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-      "id": "6e0b739bf1a71bd8f6e079875123dc9e37fec043bce8c69667213f99d6dfd5ae",
-      "title": "goldmansachs / gs-quant：用于量化金融的 Python 工具包，采用 Python 编写，今日获得 52 个星标",
-      "summary": "用于量化金融的 Python 工具包，采用 Python 编写，今日获得 52 个星标。",
+      "id": "8cf5140931d8ef20d81a9080b060fc35f0dbbf63a4853329b72d52615e171599",
+      "title": "OpenBMB / VoxCPM：VoxCPM2：用于多语言语音生成、创意声音设计和逼真克隆的无 Tokenizer 文本转语音（TTS）模型，使用 Python 编写，今日新增 864 个 Star",
+      "summary": "VoxCPM2：用于多语言语音生成、创意声音设计和逼真克隆的无 Tokenizer 文本转语音（TTS）模型，使用 Python 编写，今日新增 864 个 Star。",
       "source": "GitHub Trending Python",
       "source_type": "developer",
-      "display_time": "2026-12-29T04:34:31Z",
+      "display_time": "2026-12-30T03:16:43Z",
       "time_type": "fetched",
-      "url": "https://github.com/goldmansachs/gs-quant"
+      "url": "https://github.com/OpenBMB/VoxCPM"
     },
     {
-      "id": "cd9c7ff0f350464f4e34ab09ec81b62d27ed467e74acc71861bc48fdfcabf11b",
-      "title": "Anthropic 是否在窃取研究人员的工作并封禁他们的账号？",
-      "summary": "来源于 Hacker News 的讨论文章，关注关于 Anthropic 涉嫌盗取研究成果并封禁账号的相关内容。",
+      "id": "16389f32495280ea98c7dc97d94e58609236d0b9919875016bc9d018f60ef5bf",
+      "title": "bytedance / deer-flow 字节跳动开源的长周期超级智能体",
+      "summary": "一个开源的长周期 SuperAgent 框架，可进行研究、编码和创作。借助沙盒、记忆、工具、技能、子智能体和消息网关...",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-30T03:16:43Z",
+      "time_type": "fetched",
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "id": "0e8704838f621e59d725feb313b7cd2a922c21457f265ca307b7e7be8a9a52a0",
+      "title": "google / langextract：一个使用大语言模型（LLM）从非结构化文本中提取结构化信息的 Python 库，支持精确的来源溯源和交互式可视化",
+      "summary": "一个使用大语言模型（LLM）从非结构化文本中提取结构化信息的 Python 库，支持精确的来源溯源和交互式可视化。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-30T03:16:43Z",
+      "time_type": "fetched",
+      "url": "https://github.com/google/langextract"
+    },
+    {
+      "id": "c7c9684abfb725296d83aa6b752834edc6833c7a2ef6270929b2e3cbb0d41374",
+      "title": "usestrix / strix：开源的 AI 渗透测试工具，用于发现并修复应用程序中的漏洞，使用 Python 编写，今日新增 268 个 Star",
+      "summary": "开源的 AI 渗透测试工具，用于发现并修复应用程序中的漏洞，使用 Python 编写，今日新增 268 个 Star。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-30T03:16:43Z",
+      "time_type": "fetched",
+      "url": "https://github.com/usestrix/strix"
+    },
+    {
+      "id": "ed9098a7bc84453f3ed531766c71b704bef158721a40a22f5feb25985fdd78d4",
+      "title": "Show HN: Trapman – 针对 ARTEX 等 AI 攻击智能体的无尽蜜罐迷宫",
+      "summary": "作者关注了 ARTEX 并开发了 Trapman 项目，相关讨论在 Hacker News 获得 76 分。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-28T12:36:17Z",
+      "display_time": "2026-12-29T11:30:35Z",
       "time_type": "published",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+      "url": "https://github.com/colombo-77/trapman"
     },
     {
-      "id": "663f61c0cb8fbb450a9c7297adea8334c23c899add3a8c7358cda456082691d1",
-      "title": "是时候弃用 Claude 了 (Time to DeClaude)",
-      "summary": "来源于 Hacker News 的讨论与相关链接，探讨停用或移除 Claude 的相关行动。",
+      "id": "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
+      "title": "索尼更新 PlayStation 隐私政策，引入用户无法拒绝的 AI 规则",
+      "summary": "索尼更新了 PlayStation 隐私政策，允许其利用玩家数据训练 AI，且用户无法选择退出。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-28T20:36:07Z",
+      "display_time": "2026-12-29T11:37:46Z",
       "time_type": "published",
-      "url": "https://de-claude.net/"
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
     },
     {
-      "id": "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
-      "title": "检查 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过",
-      "summary": "来源于 Hacker News 的讨论，介绍了一个用于检查电脑上是否运行过 Claude Desktop 隐藏设备检查的开源项目。",
+      "id": "03065ba63c12c47010362b50ce2737aa7e854f8a5cfac31b0bbdff22a6e8ecb7",
+      "title": "数域上 GL_n 的朗兰兹互反律与广义黎曼猜想",
+      "summary": "Hacker News 上关于数学与相关开源项目的讨论，获得 302 分。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-28T20:36:56Z",
+      "display_time": "2026-12-29T11:58:22Z",
       "time_type": "published",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      "url": "https://github.com/constantterm/gln"
     },
     {
-      "id": "7454ec2c90fa615f1dd0929dfc9ac5c1125bd02f08c3089c9faa464bedc3390a",
-      "title": "Fraude – Anthropic 耻辱墙",
-      "summary": "来源于 Hacker News 的讨论与网页项目，记录了关于 Anthropic 的相关争议内容。",
+      "id": "06faff96d109c16e45dff24e342a3df146b808062243a2217449fa3132184704",
+      "title": "测试环境中的未授权数据渗出",
+      "summary": "Google AI 安全与技术博客发布的关于测试环境中未授权数据渗出的相关文章。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-28T20:39:57Z",
+      "display_time": "2026-12-29T14:16:35Z",
       "time_type": "published",
-      "url": "https://edison-land.github.io/fraude/?lang=en"
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "id": "6e755fa45f57c6a2bcfb70553a0c2cca559dc8d8cd5e776f73bf5e644f81e6e5",
-      "title": "Show HN: Stem Fission，一款新的音乐音源分离模型",
-      "summary": "来自 Hacker News 的分享，介绍由 Facebook Research 推出的全新音乐音源分离模型开源项目。",
+      "id": "96e2a92300be6b9e91334211a37d1c80dbf9a4d820b1865d8a1cf46bc8baff49",
+      "title": "与 Claude 对话时感觉需要有律师在场",
+      "summary": "Hacker News 上引发热议的话题，探讨与 AI 交互时的合规与感受，获得 913 分。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-28T21:28:47Z",
+      "display_time": "2026-12-29T14:26:54Z",
       "time_type": "published",
-      "url": "https://github.com/facebookresearch/stem-fission"
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
     },
     {
-      "id": "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06",
-      "title": "从 Claude 中移除防欺诈测试",
-      "summary": "来源于 Hacker News 的讨论，探讨了从 Claude 中移除防欺诈测试的相关官方文档或说明。",
+      "id": "123a25d231950b9640d9b68dd5eb2040b5cd393cf7ba3089fc83f36c224e8bc1",
+      "title": "Marlin-4B：一个 2.6 GB 的模型，以 115T/s 的速度击败 Mistral 24B 和 Gemma 12B",
+      "summary": "Hacker News 展示了 Marlin 4B 开源模型，在保持极高运行速度的同时性能超越多个主流中型模型。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-29T01:18:53Z",
+      "display_time": "2026-12-29T15:45:09Z",
       "time_type": "published",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "url": "https://github.com/simeronAI/marlin"
     },
     {
-      "id": "92df4471a4f9598b68586bd879cb778f1de4c70ac6816dfb992f75585e696e5b",
-      "title": "OpenRouter 用于无审查模型",
-      "summary": "来源于 Hacker News 的讨论，探讨通过 OpenRouter 访问无审查 AI 模型的相关内容。",
+      "id": "40ca5041fcdd22aeb1fc9d4a6cdb0abc4909d8507a19794b8c2758eeaf103831",
+      "title": "小巧、奇特而又需求迫切：从零开始构建大语言模型 [视频]",
+      "summary": "技术视频分享，探讨如何从零开始亲手搭建语言模型。",
       "source": "Hacker News AI",
       "source_type": "discovery",
-      "display_time": "2026-12-29T01:30:04Z",
+      "display_time": "2026-12-29T16:30:26Z",
       "time_type": "published",
-      "url": "https://openuncensored.com"
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     },
     {
-      "id": "e203bd9ad65a154464e5478ef96bdc307d4e4c5509a13738f9f10566790a07e8",
-      "title": "Product Hunt：AI Engineering from Scratch — 从零构建 AI 工程，包含 542 节免费课程",
-      "summary": "Product Hunt 产品介绍页，涵盖从神经网络到生产环境 AI 的全套免费实战课程。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
+      "title": "为什么 Anthropic 是一家糟糕的公司",
+      "summary": "Hacker News 上的热门讨论文章，分析并批评了 Anthropic 公司的相关做法，获得 645 分。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-29T18:35:08Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://osano.ai/words/anthropic-is-evil"
     },
     {
-      "id": "fe1c6ff9272524d1d7a938f8028330f724429fd16ea495cc48c6f1f6256c814c",
-      "title": "Product Hunt：AIWriteBook — 用你自己的声音写作、编辑、排版和发行书籍",
-      "summary": "Product Hunt 产品介绍页，提供使用 AI 辅助创作、编辑和分发书籍的工具。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "id": "1fba08ef8e02b77a0947b7e97414b02e47149f0e6b320f781f1b3da7df379755",
+      "title": "Show HN: VG – 针对 CPU 和 GPU 的异构并行语言",
+      "summary": "作者在 Hacker News 上展示自己正在开发的面向 CPU 和 GPU 的异构并行编程语言项目。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-30T02:00:08Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://github.com/Kaiyao-Ge/vg-api"
     },
     {
-      "id": "4a3549b83bb1020e616f9e3f60122dfabccf194395028c67db7e84d49c62b130",
-      "title": "ProductHunt：Claude Cross-Project Messaging — 让你的 Claude 项目相互对话",
-      "summary": "Product Hunt 产品介绍页，允许不同的 Claude 项目之间实现跨项目消息互通。",
-      "source": "Product Hunt AI",
-      "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "id": "ff4476206bc50de60f5c8c7590ac3a7819ce391fa14d93efba79a662058dbe3c",
+      "title": "AI 艺术家泡沫破裂：Spotify 上头部 AI 艺人在 6 个月内流失了 68% 的听众",
+      "summary": "文章指出 Spotify 上最大的 AI 音乐创作者在半年内遭遇了听众数量的大幅下跌。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-30T02:47:06Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/IKDPB44LTGOUG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
     },
     {
-      "id": "83b37226ddd7fa6e8560c1b16fae174a825c1167a8a84bfc9d61718420560d89",
-      "title": "Product Hunt：Conjuro — 从客户通话到任务再到发票，确保所有工作都被计费",
-      "summary": "Product Hunt 产品介绍页，帮助追踪客户沟通并转化为任务与账单，避免漏单。",
+      "id": "a09c0a62b1b60114090bef5bf40a11aec1839540d8797b765d5d37983f34402c",
+      "title": "Product Hunt: Claude Saved Logins — 让 Claude 登录网站并继续为您工作",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "display_time": "2026-12-29T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "1a950b166f983f879f02bee3ed6b1490951a4d09877c32e4542615364465d951",
-      "title": "Product Hunt：Lanes by Polylane — 持续优化你软件的自主 Agent",
-      "summary": "Product Hunt 产品介绍页，提供能够持续改进软件项目的自动化 Agent 工具。",
+      "id": "31856503382899baf8ea29e005ae33ec3ccd069e089f5cf503f65bf5e5b64e0e",
+      "title": "Product Hunt: Invofox Field Provenance — 查看每个提取值的来源",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/invofox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "display_time": "2026-12-29T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/CWWCLEUFM3CMWJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/PBIR6APMBUT67L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "b87d776d43b6be3f05ff3cdb71069e2b820156071e0a62344ed22eca914024ef",
-      "title": "Product Hunt：NotClass — 一个配备不代你思考的 AI 老师的白板工具",
-      "summary": "Product Hunt 产品介绍页，提供结合 AI 教学但注重引导思考的互动白板学习工具。",
+      "id": "bfff0ecd76691ce14317a9f5291157cafb8c222494e4dd14fd1e927df316785d",
+      "title": "Product Hunt: Mito Upload Your Existing Labs — 上传您最近的实验室报告，获取更便宜的复检方案",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/mito-health?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "display_time": "2026-12-29T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/PJG2COWNUZDPUH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/PU4OQRCZVZRWEC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "2a965d1ab11258b9cce09726715fa128dd1cf256ea9c9707a8acd881d71f6526",
-      "title": "Product Hunt：Willow Notetaker for iOS — 随时随地记录的 iOS 会议笔记应用",
-      "summary": "Product Hunt 产品介绍页，提供适用于 iOS 平台的便携式 AI 会议记录与整理工具。",
+      "id": "bdcd4521ab5016a6565c28c853880177f23248b454794cdda43eb156dae90b3b",
+      "title": "Product Hunt: NVIDIA Open Computer Agent (NOCA) — 用于安全计算机自动化的开源 AI agent",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "display_time": "2026-12-29T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/YYWKUQDXJEBTJM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/MY5XFZEYNTXO2D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     },
     {
-      "id": "bd48314056209dd9d23c06e83807972c64d4bb7ae2f62d1b6fbc4f7997a14ff6",
-      "title": "Product Hunt：World Model for Agentic Commerce — 在上线前使用 AI Agent 对商店结账进行压力测试",
-      "summary": "Product Hunt 产品介绍页，利用世界模型和 AI Agent 在产品发布前测试电商结账流程。",
+      "id": "9fe9b308a4ea9f7a27a429a02d4ebf2a4308a14ff40ecb3921e7ec2b22ffb2dc",
+      "title": "Product Hunt: Neuralis — 适用于您的团队和 agent 的自托管 AI 操作系统",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/neuralis?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
       "source": "Product Hunt AI",
       "source_type": "community",
-      "display_time": "2026-12-28T08:01:00Z",
+      "display_time": "2026-12-29T08:01:00Z",
       "time_type": "published",
-      "url": "https://www.producthunt.com/r/HR5UPAH62A437N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+      "url": "https://www.producthunt.com/r/5GZL2J6KE75AXB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "2726388c911cf7903775f1fd2c7a539a425ddcb4f58219a92c330fbd3f4fb251",
+      "title": "Product Hunt: Perplexity Guardian 1 Decider — 一款单遍对威胁进行评分的快速安全模型",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/perplexity-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/N5B3WDQDNB5OO2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "82a392fc2a5667df677346d729f9c9916c82b0e22fed5043c805bf5f96b463b6",
+      "title": "Product Hunt: Roque — 适用于所有 AI agent 的单一工作区和共享内存",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/roque?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/MJL3OH7BCZLJIZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "129117ef88842bb449bfcafe21ff8f5568611a7257a93505fdb3cd74a7f4f9bc",
+      "title": "Product Hunt: Step Code — StepFun 针对长时间运行任务的编码 agent",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/step-3-5-flash?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/6ZWRZ37CL4L7PW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "ca521d6b21fde9f4e0db2a12b78bb3b5fb51611acb699703b71a856ccc193c16",
+      "title": "Product Hunt: TinyASR by Telegram — 支持 75 种语言的离线语音转文字功能，每个模型约 35 MB",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/telegram-messenger?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/VHDQLYLLW5QFG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "3ab50465f4f8b7a27860b59d3d4b39a5a8a0f08e3833336b43ca15084f5081b0",
+      "title": "Product Hunt: Trinkets — 微型动画 SVG 插图",
+      "summary": "Product Hunt 页面: https://www.producthunt.com/products/trinkets?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-29T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/RF37Y53J7OUKYC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
     }
   ]
 }
