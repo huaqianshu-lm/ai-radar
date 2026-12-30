@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/VHDQLYLLW5QFG4",
+  "content_hash": "f713e11e5215c1bd9b348ddd871f6a7f06d710de2b8725237e2b32a3b9766b21",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ca521d6b21fde9f4e0db2a12b78bb3b5fb51611acb699703b71a856ccc193c16",
+    "title": "Product Hunt: TinyASR by Telegram — 支持 75 种语言的离线语音转文字功能，每个模型约 35 MB",
+    "summary": "Product Hunt 页面: https://www.producthunt.com/products/telegram-messenger?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28..."
+  }
+}

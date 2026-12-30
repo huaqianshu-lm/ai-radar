@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/dailygram",
+  "content_hash": "d647701c94a11213c3d3f4e8da176e068736465305e47f9878eff90dbf73750d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "58d7e626d571d4ded29a1315b62f0c1b4bea7e6270362098ed3149b114316eea",
+    "title": "计算的未来是一场对话 — Kwindla Hultman Kramer, Deepgram",
+    "summary": "通过向会议礼宾询问下一步该参加哪场演讲，它能为你找到合适的场次并给出正确的房间号，展现了对话式交互的便捷。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+  "content_hash": "915a7e89126397d13d69d1b39c13c163c7e3e9d6d7969356b8f8c8a742810e34",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "06faff96d109c16e45dff24e342a3df146b808062243a2217449fa3132184704",
+    "title": "测试环境中的未授权数据渗出",
+    "summary": "Google AI 安全与技术博客发布的关于测试环境中未授权数据渗出的相关文章。"
+  }
+}

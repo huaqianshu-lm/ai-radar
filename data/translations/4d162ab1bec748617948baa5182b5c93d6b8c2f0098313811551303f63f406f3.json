@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/OpenBMB/VoxCPM",
+  "content_hash": "4749871504689816a9410c4490027b5b0d9cdb91291e7aa203c2e8fec354279e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8cf5140931d8ef20d81a9080b060fc35f0dbbf63a4853329b72d52615e171599",
+    "title": "OpenBMB / VoxCPM：VoxCPM2：用于多语言语音生成、创意声音设计和逼真克隆的无 Tokenizer 文本转语音（TTS）模型，使用 Python 编写，今日新增 864 个 Star",
+    "summary": "VoxCPM2：用于多语言语音生成、创意声音设计和逼真克隆的无 Tokenizer 文本转语音（TTS）模型，使用 Python 编写，今日新增 864 个 Star。"
+  }
+}

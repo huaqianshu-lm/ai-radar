@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "content_hash": "3a8a97c2778e21fe8db6f9f5719900a3942ada12700cc21863264868d8ac2edb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
+    "title": "索尼更新 PlayStation 隐私政策，引入用户无法拒绝的 AI 规则",
+    "summary": "索尼更新了 PlayStation 隐私政策，允许其利用玩家数据训练 AI，且用户无法选择退出。"
+  }
+}

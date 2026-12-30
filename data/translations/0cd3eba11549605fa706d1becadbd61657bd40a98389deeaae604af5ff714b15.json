@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/simeronAI/marlin",
+  "content_hash": "fbfb66b3688d1b48d0a3a00679dd6b955c39713744d09dae29d22a671c19efca",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "123a25d231950b9640d9b68dd5eb2040b5cd393cf7ba3089fc83f36c224e8bc1",
+    "title": "Marlin-4B：一个 2.6 GB 的模型，以 115T/s 的速度击败 Mistral 24B 和 Gemma 12B",
+    "summary": "Hacker News 展示了 Marlin 4B 开源模型，在保持极高运行速度的同时性能超越多个主流中型模型。"
+  }
+}

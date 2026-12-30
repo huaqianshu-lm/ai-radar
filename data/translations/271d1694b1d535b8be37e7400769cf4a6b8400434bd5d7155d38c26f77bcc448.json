@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/colombo-77/trapman",
+  "content_hash": "75a2fbe23589d1c87053715646fe976063bf84dcab65827bde7a5e15e20b6752",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "ed9098a7bc84453f3ed531766c71b704bef158721a40a22f5feb25985fdd78d4",
+    "title": "Show HN: Trapman – 针对 ARTEX 等 AI 攻击智能体的无尽蜜罐迷宫",
+    "summary": "作者关注了 ARTEX 并开发了 Trapman 项目，相关讨论在 Hacker News 获得 76 分。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-29",
+  "content_hash": "47a58f0010cd3694ab5d0cfe940ccb621ea91caff441cb5129a23dd3260da2bb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "80d62a7998561b5336f21f1fa5b3bff5604fbfb8ab4952040095a9f520537ff3",
+    "title": "DeepSeek 开发反思、Opus 5.6 困境与 Learner 1",
+    "summary": "AI 2026-12-29 简报：探讨了 DeepSeek 开发反思、Opus 5.6 的问题以及 Learner 1，并关注如何在中间环节优化所有内容。"
+  }
+}

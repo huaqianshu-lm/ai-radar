@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "content_hash": "f063312b755702c6b45c427a4d0d37e1a744365a71800ab6d9a2352d51a47a96",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "40ca5041fcdd22aeb1fc9d4a6cdb0abc4909d8507a19794b8c2758eeaf103831",
+    "title": "小巧、奇特而又需求迫切：从零开始构建大语言模型 [视频]",
+    "summary": "技术视频分享，探讨如何从零开始亲手搭建语言模型。"
+  }
+}

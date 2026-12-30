@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/google/langextract",
+  "content_hash": "265135fe4fb60e24090ec028eb0ab100f70efe3883b2bb72a0161f8dc04c762b",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0e8704838f621e59d725feb313b7cd2a922c21457f265ca307b7e7be8a9a52a0",
+    "title": "google / langextract：一个使用大语言模型（LLM）从非结构化文本中提取结构化信息的 Python 库，支持精确的来源溯源和交互式可视化",
+    "summary": "一个使用大语言模型（LLM）从非结构化文本中提取结构化信息的 Python 库，支持精确的来源溯源和交互式可视化。"
+  }
+}

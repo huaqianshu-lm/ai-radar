@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/30/jarvis",
+  "content_hash": "a736ca7c496622520ee4f53009c9927ead2ac5ea74c35fe8d4456e4cff4b3403",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "59c1b16195d77b684e3cffbd1a8c5d9722f58639417fa101fa54e20278ead094",
+    "title": "Jarvis — 语音控制 3D 建模工具",
+    "summary": "使用 OpenAI 的 Skydive 在 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 对象，它就能完成建模并发送到打印机。"
+  }
+}

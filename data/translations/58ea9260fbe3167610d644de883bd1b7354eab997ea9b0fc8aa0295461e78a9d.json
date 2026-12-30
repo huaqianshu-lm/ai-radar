@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/Kaiyao-Ge/vg-api",
+  "content_hash": "878d04361b69d265d3c50c4207a691069a5bf56b91163432076fc5cf0773b325",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1fba08ef8e02b77a0947b7e97414b02e47149f0e6b320f781f1b3da7df379755",
+    "title": "Show HN: VG – 针对 CPU 和 GPU 的异构并行语言",
+    "summary": "作者在 Hacker News 上展示自己正在开发的面向 CPU 和 GPU 的异构并行编程语言项目。"
+  }
+}
