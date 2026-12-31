@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-30",
+  "content_hash": "84a096e24b6c645e8c14b25c3dea13b741aaf6cda95b346ae8e430cd96c3718f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "8fa30727f04e643a8b17c1cb1f104ae6872cd4138aeb07a04d949fc6854648b3",
+    "title": "Gemini 代码被盗、pass@k 效能及 2027 年预测",
+    "summary": "TLDR AI 2026年12月30日简报，涉及 Gemini 代码被盗事件、pass@k 评估指标的有效性以及对 2027 年的预测。"
+  }
+}

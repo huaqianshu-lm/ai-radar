@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/GACWTBR7ZQLWBC",
+  "content_hash": "6a126eda45f18049fe2a187fe32c5bd6bf5e73412f2fdca3923965c264888719",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9cf4a96060d7f76bdd5e2f8f9471473567a8b68bdbe6ffc055c3e4d10d47a6cd",
+    "title": "Product Hunt：Anvil：使用 Claude Code、Codex 或任何代理来训练开源模型的产品",
+    "summary": "使用 Claude Code、Codex 或任何代理来训练开源模型的产品。"
+  }
+}

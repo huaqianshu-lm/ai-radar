@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/X3LGSHQJ7FFKML",
+  "content_hash": "61319843020cdf5389a04ba29bde202554123d9728fc493945e712234de43db1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9b934e5163a93c869d4a0955fc96418c5c07e1d37461475fd3fe2a60122c00cf",
+    "title": "Product Hunt：腾讯混元 Hypa (Tencent Hy Hypa)",
+    "summary": "适配并用于控制机器人的编码代理框架工具。"
+  }
+}

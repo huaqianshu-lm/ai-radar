@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+  "content_hash": "8f63334f79988286c448fadac539489348cbb13f4025d5af23f201b8d997b1d2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "739fd312b28ed016a7ea283b1d6a141309a2d397333765e798fec60b02431c62",
+    "title": "引用 Helen Toner 的言论",
+    "summary": "如果 Google 的模型权重没有被盗，他们应该立即澄清。目前的公告听起来权重确实可能被盗了。"
+  }
+}

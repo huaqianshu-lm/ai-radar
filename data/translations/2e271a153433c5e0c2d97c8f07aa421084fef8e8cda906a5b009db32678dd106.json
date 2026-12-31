@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/SEGANDOH4IR5X6",
+  "content_hash": "bf8043710bfbc1a1e7412459416a9e5857031b9121a89090a955fa4ab699a36a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "4adcad1868a2bcb743931a44ccee917b8975344d7e6338fa6668177cf363aeb9",
+    "title": "Product Hunt：GitHub Copilot Automations for JetBrains：在 JetBrains IDE 中计划和执行重复性 AI 编程任务的自动化工具",
+    "summary": "在 JetBrains IDE 中计划和执行重复性 AI 编程任务的自动化工具。"
+  }
+}

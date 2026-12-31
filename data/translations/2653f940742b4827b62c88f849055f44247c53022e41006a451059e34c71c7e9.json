@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.anthropic.com/news/policy",
+  "content_hash": "ee9cdd0a94077aa4fefa14235e4353473ea4c37dcc7871818074c0f57c29b32a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "47324c7aa82a31984b9411ffb585b52a2ac397752bd650b4ae8b9b8001f21bf4",
+    "title": "Anthropic 政策动态",
+    "summary": "包含 54 篇文章，涵盖关于对 AI 自我提升设置速度限制的试点探索以及限制前沿模型发布所学到的经验等内容。"
+  }
+}

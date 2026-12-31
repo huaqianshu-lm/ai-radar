@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://arxiv.org/abs/2612.40127",
+  "content_hash": "42cadca1aaf7e360cb6245c56e10f4dc8a6a5dd237cb8726a18176355f5a53b0",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "2cf167d943c9f66688541ebebf1ecf8f6321eda882c85ce834c146fcf0b2a50f",
+    "title": "当模型偏好遭到人类强烈拒绝：开放域中的修正",
+    "summary": "探讨大语言模型在开放域中表现出人类强烈拒绝的内容时的修订机制，收录于 arXiv。"
+  }
+}

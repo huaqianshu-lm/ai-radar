@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+  "content_hash": "c70d511ec16452383682693004961fb3c080e7e43a328c53f422f6984e27faeb",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b374323a084a770c247fda03e481d572e4e12208fdc8d6fdeaa7ee4858ffe550",
+    "title": "Strict：基于 Tailscale 的点对点 Mac 屏幕共享工具",
+    "summary": "Show HN 项目，提供由 Tailscale 驱动的点对点 Mac 屏幕共享服务。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/ZWJP3OAPG4PEWE",
+  "content_hash": "9733be53f6d9135d8e2954a3353cbf4735def800212a0e7fc2296ce47d106bc7",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "eb343671ae0dc7ea827bd48920731772d48200b0e127ba3036042dbe3d8f6672",
+    "title": "Product Hunt：Ideogram Canvas：为图像、视频和 3D 构建可重用 AI 工作流的画布工具",
+    "summary": "为图像、视频和 3D 构建可重用 AI 工作流的画布工具。"
+  }
+}

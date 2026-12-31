@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "content_hash": "8c2aba4e5e1ccad8a6c763c432ad778eedc7ac3667ffc0ecc9ea774531ae678e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24",
+    "title": "SpaceX 使用 Anthropic AI 训练 Grok",
+    "summary": "报道称 SpaceX 曾利用 Anthropic 的 AI 技术来协助训练 Grok 模型。"
+  }
+}
