@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "8613b98d30c20058ed6a42d168c33a0fcff9968ef4f6730cbe8aed5d9a1a6ec5",
+      "title": "Anthropic 干扰了一起欺诈性招聘行动",
+      "summary": "在 2026 年，Anthropic、OpenAI 和 Meta 分别在其各自的服务中检测并干扰了一项旨在欺诈性招聘外国人员的活动。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-31T03:27:48Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "id": "47bb3376ffa7931ebf73362251b4a3a2832251fc506837240b16da33cc18409b",
+      "title": "Mistral Multimodal Embed，又名 Clipstral | Mistral",
+      "summary": "Mistral Multimodal Embed（又名 Clipstral）是一个功能强大的 12 亿参数开源多模态模型，它将图像、视频和多语言文本统一...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2026-12-31T03:27:48Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed"
+    },
+    {
+      "id": "47324c7aa82a31984b9411ffb585b52a2ac397752bd650b4ae8b9b8001f21bf4",
+      "title": "Anthropic 政策动态",
+      "summary": "包含 54 篇文章，涵盖关于对 AI 自我提升设置速度限制的试点探索以及限制前沿模型发布所学到的经验等内容。",
+      "source": "Anthropic News",
+      "source_type": "official",
+      "display_time": "2026-12-31T03:27:48Z",
+      "time_type": "fetched",
+      "url": "https://www.anthropic.com/news/policy"
+    },
+    {
+      "id": "8fa30727f04e643a8b17c1cb1f104ae6872cd4138aeb07a04d949fc6854648b3",
+      "title": "Gemini 代码被盗、pass@k 效能及 2027 年预测",
+      "summary": "TLDR AI 2026年12月30日简报，涉及 Gemini 代码被盗事件、pass@k 评估指标的有效性以及对 2027 年的预测。",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2026-12-30T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2026-12-30"
+    },
+    {
+      "id": "080309a1f47bfcca3b1f5ae4e84da79e8f73615399ff5aae23b538a816949663",
+      "title": "欧洲 AI 工程师大会：2027 年的主要主题",
+      "summary": "2026年12月29日发布，征稿截止日期为明天。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-30T10:40:07Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/"
+    },
+    {
+      "id": "739fd312b28ed016a7ea283b1d6a141309a2d397333765e798fec60b02431c62",
+      "title": "引用 Helen Toner 的言论",
+      "summary": "如果 Google 的模型权重没有被盗，他们应该立即澄清。目前的公告听起来权重确实可能被盗了。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2026-12-30T12:44:22Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+    },
+    {
+      "id": "64911b6546c7f29744d98aadd7258d235b7e034fbcefca41b572774789284cb9",
+      "title": "AI 代理如何变革医疗保健",
+      "summary": "探讨了 General Catalyst 为何收购一家价值 5.15 亿美元的医院系统作为试验田、AI 代理如何接管医疗账单，以及保险公司为何进行反击。",
+      "source": "Latent Space",
+      "source_type": "developer",
+      "display_time": "2026-12-30T22:45:31Z",
+      "time_type": "published",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    },
+    {
+      "id": "f9da1acd54ca38642ffd36796b0883cecfa94494cd898bd897e3677735cfdb28",
+      "title": "tradermonty / claude-trading-skills：面向股票投资者和交易员的 Claude Code 技能工具——提供市场分析、技术图表、经济日历、筛选器以及交易策略开发功能",
+      "summary": "面向股票投资者和交易员的 Claude Code 技能工具——提供市场分析、技术图表、经济日历、筛选器以及交易策略开发功能。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2026-12-31T03:27:48Z",
+      "time_type": "fetched",
+      "url": "https://github.com/tradermonty/claude-trading-skills"
+    },
+    {
+      "id": "0c33e5b94be3f50ed8ad1cd3c7fc220379bba9b831c358881f07faff8e3d2a6c",
+      "title": "Shrooms.md – 为你的 Agent 提供娱乐性药物",
+      "summary": "GitHub 开源项目 xraymemory/shrooms.md，在 Hacker News 上获得了 432 分的高分。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-30T16:34:35Z",
+      "time_type": "published",
+      "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    {
+      "id": "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24",
+      "title": "SpaceX 使用 Anthropic AI 训练 Grok",
+      "summary": "报道称 SpaceX 曾利用 Anthropic 的 AI 技术来协助训练 Grok 模型。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-30T18:09:34Z",
+      "time_type": "published",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+      "id": "b374323a084a770c247fda03e481d572e4e12208fdc8d6fdeaa7ee4858ffe550",
+      "title": "Strict：基于 Tailscale 的点对点 Mac 屏幕共享工具",
+      "summary": "Show HN 项目，提供由 Tailscale 驱动的点对点 Mac 屏幕共享服务。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-30T19:16:35Z",
+      "time_type": "published",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+    },
+    {
+      "id": "2cf167d943c9f66688541ebebf1ecf8f6321eda882c85ce834c146fcf0b2a50f",
+      "title": "当模型偏好遭到人类强烈拒绝：开放域中的修正",
+      "summary": "探讨大语言模型在开放域中表现出人类强烈拒绝的内容时的修订机制，收录于 arXiv。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-30T22:34:47Z",
+      "time_type": "published",
+      "url": "https://arxiv.org/abs/2612.40127"
+    },
+    {
+      "id": "41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985",
+      "title": "Anthropic 将一款间谍软件替换为另一款",
+      "summary": "Reddit 讨论称 Anthropic 将 Umber Finch 替换为了名为 Glistening Summit 的另一款产品。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2026-12-31T01:14:32Z",
+      "time_type": "published",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+    },
+    {
+      "id": "be0b3cb6362388d2fa9bc40fd04edf6df326b4fcb9cb664ad0d87cb922902877",
+      "title": "Product Hunt：AI USB Hub：允许你的 AI 代理每次重启一个 USB 设备的产品",
+      "summary": "允许你的 AI 代理每次重启一个 USB 设备的产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/NYWYATXBGZCLGP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "9cf4a96060d7f76bdd5e2f8f9471473567a8b68bdbe6ffc055c3e4d10d47a6cd",
+      "title": "Product Hunt：Anvil：使用 Claude Code、Codex 或任何代理来训练开源模型的产品",
+      "summary": "使用 Claude Code、Codex 或任何代理来训练开源模型的产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/GACWTBR7ZQLWBC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "dd909c4ba249a3730faf27e07537f3d86d5e72f8a2960c9f9c386161ef0efa29",
+      "title": "Product Hunt：CPM-o Desktop：允许你在 AI 代理工作时与其进行语音交互的桌面端产品",
+      "summary": "允许你在 AI 代理工作时与其进行语音交互的桌面端产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/PKMIX4RMHADQTF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "4adcad1868a2bcb743931a44ccee917b8975344d7e6338fa6668177cf363aeb9",
+      "title": "Product Hunt：GitHub Copilot Automations for JetBrains：在 JetBrains IDE 中计划和执行重复性 AI 编程任务的自动化工具",
+      "summary": "在 JetBrains IDE 中计划和执行重复性 AI 编程任务的自动化工具。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/SEGANDOH4IR5X6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "eb343671ae0dc7ea827bd48920731772d48200b0e127ba3036042dbe3d8f6672",
+      "title": "Product Hunt：Ideogram Canvas：为图像、视频和 3D 构建可重用 AI 工作流的画布工具",
+      "summary": "为图像、视频和 3D 构建可重用 AI 工作流的画布工具。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/ZWJP3OAPG4PEWE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "35430a6905f6153ce009f466ffd61d40173e38e235916cd378761968f0bc53cf",
+      "title": "Product Hunt：Left on README：查看你如何对待编程代理以及它们所消耗成本的产品",
+      "summary": "查看你如何对待编程代理以及它们所消耗成本的产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/OCPO3WDXN7SGSU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "2604ea1f39b7e8ffdba46feee374d32344a992e0693db49d1fd9a2ad30a23282",
+      "title": "Product Hunt：Remote for Aware Sessions：通过链接分享实时编码代理会话的产品",
+      "summary": "通过链接分享实时编码代理会话的产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/3ER5HWTJNKBYA2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "9b934e5163a93c869d4a0955fc96418c5c07e1d37461475fd3fe2a60122c00cf",
+      "title": "Product Hunt：腾讯混元 Hypa (Tencent Hy Hypa)",
+      "summary": "适配并用于控制机器人的编码代理框架工具。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/X3LGSHQJ7FFKML?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "ce1bb1eeec915e08902df1738906e74b7aaf92ef8dab6e426285abe1925d8a4a",
+      "title": "Product Hunt：Tesser：为每个编码代理和工作树提供云端机器的产品",
+      "summary": "为每个编码代理和工作树提供云端机器的产品。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/B3FNN3ZQ74FC6D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "4dc6cb550ef8f326d59d03e81f4d2cb11b9dc4d3fc6cefc941cb6766f80fdffd",
+      "title": "Product Hunt：workflou：AI 为你编写了应用，该产品用于展示其工作原理",
+      "summary": "AI 为你编写了应用，该产品用于展示其工作原理。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2026-12-30T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/23QBKC22D5G4ZV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    }
+  ]
+}
