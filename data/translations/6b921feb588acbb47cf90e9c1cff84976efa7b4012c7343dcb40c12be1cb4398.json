@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "content_hash": "fdd3881756b898edd9811d6ad766e159851194dcca059b98b15ac6225964fe81",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad",
+    "title": "诚实错误还是欺诈？对科学论文的 AI 审计引发了一系列问题",
+    "summary": "Hacker News 讨论帖，原文链接来自 Science 杂志文章，探讨了 AI 审计科学论文引发的争议。"
+  }
+}

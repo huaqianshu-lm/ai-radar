@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://simonwillison.net/2026/Dec/31/unkernel",
+  "content_hash": "05f4731795ba1a7802a2a9996b9dcefe27475fcd463da8f65bb19496bab42ee1",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "60135369e873e930d7d34742565b56db1ab2e1178c1594142ed3fcc9e2bf2b83",
+    "title": "unkernel：编译为 WebAssembly 的真实 Linux 内核",
+    "summary": "unkernel 自称为“一个编译为 WebAssembly 的真实 Linux 内核”，是具有深厚开源背景的 Pooya Parsa 的新项目。"
+  }
+}

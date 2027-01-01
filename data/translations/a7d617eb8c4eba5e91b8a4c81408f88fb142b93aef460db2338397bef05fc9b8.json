@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/I54RYCQ7RR44Y5",
+  "content_hash": "781ad76520347d8b76699eeed70690063475f3a8cff56539f5117be75344953a",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "f0ca0f299cca868d261ce54abf62093a50cb05e93573be4fbbdf36d872b31353",
+    "title": "Product Hunt：0security —— 查找并修复安全漏洞的开源 AI 代理",
+    "summary": "Product Hunt 产品展示页面：0security 是一个开源的 AI 代理，用于寻找和修复安全漏洞。"
+  }
+}

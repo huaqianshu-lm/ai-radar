@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/soxoj/maigret",
+  "content_hash": "1cb9cb02facffc53a164b969770e4ef5e61a3339979705e96d6161ddc3f5c099",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621",
+    "title": "soxoj / maigret - 通过用户名从 30K 网站收集个人档案的工具",
+    "summary": "🕵️‍♂️ 通过用户名从 30K 网站收集某人的档案信息。使用 Python 编写，今日获得 152 个标星。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://river.ai/river-1-base",
+  "content_hash": "90cc229427e2c919fa0ede35d2e5512057ff6d935d8aa84a0760e795391c7565",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
+    "title": "River-1-Base：拥有 2.66 万亿参数的开源权重模型",
+    "summary": "Hacker News 讨论帖，源地址为 river.ai/river-1-base，作者为 jasondavies，得分 653。"
+  }
+}

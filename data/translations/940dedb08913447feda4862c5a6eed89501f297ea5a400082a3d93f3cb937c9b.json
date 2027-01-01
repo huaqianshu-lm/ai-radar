@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/huggingface/speech-to-speech",
+  "content_hash": "b1ec636bfebef751c5b21385be19d1692c38d707adadd41aeae6cc36646435b5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9207e699adc3a415c8375dbe1ba789df19433c3a6ec749ee4707ca981eaa502b",
+    "title": "huggingface / speech-to-speech - 使用开源模型构建语音代理",
+    "summary": "使用开源模型构建语音代理。使用 Python 编写，今日获得 258 个标星。"
+  }
+}

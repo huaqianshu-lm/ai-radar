@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://pathguided.com/reports/workhorses",
+  "content_hash": "cba4d53c1a4ef99d5657deb6715ca2b4708d91b8e0c8182a19d1862fdfd8436e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "045941ad412f6cbae9e54564f56760399596cd360c3d42c7ea402c00706ecfcd",
+    "title": "三个低成本模型在 28 项编码任务上的表现超过了 Claude Opus 5.5",
+    "summary": "Hacker News 讨论帖，原文链接为 pathguided.com/reports/workhorses，作者为 sexy_seedbox，得分 32。"
+  }
+}

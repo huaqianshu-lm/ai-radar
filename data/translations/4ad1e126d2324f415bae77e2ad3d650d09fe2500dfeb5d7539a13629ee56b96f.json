@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/OpenBMB/MiniCPM-o",
+  "content_hash": "80906040b66f9e95d72d36d063ebf8225822908818f346a14823d54248eac607",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "79bde01e72b89b2248b7cea7089b4020669d85b206aded8bc8c70792deff78d9",
+    "title": "OpenBMB / MiniCPM-o - 边思考行动边看、听、说的多模态模型",
+    "summary": "在思考和行动的同时进行观看、倾听和交谈。使用 Python 编写，今日获得 213 个标星。"
+  }
+}

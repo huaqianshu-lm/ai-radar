@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51139671",
+  "content_hash": "eed732aaded62a682e8c9a53b09a3c40ca1f07a8073e4ca7fa99e5e4108f89a5",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89",
+    "title": "Tattle HN：Opus 5.5 正在激进地检查许可证",
+    "summary": "Hacker News 讨论帖，作者为 matt3210，得分 332。指出 Opus 5.5 突然开始严格检查许可证并拒绝违反许可证规定。"
+  }
+}

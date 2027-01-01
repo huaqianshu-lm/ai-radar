@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+  "content_hash": "1955b6d3dc73294e843646e41fe38b22c5e7b029776b85460fd7e6969b74b02d",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "6304fdb78a9cc9b43f2b25f15a1bdcefb5974186162ecccad6b9e78f8c9dcdfd",
+    "title": "阿里巴巴发布排名第三的图像模型和第一的 TTS 模型：Qwen Image 3.5 与 Qwen Audio 4，但不再开源",
+    "summary": "2026年12月30日推出 Qwen Image 3.5 和 Audio 4 TTS。"
+  }
+}

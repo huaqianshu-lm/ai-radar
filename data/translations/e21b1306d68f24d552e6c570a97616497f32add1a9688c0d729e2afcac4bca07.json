@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/TZNYQAQTRIBRV6",
+  "content_hash": "e43383162a3d6844ea7aa977ce634223d7601b80c3f08a7ab53657ab4b2749f4",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d1fba696f6e36a7d385ece2f81a13ea6c0786ff1ae9f366ad01e07b3ab01387d",
+    "title": "Product Hunt：Meta 的 Stem Fission —— 将任意歌曲分离为人声、鼓、贝斯及其他音轨",
+    "summary": "Product Hunt 产品展示页面：Meta 推出的 Stem Fission 可以把任意歌曲拆分为人声、鼓、贝斯和其余部分。"
+  }
+}

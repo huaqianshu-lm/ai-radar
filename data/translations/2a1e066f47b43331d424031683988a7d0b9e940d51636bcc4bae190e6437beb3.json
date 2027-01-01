@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51142125",
+  "content_hash": "88f34f2eee4a0fb9121bae1c66d6177100ff28fc635983633c0d572af6ab6e03",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "9cec3e4861674ffe55ee4061350b81227e8ee61981a86242ee0cdd8155fca091",
+    "title": "Hacker News 讨论：今天我对编程重新产生了一些希望",
+    "summary": "Hacker News 讨论。作者表示在停止使用 Claude 一段时间后，今天也停用了 ChatGPT。"
+  }
+}

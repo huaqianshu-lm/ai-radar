@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+  "content_hash": "b48068740cc8fee54452797a3f41ba5574a40b99ae2478a591fbd6401f890004",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d5a76f7938d8fe86ca9aa23712f58509053120a182af9cfe5b462f726671fe8c",
+    "title": "聊天标题和位置数据被错误共享给防欺诈提供商",
+    "summary": "Hacker News 讨论帖，原文来自 Claude 官方支持文档，说明了聊天标题和位置数据被错误共享的情况。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://latent.space/p/2026-recap",
+  "content_hash": "5937428f81371523a59f0961ffa9b9badd325e8dc1fd717035ba541ef7838846",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "078cc72701ab572f42cde26ba6d1b2c34894867f2daa462bf21b4cf4db613363",
+    "title": "创造运气与潜空间（特邀 Gergely Orosz）及 2026 年度精选回顾",
+    "summary": "作者花了一整年时间在推特上发布关于 JavaScript、TypeScript 和 React 的内容无人问津，随后在家观看 JSConf Iceland 并整理了 Dan Abramov 的 React Suspense 演示文稿。"
+  }
+}

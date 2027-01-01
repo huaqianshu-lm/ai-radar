@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/PLYF5FKY7VVWYI",
+  "content_hash": "67a1dbf1d221e6e7cab09f8e7c5e0dd81f4b43bbdfddefc1b8e383a233d2a386",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "69c06e3a3d37b0d4a9f246afd98b1ceab1ab3bd240ec9d3958cf3ab8944869f5",
+    "title": "Product Hunt：Notion Custom Blocks —— 通过文字描述在 Notion 内部构建你自己的工具",
+    "summary": "Product Hunt 产品展示页面：Notion Custom Blocks 允许用户通过描述来直接在 Notion 中构建专属工具。"
+  }
+}

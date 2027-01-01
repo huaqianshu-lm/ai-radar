@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH",
+  "content_hash": "d476c7abda64f41fe1221313ebd095efa8959015ac4c64a66af86a215e934d4e",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "cf7cb9461d42f50706f8e571f51ebbe7fe336c1ead19fabd2a53699fb7ba1645",
+    "title": "Product Hunt：Firecrawl People Search —— 直接在 ChatGPT 和 Claude 中搜索 2.5 亿以上的人口数据",
+    "summary": "Product Hunt 产品展示页面：Firecrawl People Search 允许用户直接在 ChatGPT 和 Claude 中搜索超过 2.5 亿人的信息。"
+  }
+}

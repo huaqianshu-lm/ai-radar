@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2026-12-31",
+  "content_hash": "8b9a637f2563c3d3573cc20cf7b26772a4e91fc1d2bc8aac903a0c3c5bca54fa",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "015981e6d0d313f7e85eaf144028165540bbae43cfac3f60d57f87d4aeee3c9c",
+    "title": "Grok 5 beta 🤖, Anthropic 优先考虑安全性 🔒, Qwen-Image-3.5 🎨",
+    "summary": "TLDR AI 2026-12-31 期，内容涵盖 Grok 5 测试版、Anthropic 安全性以及 Qwen-Image-3.5 等。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/MakazhanAlpamys/Soup",
+  "content_hash": "3e51fdd420c4504497ed70762ddd52f436a0614d1e00652385a3f8ca5a589b49",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "82f6447f851685ec19f54357c060d10fd770ed19a3534e5a5f96960bffeb5020",
+    "title": "MakazhanAlpamys / Soup - 通过单个 YAML 文件微调大语言模型",
+    "summary": "通过单个 YAML 文件微调大语言模型。层流式传输（Layer streaming）可在 4 GB 笔记本电脑 GPU 上训练 8B 模型。使用 Python 编写，今日获得 27 个标星。"
+  }
+}

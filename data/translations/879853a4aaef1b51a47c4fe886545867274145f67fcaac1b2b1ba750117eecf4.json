@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/YEIZ7W7QWJR2C7",
+  "content_hash": "8e3cba25d78163224d990839f7a6ac1e12097e977cadfa4fb78da34ebe8cd689",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "87232eee1396e3d80999809a48fec93dc3b88211bb93af2f7252e1850cda848f",
+    "title": "Product Hunt：Meta 的 ActionMeshV2 —— 将视频转换为可运动的 3D 模型",
+    "summary": "Product Hunt 产品展示页面：Meta 推出的 ActionMeshV2 可以将视频转换为可移动的 3D 模型。"
+  }
+}
