@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/stanfordnlp/dspy",
+  "content_hash": "9b4d961f07bce28faf798c3314eb705e7ec45e1271e11b525fc8f55567a28eaf",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "a79ac563bcbf7f50ec08eb3e1dbb50f53a8ad1f7f8ef1dc5c21cabdb410bfe1c",
+    "title": "stanfordnlp / dspy：DSPy：用于编程而非提示词的大语言模型框架",
+    "summary": "DSPy：用于编程而非提示词的大语言模型框架。使用 Python 编写，今日获得 50 个 Star。"
+  }
+}

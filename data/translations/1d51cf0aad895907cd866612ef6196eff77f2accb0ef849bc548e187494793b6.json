@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://tldr.tech/ai/2027-01-01",
+  "content_hash": "23a5547703f1f8617f1f388a4f24c563872e45a595517da312463a0e8296a143",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "caa333ffe0114218cb4ed3e639a89afc68f8984ee25029b2ccb0f12536a42a98",
+    "title": "Grok 5 🤖、ChatGPT 支持上传代码 🧑‍💻、发现 Neon 2 🕵️",
+    "summary": "TLDR AI 简讯内容，涵盖了 Grok 5、ChatGPT 代码上传功能以及 Neon 2 的相关动态。"
+  }
+}

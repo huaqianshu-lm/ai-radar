@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.producthunt.com/r/WMMF3HVD5FJTGU",
+  "content_hash": "9f4f5f56c3341969ec605ae7d6bc416573be7d3718135e1b34386131222af796",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7c7a29dbc9272eab0c2b4dabfb25444dba4a20998401b583148be5054ab0dff7",
+    "title": "Product Hunt: Claude Live Translation — 将一部手机变成双向语音翻译器",
+    "summary": "Product Hunt 产品介绍页，Claude Live Translation 可以把单台手机变成支持双向语音翻译的工具。"
+  }
+}

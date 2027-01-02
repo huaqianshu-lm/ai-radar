@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://ooopsie.dev/",
+  "content_hash": "bc7fa868b21e64101be151da76c99c73da6fdf93b2ce4df97642fa4ccf236e53",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "7128eb069081aad5ad874804e037446f14d603c50cc9cfb2fb599a1ca2ec9e68",
+    "title": "Show HN: OoOpsie – 乱序流水线模拟器与交互式浏览器",
+    "summary": "一个用于可视化展示各种计算机体系结构中炫酷特性的工具和交互式浏览器。"
+  }
+}

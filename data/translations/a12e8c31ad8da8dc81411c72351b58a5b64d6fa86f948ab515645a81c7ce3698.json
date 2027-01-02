@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+  "content_hash": "a0de4d654650b759d1d10985849267b7eb9441a8c6d174f04e6259009165fccd",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "e84d82d66cc06bf095fc6ee7a44edcee7051e70cb9368aca22b7d3108c977637",
+    "title": "awarexone / Agentic-Bug-Hunter：基于 AI 的漏洞赏金猎取工具包，支持有无订阅模式",
+    "summary": "基于 AI 的漏洞赏金猎取工具包，支持有无订阅模式。使用 Python 编写，今日获得 19 个 Star。"
+  }
+}

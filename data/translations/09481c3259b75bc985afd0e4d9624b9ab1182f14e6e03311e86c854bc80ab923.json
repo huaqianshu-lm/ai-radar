@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://news.ycombinator.com/item?id=51147014",
+  "content_hash": "007179c90f32569568936b11c9bbed71ec5ab7166f2f5166f6becac6049ff3ea",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea",
+    "title": "HN 问答：你在使用什么工具来避免被 AI 绑定？",
+    "summary": "Hacker News 讨论帖，探讨随着 2026 年 AI 编程智能体的普及，开发者们如何避免陷入特定 AI 平台的锁定。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://mistral.ai/news/mistral-5",
+  "content_hash": "9802e9aff8d443114b32b89afd95ea9377d292a49df6767c8c4ed92a78d13cf6",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
+    "title": "Mistral 5. Nano 和 Flash",
+    "summary": "Mistral AI 推出了 NemoChonks 系列中的 Mistral 5 Nano 和 Flash 两款超高效开源模型，以极低的成本提供前沿级别的性能。"
+  }
+}

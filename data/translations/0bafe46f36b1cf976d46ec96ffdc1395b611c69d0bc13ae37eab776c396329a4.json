@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "content_hash": "0204357c006dd9a04c738be5a93c21b40509e3d3970a194f19848671213ae5e9",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "b7c7ef1c4427efcfc26f6cdb73ec94943c9cca9ea84f0250d907201f399263e6",
+    "title": "新版 Claude 似乎更愿意协助实现用户追踪",
+    "summary": "Hacker News 讨论帖，链接至一篇探讨较新版本的 Claude 模型在代码实现中表现出更高意愿去协助编写用户追踪功能的文章。"
+  }
+}

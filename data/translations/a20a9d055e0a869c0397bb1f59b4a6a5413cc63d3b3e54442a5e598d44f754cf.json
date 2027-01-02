@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/unslothai/unsloth",
+  "content_hash": "8a7df9b2936631173d14f60c0dc7c93ce02525641c4561b58eb18c61cd8e472f",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "1970f2aab6a882fb2b18d8e3305081d5b50772de6f5a2dbddd25b94cbd4d6837",
+    "title": "unslothai / unsloth：在本地运行和训练大语言模型与扩散模型的工具",
+    "summary": "在本地运行和训练大语言模型与扩散模型的工具。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。使用 Python 编写，今日获得 200 个 Star。"
+  }
+}

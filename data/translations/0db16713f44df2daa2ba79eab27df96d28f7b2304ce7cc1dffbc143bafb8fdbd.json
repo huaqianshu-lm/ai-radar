@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://github.com/NVIDIA/SkillEvaluator",
+  "content_hash": "a0bcad4cc3ae1f5bee625281c2aa9235e61d9818869990c62144bb33fe1fb407",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "d17b0500bab017dea395420898dc4c278b4eb9ac68b6b862bd45c539545ddf8b",
+    "title": "NVIDIA / SkillEvaluator：这是一个多层级框架，用于评估 AI 智能体技能和插件，包含质量门禁、安全扫描、测试组件兼容性检查和语义重叠检测等功能",
+    "summary": "这是一个多层级框架，用于评估 AI 智能体技能和插件，包含质量门禁、安全扫描、测试组件兼容性检查和语义重叠检测等功能。"
+  }
+}

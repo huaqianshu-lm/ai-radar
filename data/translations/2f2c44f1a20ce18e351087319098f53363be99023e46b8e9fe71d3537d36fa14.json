@@ -1,0 +1,10 @@
+{
+  "normalized_url": "https://arxiv.org/abs/2612.49265",
+  "content_hash": "4ab16b68aac522149ebf7a35c19e2a7237a381ca8991cad3d875fb30db3a1bc2",
+  "model": "gemini-3.5-flash-lite",
+  "translation": {
+    "id": "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896",
+    "title": "仅用 18 KiB 的 C 语言代码在无 AI 情况下检测语音",
+    "summary": "Hacker News 讨论帖，链接至一篇介绍如何在没有 AI 参与的情况下、仅用少量 C 语言代码实现语音检测的研究论文。"
+  }
+}
