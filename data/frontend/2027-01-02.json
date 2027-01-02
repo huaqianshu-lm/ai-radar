@@ -1,0 +1,335 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "6ceb81f63199a4b7e8c3fa86a92cd81835033bbb940322d2845e0a326e26f8a6",
+      "title": "用于生成式 AI 透明度的内容真实性和检测工具 | Mistral",
+      "summary": "Mistral 在其产品中引入了生成式输出标记与检测功能，结合了数字水印和元数据（遵循 C2PA 标准）...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/content-authenticity"
+    },
+    {
+      "id": "aebbfcc22f9e39429d85af5908934ffd97580d747bc815489850a100adeca17b",
+      "title": "GLM 5.4 现已登陆 Mistral Cloud | Mistral",
+      "summary": "Mistral Cloud 现在提供 Z.ai 的最新旗舰编程与智能体模型 GLM-5.4，具备高级推理、图像输入支持以及 1M 上下文...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/glm-5-4"
+    },
+    {
+      "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
+      "title": "Google Antigravity：智能体科学文献工作流 — Google DeepMind",
+      "summary": "借助 Google Antigravity 实现准确的科学数据整理与引文验证，帮助研究人员减少查阅文档的时间，将更多时间...",
+      "source": "Google DeepMind Blog",
+      "source_type": "official",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    },
+    {
+      "id": "f428fd236726746dfb2fd5093111a5a0944e8209436d310fa5162504316d0d80",
+      "title": "Keyrings 和 TextOrca：通过推测解码提供的无失真水印与更强的检测器 | Mistral",
+      "summary": "Keyrings 引入了一种使用带有秘密 PRF 密钥的 Gumbel-max 采样技术的无失真大模型水印方法，确保了无失真的 Token 分布...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark"
+    },
+    {
+      "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
+      "title": "Mistral 5. Nano 和 Flash",
+      "summary": "Mistral AI 推出了 NemoChonks 系列中的 Mistral 5 Nano 和 Flash 两款超高效开源模型，以极低的成本提供前沿级别的性能。",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/mistral-5"
+    },
+    {
+      "id": "f4a660aad11ca908181d1a6053e87c0a6f102da7acb0ec9818b47562b1513f81",
+      "title": "Voxtral Transcribe 3：底层原理。| Mistral",
+      "summary": "在这篇博客文章中，我们介绍了 Voxtral Transcribe 3 和 Voxtral Transcribe Realtime 3（一系列语音模型）背后的架构和训练方法...",
+      "source": "Mistral AI News",
+      "source_type": "official",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
+    },
+    {
+      "id": "caa333ffe0114218cb4ed3e639a89afc68f8984ee25029b2ccb0f12536a42a98",
+      "title": "Grok 5 🤖、ChatGPT 支持上传代码 🧑‍💻、发现 Neon 2 🕵️",
+      "summary": "TLDR AI 简讯内容，涵盖了 Grok 5、ChatGPT 代码上传功能以及 Neon 2 的相关动态。",
+      "source": "TLDR AI",
+      "source_type": "curated",
+      "display_time": "2027-01-01T00:00:00Z",
+      "time_type": "published",
+      "url": "https://tldr.tech/ai/2027-01-01"
+    },
+    {
+      "id": "48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2",
+      "title": "2026年大语言模型：循环工具之年",
+      "summary": "2026年是大语言模型非凡的一年，AI 实验室找到了商业模式，使 Anthropic 成功进行了一万亿美元的 IPO，智能体也成为了一类实用的软件。",
+      "source": "Simon Willison",
+      "source_type": "developer",
+      "display_time": "2027-01-01T23:58:18Z",
+      "time_type": "published",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "id": "d17b0500bab017dea395420898dc4c278b4eb9ac68b6b862bd45c539545ddf8b",
+      "title": "NVIDIA / SkillEvaluator：这是一个多层级框架，用于评估 AI 智能体技能和插件，包含质量门禁、安全扫描、测试组件兼容性检查和语义重叠检测等功能",
+      "summary": "这是一个多层级框架，用于评估 AI 智能体技能和插件，包含质量门禁、安全扫描、测试组件兼容性检查和语义重叠检测等功能。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "id": "e84d82d66cc06bf095fc6ee7a44edcee7051e70cb9368aca22b7d3108c977637",
+      "title": "awarexone / Agentic-Bug-Hunter：基于 AI 的漏洞赏金猎取工具包，支持有无订阅模式",
+      "summary": "基于 AI 的漏洞赏金猎取工具包，支持有无订阅模式。使用 Python 编写，今日获得 19 个 Star。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://github.com/awarexone/Agentic-Bug-Hunter"
+    },
+    {
+      "id": "a79ac563bcbf7f50ec08eb3e1dbb50f53a8ad1f7f8ef1dc5c21cabdb410bfe1c",
+      "title": "stanfordnlp / dspy：DSPy：用于编程而非提示词的大语言模型框架",
+      "summary": "DSPy：用于编程而非提示词的大语言模型框架。使用 Python 编写，今日获得 50 个 Star。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://github.com/stanfordnlp/dspy"
+    },
+    {
+      "id": "1970f2aab6a882fb2b18d8e3305081d5b50772de6f5a2dbddd25b94cbd4d6837",
+      "title": "unslothai / unsloth：在本地运行和训练大语言模型与扩散模型的工具",
+      "summary": "在本地运行和训练大语言模型与扩散模型的工具。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。使用 Python 编写，今日获得 200 个 Star。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "id": "7bb6849c4208c7d983581f7d324a7171e1490c1c572f0a9726dc63f77c9db0ac",
+      "title": "zhayujie / CowAgent：开源个人 AI 助手与 Agent 运行框架",
+      "summary": "开源个人 AI 助手与 Agent 运行框架。能够规划任务、运行工具与技能，并通过记忆和知识自我进化。支持多智能体、多模型等。",
+      "source": "GitHub Trending Python",
+      "source_type": "developer",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://github.com/zhayujie/CowAgent"
+    },
+    {
+      "id": "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604",
+      "title": "HN 问答：当 AI 取代开发者时，你会转行做什么职业？",
+      "summary": "Hacker News 讨论帖，探讨当 AI 全面取代程序员后大家的职业转型选择。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T13:04:49Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "id": "7128eb069081aad5ad874804e037446f14d603c50cc9cfb2fb599a1ca2ec9e68",
+      "title": "Show HN: OoOpsie – 乱序流水线模拟器与交互式浏览器",
+      "summary": "一个用于可视化展示各种计算机体系结构中炫酷特性的工具和交互式浏览器。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T13:29:19Z",
+      "time_type": "published",
+      "url": "https://ooopsie.dev/"
+    },
+    {
+      "id": "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea",
+      "title": "HN 问答：你在使用什么工具来避免被 AI 绑定？",
+      "summary": "Hacker News 讨论帖，探讨随着 2026 年 AI 编程智能体的普及，开发者们如何避免陷入特定 AI 平台的锁定。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T14:12:19Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "id": "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
+      "title": "AI 时代 Show HN 的种种挫折",
+      "summary": "Hacker News 讨论文章，探讨在人工智能时代进行开源项目展示和分享所面临的挑战与困惑。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T15:42:20Z",
+      "time_type": "published",
+      "url": "https://timjansen.id/p/feed/post/21"
+    },
+    {
+      "id": "6b43dc221f3b1bc3e32bdc7acadfd31ce9d5f7e0d33dda384521b6bb5ec24a60",
+      "title": "《十字军之王3》与 AI 的使用",
+      "summary": "Hacker News 讨论帖，链接至官方论坛关于策略游戏《十字军之王3》中如何使用 AI 的讨论。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T16:24:32Z",
+      "time_type": "published",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
+    },
+    {
+      "id": "b7c7ef1c4427efcfc26f6cdb73ec94943c9cca9ea84f0250d907201f399263e6",
+      "title": "新版 Claude 似乎更愿意协助实现用户追踪",
+      "summary": "Hacker News 讨论帖，链接至一篇探讨较新版本的 Claude 模型在代码实现中表现出更高意愿去协助编写用户追踪功能的文章。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T16:38:30Z",
+      "time_type": "published",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "id": "6ca09cb756d4fa41ffeb4eebf642e318e574b136f74261df8f4e7bdd953d585d",
+      "title": "Fil-C 的传统能力模型",
+      "summary": "Hacker News 讨论帖，链接至关于 Fil-C 传统能力模型的技术内容。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T20:03:12Z",
+      "time_type": "published",
+      "url": "https://fil-c.org/legacy_capability_models"
+    },
+    {
+      "id": "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896",
+      "title": "仅用 18 KiB 的 C 语言代码在无 AI 情况下检测语音",
+      "summary": "Hacker News 讨论帖，链接至一篇介绍如何在没有 AI 参与的情况下、仅用少量 C 语言代码实现语音检测的研究论文。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-01T20:54:03Z",
+      "time_type": "published",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "id": "4d16ad154ffc7a60fec7be4b0eca18c956bee1dc94aa36c8fa25333d00c5c496",
+      "title": "AI 已经将我非人化",
+      "summary": "Hacker News 讨论帖，作者感慨在人类存在的绝大部分时间里生活几乎没有改变，而 AI 带来了巨大的冲击。",
+      "source": "Hacker News AI",
+      "source_type": "discovery",
+      "display_time": "2027-01-02T01:28:29Z",
+      "time_type": "published",
+      "url": "https://news.ycombinator.com/item?id=51154938"
+    },
+    {
+      "id": "3aabab226dc6acbc7d67462a250d9e2cb5c34793e8e9193c81b604bd9b1dbb7c",
+      "title": "Product Hunt: Autumn — 开源的 Skydive 替代品：通过语音控制 Windows",
+      "summary": "Product Hunt 产品介绍页，Autumn 是一款开源的 Skydive 替代工具，允许用户通过语音来控制 Windows 系统。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/DMLUWWOYOCF6CP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "7c7a29dbc9272eab0c2b4dabfb25444dba4a20998401b583148be5054ab0dff7",
+      "title": "Product Hunt: Claude Live Translation — 将一部手机变成双向语音翻译器",
+      "summary": "Product Hunt 产品介绍页，Claude Live Translation 可以把单台手机变成支持双向语音翻译的工具。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/WMMF3HVD5FJTGU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "b2ab2900c1844b1f3c2cfc364aa316bd7c1f958bbaee9b60125bdfad665d59ee",
+      "title": "Product Hunt: DoTell — 一个由 AI 帮你梳理想法的无限画布",
+      "summary": "Product Hunt 产品介绍页，DoTell 提供了一个无限画布，利用 AI 映射并整理用户的各种想法。",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/Q3RNDQYWBZ5YW6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "1895327c1a71c9c9204a5219b4b0704981480c1cf63396c504c6f8854c9d2818",
+      "title": "Product Hunt: Graphify — 为团队与 AI 编码代理提供共享上下文",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/graphify-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/FLNBVXEZFIYRXP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "ab95e4f098ec859c5ddceff2cc721f2ce419926ab1cd2545ae438d8fbd9e8442",
+      "title": "Product Hunt: Hum — 让你的 AI 代理能够彼此对话",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/hum-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/B6HV4FIV2R34GN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "76ed6ec3be91766e8e4804ac9d88d712d421ba570721b5bb0f89e21094af1f6e",
+      "title": "Product Hunt: Kelvin — 通过手动或提示词设计电路板",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/kelvin-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+2949...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/DVG7U5UJQXVNQF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "49b0e663f27a5398d0b9934586c86f221d3b936658c592489c6e30dab5c084c1",
+      "title": "ProductHunt: Metal — 在 Mac 上并行运行编码代理",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/AIDJAFSROWEH7S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "48548ed87fe111de572b930349866c091c11713db90c1afc880e44bc5234a840",
+      "title": "Product Hunt: Omi TeamUp — 拥有自己电脑的 AI 队友",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/omi-teamup?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/TQJP72X2FKMH7W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "73942220d649d3843fc63a612b83bff73b2d33e6a8b694853dfae888d580aad5",
+      "title": "Product Hunt: Skope — 赋予你的 AI 代理设计审美",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "5678caf5a10ad5400deca3ee86ec37c2775f25c4f82ae325f52b89e9f0e6abe9",
+      "title": "Product Hunt: Spotyum — 在视频中看到食物？获取其名称，然后进行订购或烹饪",
+      "summary": "Product Hunt 页面链接：https://www.producthunt.com/products/spotyum?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+29494...",
+      "source": "Product Hunt AI",
+      "source_type": "community",
+      "display_time": "2027-01-01T08:01:00Z",
+      "time_type": "published",
+      "url": "https://www.producthunt.com/r/CXDRGZ5OPS6GXS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-radar+%28ID%3A+294940%29"
+    },
+    {
+      "id": "3250d598f1dbf13ab7b6f9b672a36c9bafcff318631bebbe2c360f2a50c3ac1b",
+      "title": "The Rundown AI 新闻通讯",
+      "summary": "获取最新的 AI 新闻，了解其重要性，并学习如何在工作中应用它们——每天只需 5 分钟。",
+      "source": "The Rundown AI",
+      "source_type": "curated",
+      "display_time": "2027-01-02T03:08:06Z",
+      "time_type": "fetched",
+      "url": "https://www.therundown.ai/archive"
+    }
+  ]
+}
